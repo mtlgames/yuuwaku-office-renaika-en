@@ -206,7 +206,8 @@ def build_ini(out):
     data = (FILES / "YUUWAKU.INI").read_bytes()
     if entry["en"]:
         wide = "".join("　" if c == " " else chr(ord(c) + 0xFEE0) for c in entry["en"])
-        assert len(wide) <= 32, "a memory card title holds 32 characters"
+        # the game appends "　（９９）" in a 64-byte stack buffer: 2 * (26 + 5) + NUL
+        assert len(wide) <= 26, "a memory card title holds 26 characters before the save number"
         old = scr.encode_str(entry["jp"])
         assert data.count(old) == 1
         data = data.replace(old, scr.encode_str(wide))
