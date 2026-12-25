@@ -15,15 +15,23 @@ SLPS-01460, one data track. `tools/unpack.py` runs dumpsxiso into `work/disc/` (
 | `YUUWAKU.INI` | Shift-JIS text: resource folder names, `CardName` (memory card title, Japanese) |
 | `ZZZ.DMY` | 27 MB padding, spare disc space |
 
-## ARCH (verified: every entry of every archive read)
+## ARCH (verified: all 6 archives repack byte-identically with `yk.write_arch`)
 `"ARCH"`, u16 sector size (0x800), u16 count, then per entry 28 bytes: name[16], u32 size, u32 DOS date/time, u32
-offset. Data is sector aligned.
+offset. Header and each entry are padded to `(size // sector_size + 1) * sector_size` (verified by `TIMCH.ARC` entry
+`AG_82._TI`: 4096 bytes followed by a 2048-byte zero gap).
 
-## YKLZ (verified: all scripts decompress to the header size and consume all input)
+## YKLZ (verified: all 2896 entries decompress; exact compressor reproduced in `yk.lz00` / `yk.lz`)
 `"YKLZ"`, 3-char type + NUL (`SPC`, `TIM`, `LST`, `TBL`, ...), u32 size, then `"LZ00"` + LZSS stream, or four zero
-bytes + the data stored. LZSS: Okumura (flag byte LSB first, 1 = match; match `lo, hi`: ring offset
-`lo | (hi & 0xF0) << 4`, length `(hi & 15) + 3`; ring 4096 zeros, write position 0xFEE). Code: `tools/yk.py`.
-The game's compressor is not reproduced yet (phase 3): an unchanged entry can be kept as its original bytes.
+bytes + the data stored. LZSS: Haruhiko Okumura's `LZSS.C` BST with a zero-filled 4096-byte ring (write pos 0xFEE,
+F = 18, threshold = 2), inverted flag byte (LSB first, 1 = match, unused trailing bits 0), match `lo, hi`: ring offset
+`lo | (hi & 0xF0) << 4`, length `(hi & 15) + 3`. Verified byte-for-byte on all 1251 `SCRIPT.ARC` entries, all 19
+`ETC.ARC` entries (2 stored: `KNJIDX._TB`, `MOVLIST._LS`), all 18 `TIMSYS.ARC` entries, and 10-entry samples of
+`MUSIC.ARC`, `TIMBG.ARC`, and `TIMCH.ARC`. Stored entries also include `DRUMS._VB` (`MUSIC.ARC`) and 0-byte
+`OM2_HI._TI` (`TIMBG.ARC`).
+
+## Disc identity build (verified: `tests/test_identity.py`)
+`tools/build.py` repacks `work/disc/disc.xml` with `mkpsxiso` 2.30 (matching SHA-1
+`ccdfef61683e3d2cb395d1d6a32f046b49a18a1e`, 610,743,840 bytes).
 
 ## Free space
 - Disc: unlimited for practical purposes (files are rebuilt by mkpsxiso; 27 MB dummy). Whether the game finds files

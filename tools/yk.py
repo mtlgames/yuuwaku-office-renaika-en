@@ -12,6 +12,37 @@ def read_arch(data):
     return out
 
 
+def read_arch_entries(data):
+    """ARCH archive -> (sector_size, [(name, date, bytes)])."""
+    assert data[:4] == b'ARCH'
+    sec, count = struct.unpack_from('<HH', data, 4)
+    out = []
+    for i in range(count):
+        name, size, date, off = struct.unpack_from('<16sIII', data, 8 + 28 * i)
+        out.append((name.split(b'\0')[0].decode('ascii'), date, data[off:off + size]))
+    return sec, out
+
+
+def write_arch(entries, sector_size=0x800):
+    """[(name, date, bytes)] -> ARCH archive bytes (matches original sector padding)."""
+    def pad(n):
+        return (n // sector_size + 1) * sector_size
+
+    off = pad(8 + 28 * len(entries))
+    header = bytearray(struct.pack('<4sHH', b'ARCH', sector_size, len(entries)))
+    body = bytearray()
+    for name, date, blob in entries:
+        raw_name = name.encode('ascii')
+        assert len(raw_name) < 16, name
+        header += struct.pack('<16sIII', raw_name, len(blob), date, off)
+        body += blob
+        gap = pad(len(blob)) - len(blob)
+        body += b'\0' * gap
+        off += len(blob) + gap
+    header += b'\0' * (pad(len(header)) - len(header))
+    return bytes(header + body)
+
+
 def unlz(data):
     """'YKLZ' 3-char type, u32 size, then 'LZ00' + Okumura LZSS stream, or 4 zeros + stored bytes."""
     assert data[:4] == b'YKLZ' and data[12:16] in (b'LZ00', b'\0\0\0\0'), data[:16]
@@ -45,6 +76,157 @@ def unlz(data):
         flags >>= 1
     assert len(out) == size and i == len(data), (len(out), size, i, len(data))
     return bytes(out)
+
+
+def lz00(src):
+    """Compress bytes with Okumura's LZSS.C (zero-filled ring, flag 1 = match, unused tail bits 0)."""
+    N, F, THRESHOLD = 4096, 18, 2
+    NIL = N
+    n = len(src)
+    if n == 0:
+        return b''
+    text_buf = bytearray(N + F - 1)
+    lson = [NIL] * (N + 1)
+    rson = [NIL] * (N + 257)
+    dad = [NIL] * (N + 1)
+    match_pos = 0
+    match_len = 0
+
+    def insert_node(r):
+        nonlocal match_pos, match_len
+        cmp = 1
+        p = N + 1 + text_buf[r]
+        rson[r] = lson[r] = NIL
+        match_len = 0
+        while True:
+            if cmp >= 0:
+                if rson[p] != NIL:
+                    p = rson[p]
+                else:
+                    rson[p] = r
+                    dad[r] = p
+                    return
+            else:
+                if lson[p] != NIL:
+                    p = lson[p]
+                else:
+                    lson[p] = r
+                    dad[r] = p
+                    return
+            i = 1
+            while i < F:
+                cmp = text_buf[r + i] - text_buf[p + i]
+                if cmp != 0:
+                    break
+                i += 1
+            if i > match_len:
+                match_pos = p
+                match_len = i
+                if i >= F:
+                    break
+        dad[r] = dad[p]
+        lson[r] = lson[p]
+        rson[r] = rson[p]
+        dad[lson[p]] = r
+        dad[rson[p]] = r
+        if rson[dad[p]] == p:
+            rson[dad[p]] = r
+        else:
+            lson[dad[p]] = r
+        dad[p] = NIL
+
+    def delete_node(p):
+        if dad[p] == NIL:
+            return
+        if rson[p] == NIL:
+            q = lson[p]
+        elif lson[p] == NIL:
+            q = rson[p]
+        else:
+            q = lson[p]
+            if rson[q] != NIL:
+                while rson[q] != NIL:
+                    q = rson[q]
+                rson[dad[q]] = lson[q]
+                dad[lson[q]] = dad[q]
+                lson[q] = lson[p]
+                dad[lson[p]] = q
+            rson[q] = rson[p]
+            dad[rson[p]] = q
+        dad[q] = dad[p]
+        if rson[dad[p]] == p:
+            rson[dad[p]] = q
+        else:
+            lson[dad[p]] = q
+        dad[p] = NIL
+
+    out = bytearray()
+    code_buf = bytearray(17)
+    code_buf_ptr = 1
+    mask = 1
+    s = 0
+    r = N - F
+    length = min(F, n)
+    text_buf[r:r + length] = src[:length]
+    idx = length
+    for i in range(1, F + 1):
+        insert_node(r - i)
+    insert_node(r)
+    while length > 0:
+        ml = min(match_len, length)
+        if ml <= THRESHOLD:
+            ml = 1
+            code_buf[0] |= mask
+            code_buf[code_buf_ptr] = text_buf[r]
+            code_buf_ptr += 1
+        else:
+            code_buf[code_buf_ptr] = match_pos & 0xFF
+            code_buf[code_buf_ptr + 1] = ((match_pos >> 4) & 0xF0) | (ml - (THRESHOLD + 1))
+            code_buf_ptr += 2
+        mask = (mask << 1) & 0xFF
+        if mask == 0:
+            out.append(code_buf[0] ^ 0xFF)
+            out.extend(code_buf[1:code_buf_ptr])
+            code_buf[0] = 0
+            code_buf_ptr = 1
+            mask = 1
+        i = 0
+        while i < ml and idx < n:
+            delete_node(s)
+            c = src[idx]
+            idx += 1
+            text_buf[s] = c
+            if s < F - 1:
+                text_buf[s + N] = c
+            s = (s + 1) & (N - 1)
+            r = (r + 1) & (N - 1)
+            insert_node(r)
+            i += 1
+        while i < ml:
+            delete_node(s)
+            s = (s + 1) & (N - 1)
+            r = (r + 1) & (N - 1)
+            length -= 1
+            if length > 0:
+                insert_node(r)
+            i += 1
+    if code_buf_ptr > 1:
+        out.append((code_buf[0] ^ 0xFF) & (mask - 1))
+        out.extend(code_buf[1:code_buf_ptr])
+    return bytes(out)
+
+
+def lz(raw, tag, store=False):
+    """Wrap raw bytes in a YKLZ container. Stores uncompressed if store=True or LZ doesn't shrink it."""
+    if isinstance(tag, str):
+        tag = tag.encode('ascii').ljust(4, b'\0')
+    assert len(tag) == 4, tag
+    if store:
+        return b'YKLZ' + tag + struct.pack('<I', len(raw)) + b'\0\0\0\0' + raw
+    comp = lz00(raw)
+    if len(comp) >= len(raw):
+        return b'YKLZ' + tag + struct.pack('<I', len(raw)) + b'\0\0\0\0' + raw
+    return b'YKLZ' + tag + struct.pack('<I', len(raw)) + b'LZ00' + comp
 
 
 # opcode -> operand bytes; None = variable (0x10 inline data, 0x15 switch). From the handler table at 0x80087BC8.
