@@ -2,13 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (not started). Last build: setup copy of the dump (2026-12-25).
-- **Done:** Step 0. Emulator, BIOS, armips, mkpsxiso and xdelta3 are in `tools/`; `emu.py --selfcheck --frames 2100` passes on the original (boot, input, Lua); the guard blocks the in-session canary; `tools/routes/boot.txt` reaches the first dialogue box.
-- **Next:** phase 1. Seen so far:
-  - Disc files: `SLPS_014.60` (EXE), `SCRIPT.ARC` (3.5 MB, by its name the text), `TIMSYS.ARC`, `TIMBG.ARC`, `TIMCH.ARC`, `ETC.ARC`, `MUSIC.ARC`, `VOICE/VOICE.XAM`, `ZMOVIE/YUOP.STR` (opening movie), `YUUWAKU.INI`. Formats not looked at yet.
-  - Japanese drawn as graphics: the loading picture's caption, the title logo, and character names inside the opening movie. NEW GAME / LOAD GAME and PRESS START are already English.
-  - Dialogue box: name plate plus 3 lines shown in the first scene.
+- **Phase:** 2. Debug tool (not started). Last build: setup copy of the dump (2026-12-25).
+- **Done:** Step 0; phase 1 recon (`docs/re/`: formats, text and font, graphics survey). `tools/yk.py` reads ARCH, YKLZ and script bytecode/tables; `tools/unpack.py` unpacks the disc to `work/disc/`; `tools/timsheet.py` renders TIMs.
+- **Next:** phase 2. Start from the leftover debug scripts `_DEBUG._SP` / `_RUNSCR._SP` in `SCRIPT.ARC` (find how the game starts a script by name; `MAIN` in the EXE is a likely boot script name). A warp can then run any script by name. Set the phase 2 check in `status.json` to the real `scene_states.py` command.
 - **Open bugs:** none.
 - **Shortcuts to replace:** `tools/build.py` only copies the dump until phase 3 puts the mkpsxiso repack there.
-- **Not verified:** keyboard input in the PCSX-Redux window (unattended run, needs window focus; scripted input works). Dump hash not compared with Redump.
+- **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works). Dump hash not compared with Redump. Font draw path read statically only. RAM headroom for scripts and hooks (phase 5). YKLZ compressor not written (phase 3).
 - **Waiting on the user:** nothing blocking.

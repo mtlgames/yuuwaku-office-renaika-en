@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `formats.md` | disc files, ARCH, YKLZ compression, free space | verified except as marked |
+| `text.md` | Shift-JIS strings, script bytecode and pointers, font, debug scripts | verified; control codes partly open |
+| `graphics.md` | every tile-drawn Japanese element | surveyed |
