@@ -8,6 +8,12 @@ CHECKS = ["-m pytest -q tests", "tools/batches.py lint", "tools/widths.py", "too
           "tools/icons.py draw"]
 if "--story" in sys.argv:  # phase 6: every chapter has a story-pass verdict (work/ only, so not in the pre-commit run)
     CHECKS.append("tools/sk.py qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts")
+if "--disc" in sys.argv:  # phase 7: build, nothing written outside the patch's own ranges, polish list ticked
+    subprocess.run([sys.executable, "-X", "utf8", "tools/build.py"], cwd=ROOT, check=True, stdin=subprocess.DEVNULL)
+    CHECKS.append("tools/romcheck.py")
+    polish = (ROOT / "docs/polish.md").read_text(encoding="utf-8")
+    if open_findings := sum(line.startswith("- [ ]") for line in polish.splitlines()):
+        sys.exit(f"docs/polish.md: {open_findings} findings not ticked")
 # stdin=DEVNULL: the harness runs this with no valid stdin handle, which Popen cannot inherit (WinError 6)
 running = [(c, subprocess.Popen([sys.executable, "-X", "utf8", *c.split()], cwd=ROOT, text=True, encoding="utf-8",
                                 stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)) for c in CHECKS]
