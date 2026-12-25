@@ -15,3 +15,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md`: letters laid over a picture at a fixed opacity come off exactly with `(px - a*colour)/(1-a)`, which keeps the art that inpainting smears.
 - `references/graphics.md`: move a label's rectangle in the game's own icon table instead of squeezing the word; check whether the code centres by that size first.
 - `scripts/sheet.py`: file names with `[` or `]` (jPSXdec's frames) match nothing, because names are globbed.
+- `references/translation.md` story pass: `qa_gate.py` keys a verdict file by its content, so writing the same "fixed" rows again after a chapter changed does not count; write a new file with a new note.
