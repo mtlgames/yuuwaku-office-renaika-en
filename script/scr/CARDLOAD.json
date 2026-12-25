@@ -1,0 +1,35 @@
+{
+ "file": "CARDLOAD._SP",
+ "entries": [
+  {
+   "id": "CARDLOAD:016d",
+   "addr": "0x016d",
+   "ref": "0x0179",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "savedget",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CARDLOAD:0193",
+   "addr": "0x0193",
+   "ref": "0x01a1",
+   "box": "func:clear",
+   "speaker": "",
+   "jp": "#SaveDataN",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CARDLOAD:01bb",
+   "addr": "0x01bb",
+   "ref": "0x01c9",
+   "box": "func:clear",
+   "speaker": "",
+   "jp": "#SaveDataS",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

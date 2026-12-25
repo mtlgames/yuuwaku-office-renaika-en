@@ -1,0 +1,45 @@
+{
+ "file": "CARDSAVE._SP",
+ "entries": [
+  {
+   "id": "CARDSAVE:0023",
+   "addr": "0x0023",
+   "ref": "0x0035",
+   "box": "func:sprintf",
+   "speaker": "",
+   "jp": "%04u%02u%02u%s",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CARDSAVE:01c6",
+   "addr": "0x01c6",
+   "ref": "0x01d2",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "savedset",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CARDSAVE:0300",
+   "addr": "0x0300",
+   "ref": "0x030e",
+   "box": "func:clear",
+   "speaker": "",
+   "jp": "#SaveDataN",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CARDSAVE:0328",
+   "addr": "0x0328",
+   "ref": "0x0336",
+   "box": "func:clear",
+   "speaker": "",
+   "jp": "#SaveDataS",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

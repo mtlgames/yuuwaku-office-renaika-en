@@ -1,0 +1,235 @@
+{
+ "file": "YM_TLVB._SP",
+ "entries": [
+  {
+   "id": "YM_TLVB:0000",
+   "addr": "0x0000",
+   "ref": "0x000a",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07044",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0029",
+   "addr": "0x0029",
+   "ref": "0x0033",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0069",
+   "addr": "0x0069",
+   "ref": "0x006d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0088",
+   "addr": "0x0088",
+   "ref": "0x009a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "と申しますが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:00a5",
+   "addr": "0x00a5",
+   "ref": "0x00c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "山下さんのお宅でしょうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:00df",
+   "addr": "0x00df",
+   "ref": "0x00e4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:012c",
+   "addr": "0x012c",
+   "ref": "0x0134",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:013c",
+   "addr": "0x013c",
+   "ref": "0x0149",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10976",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0151",
+   "addr": "0x0151",
+   "ref": "0x015d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「あら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:0179",
+   "addr": "0x0179",
+   "ref": "0x018f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。こんばんは。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:019a",
+   "addr": "0x019a",
+   "ref": "0x01c0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　一人暮らしだから気楽に電話して。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:01c8",
+   "addr": "0x01c8",
+   "ref": "0x01e8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それで、ご用件はなあに？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:0208",
+   "addr": "0x0208",
+   "ref": "0x020d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0255",
+   "addr": "0x0255",
+   "ref": "0x0259",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0261",
+   "addr": "0x0261",
+   "ref": "0x0283",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうなんだ。じゃあ、これからは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:028b",
+   "addr": "0x028b",
+   "ref": "0x02b1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "気軽に電話しちゃっても、いいかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:02cb",
+   "addr": "0x02cb",
+   "ref": "0x02d0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:0318",
+   "addr": "0x0318",
+   "ref": "0x0320",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:0328",
+   "addr": "0x0328",
+   "ref": "0x0335",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10977",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVB:033d",
+   "addr": "0x033d",
+   "ref": "0x0351",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「ええ、大丈夫。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:0359",
+   "addr": "0x0359",
+   "ref": "0x037b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　でも、ほどほどにね。ふふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:0383",
+   "addr": "0x0383",
+   "ref": "0x03ab",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それで、今日はどうしたのかしら？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVB:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

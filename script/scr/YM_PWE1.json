@@ -1,0 +1,365 @@
+{
+ "file": "YM_PWE1._SP",
+ "entries": [
+  {
+   "id": "YM_PWE1:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syac",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:0198",
+   "addr": "0x0198",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日はホワイトデーだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:01be",
+   "addr": "0x01be",
+   "ref": "0x01da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、帰りに山下さんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:01e2",
+   "addr": "0x01e2",
+   "ref": "0x01fe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　プレゼントを渡そう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0218",
+   "addr": "0x0218",
+   "ref": "0x021d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:024e",
+   "addr": "0x024e",
+   "ref": "0x0256",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:029e",
+   "addr": "0x029e",
+   "ref": "0x02a2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:02aa",
+   "addr": "0x02aa",
+   "ref": "0x02ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電子メールで山下さんに連絡して",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:02d6",
+   "addr": "0x02d6",
+   "ref": "0x02fc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　おいたけど……来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0316",
+   "addr": "0x0316",
+   "ref": "0x031b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:0358",
+   "addr": "0x0358",
+   "ref": "0x0360",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:03b7",
+   "addr": "0x03b7",
+   "ref": "0x03bf",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:03c7",
+   "addr": "0x03c7",
+   "ref": "0x03d4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10353",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:03ef",
+   "addr": "0x03ef",
+   "ref": "0x03f9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0404",
+   "addr": "0x0404",
+   "ref": "0x0420",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……わざわざ呼び出して、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0428",
+   "addr": "0x0428",
+   "ref": "0x0442",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "お話ってなんでしょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0462",
+   "addr": "0x0462",
+   "ref": "0x0467",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:04af",
+   "addr": "0x04af",
+   "ref": "0x04b3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:04bb",
+   "addr": "0x04bb",
+   "ref": "0x04d9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はホワイトデーだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:04e1",
+   "addr": "0x04e1",
+   "ref": "0x04ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼントしようと思って。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0507",
+   "addr": "0x0507",
+   "ref": "0x0521",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これなんですけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:053b",
+   "addr": "0x053b",
+   "ref": "0x0540",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:0571",
+   "addr": "0x0571",
+   "ref": "0x0579",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:05d0",
+   "addr": "0x05d0",
+   "ref": "0x05d8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:05e0",
+   "addr": "0x05e0",
+   "ref": "0x05ed",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10354",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:05f5",
+   "addr": "0x05f5",
+   "ref": "0x0615",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……ありがとう、その気持ちは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:061d",
+   "addr": "0x061d",
+   "ref": "0x0641",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "受け取りますけど、普段から誠意を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:0649",
+   "addr": "0x0649",
+   "ref": "0x066f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "みせることが大事じゃ、ないかしら？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:06a0",
+   "addr": "0x06a0",
+   "ref": "0x06a5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:06d6",
+   "addr": "0x06d6",
+   "ref": "0x06de",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:071e",
+   "addr": "0x071e",
+   "ref": "0x0726",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:072e",
+   "addr": "0x072e",
+   "ref": "0x073b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10357",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWE1:0743",
+   "addr": "0x0743",
+   "ref": "0x0767",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それじゃあ、私は用事があるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:076f",
+   "addr": "0x076f",
+   "ref": "0x0785",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "お先に失礼します。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWE1:079f",
+   "addr": "0x079f",
+   "ref": "0x07a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

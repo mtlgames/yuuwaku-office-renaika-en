@@ -1,0 +1,1265 @@
+{
+ "file": "YM_D3A3._SP",
+ "entries": [
+  {
+   "id": "YM_D3A3:0000",
+   "addr": "0x0000",
+   "ref": "0x0008",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kit4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:00be",
+   "addr": "0x00be",
+   "ref": "0x00c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:00ce",
+   "addr": "0x00ce",
+   "ref": "0x00db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10271",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:00e3",
+   "addr": "0x00e3",
+   "ref": "0x00fd",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ねえ、このあたりって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0118",
+   "addr": "0x0118",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンのうちのそばよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:013d",
+   "addr": "0x013d",
+   "ref": "0x0159",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どんなお部屋なのかしら？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0179",
+   "addr": "0x0179",
+   "ref": "0x017e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:01fa",
+   "addr": "0x01fa",
+   "ref": "0x0202",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:020a",
+   "addr": "0x020a",
+   "ref": "0x0217",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10272",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:021f",
+   "addr": "0x021f",
+   "ref": "0x0245",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "うーん……これから寄っちゃ、ダメ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0276",
+   "addr": "0x0276",
+   "ref": "0x0292",
+   "box": "select",
+   "speaker": "",
+   "jp": "いいよ、散らかってるけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:029a",
+   "addr": "0x029a",
+   "ref": "0x02b2",
+   "box": "select",
+   "speaker": "",
+   "jp": "散らかってるからダメ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:03e3",
+   "addr": "0x03e3",
+   "ref": "0x03e7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:03ef",
+   "addr": "0x03ef",
+   "ref": "0x040d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよ、散らかってるけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0427",
+   "addr": "0x0427",
+   "ref": "0x042c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:04a8",
+   "addr": "0x04a8",
+   "ref": "0x04b0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:050f",
+   "addr": "0x050f",
+   "ref": "0x0517",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:051f",
+   "addr": "0x051f",
+   "ref": "0x052c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10287",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0534",
+   "addr": "0x0534",
+   "ref": "0x0558",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なんだ、散らかってるっていうから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0560",
+   "addr": "0x0560",
+   "ref": "0x057e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "すごい部屋を想像してたら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0586",
+   "addr": "0x0586",
+   "ref": "0x05a6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "けっこう片付いてるじゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:05c0",
+   "addr": "0x05c0",
+   "ref": "0x05c5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:05f6",
+   "addr": "0x05f6",
+   "ref": "0x05fe",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0606",
+   "addr": "0x0606",
+   "ref": "0x0613",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10273",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:061b",
+   "addr": "0x061b",
+   "ref": "0x0633",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ふーん、ま、男の子の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:063b",
+   "addr": "0x063b",
+   "ref": "0x065b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "部屋としてはいいほうかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0675",
+   "addr": "0x0675",
+   "ref": "0x067a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06c6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:06ce",
+   "addr": "0x06ce",
+   "ref": "0x06ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それってほめられてるんだか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:06f6",
+   "addr": "0x06f6",
+   "ref": "0x070c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、お茶どうぞ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0726",
+   "addr": "0x0726",
+   "ref": "0x072b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0773",
+   "addr": "0x0773",
+   "ref": "0x077b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0783",
+   "addr": "0x0783",
+   "ref": "0x0790",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10274",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0798",
+   "addr": "0x0798",
+   "ref": "0x07be",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どうもありがとう。あら、この辺りの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:07c6",
+   "addr": "0x07c6",
+   "ref": "0x07ea",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "本と雑誌、ちょっと興味があるな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:07f2",
+   "addr": "0x07f2",
+   "ref": "0x0814",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そうか、こういう本を読むんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:082e",
+   "addr": "0x082e",
+   "ref": "0x0833",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:087b",
+   "addr": "0x087b",
+   "ref": "0x087f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0887",
+   "addr": "0x0887",
+   "ref": "0x08a3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あのー……あまりじろじろ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:08ab",
+   "addr": "0x08ab",
+   "ref": "0x08c7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "観察しないでくださいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:08e1",
+   "addr": "0x08e1",
+   "ref": "0x08e6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0979",
+   "addr": "0x0979",
+   "ref": "0x0981",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0989",
+   "addr": "0x0989",
+   "ref": "0x0996",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10275",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:099e",
+   "addr": "0x099e",
+   "ref": "0x09c2",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ごめんなさい。その人を知るには、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:09ca",
+   "addr": "0x09ca",
+   "ref": "0x09e8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "本棚をみろっていうし、私、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:09f0",
+   "addr": "0x09f0",
+   "ref": "0x0a0c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "つい興味がでちゃうのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0a26",
+   "addr": "0x0a26",
+   "ref": "0x0a2b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0a73",
+   "addr": "0x0a73",
+   "ref": "0x0a77",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0a7f",
+   "addr": "0x0a7f",
+   "ref": "0x0a97",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それで、オレのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0a9f",
+   "addr": "0x0a9f",
+   "ref": "0x0ab1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "わかりました？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0acb",
+   "addr": "0x0acb",
+   "ref": "0x0ad0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0b63",
+   "addr": "0x0b63",
+   "ref": "0x0b6b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0b73",
+   "addr": "0x0b73",
+   "ref": "0x0b80",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10276",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0b88",
+   "addr": "0x0b88",
+   "ref": "0x0bb0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "まあ少しはね。ちょっと「オタク」入っ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0bb8",
+   "addr": "0x0bb8",
+   "ref": "0x0be0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "てるけど、趣味のいい本がそろってる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0be8",
+   "addr": "0x0be8",
+   "ref": "0x0c0c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "これ、ちょっとポイント高いかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0c26",
+   "addr": "0x0c26",
+   "ref": "0x0c2b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0c5c",
+   "addr": "0x0c5c",
+   "ref": "0x0c64",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0c6c",
+   "addr": "0x0c6c",
+   "ref": "0x0c79",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10278",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0c81",
+   "addr": "0x0c81",
+   "ref": "0x0ca9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "えーと、これなんかおもしろそうねえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0cb1",
+   "addr": "0x0cb1",
+   "ref": "0x0cd9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "え？　そんな私もけっこう「オタク」？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0ce1",
+   "addr": "0x0ce1",
+   "ref": "0x0cf5",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あはは、そうね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0d0f",
+   "addr": "0x0d0f",
+   "ref": "0x0d14",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0d45",
+   "addr": "0x0d45",
+   "ref": "0x0d4d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0d55",
+   "addr": "0x0d55",
+   "ref": "0x0d62",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10279",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0d6a",
+   "addr": "0x0d6a",
+   "ref": "0x0d8a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そのへんは私も、あなたといい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0d92",
+   "addr": "0x0d92",
+   "ref": "0x0db0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "勝負なのかもね。うふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0db8",
+   "addr": "0x0db8",
+   "ref": "0x0de0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "けっこう２人の相性、よかったりして。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0dfa",
+   "addr": "0x0dfa",
+   "ref": "0x0dff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0e7b",
+   "addr": "0x0e7b",
+   "ref": "0x0e83",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0e8b",
+   "addr": "0x0e8b",
+   "ref": "0x0e98",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10280",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0ea0",
+   "addr": "0x0ea0",
+   "ref": "0x0ebe",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "って、あ、あら？、きゃっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0ed8",
+   "addr": "0x0ed8",
+   "ref": "0x0edd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0f25",
+   "addr": "0x0f25",
+   "ref": "0x0f29",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0f31",
+   "addr": "0x0f31",
+   "ref": "0x0f51",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょ、ちょっと危ないですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0f59",
+   "addr": "0x0f59",
+   "ref": "0x0f65",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うわっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:0f7f",
+   "addr": "0x0f7f",
+   "ref": "0x0f84",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:0fcc",
+   "addr": "0x0fcc",
+   "ref": "0x0fd5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1034",
+   "addr": "0x1034",
+   "ref": "0x103c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1044",
+   "addr": "0x1044",
+   "ref": "0x1051",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10281",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1059",
+   "addr": "0x1059",
+   "ref": "0x1063",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:106b",
+   "addr": "0x106b",
+   "ref": "0x107b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……ん……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1095",
+   "addr": "0x1095",
+   "ref": "0x109a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:10ff",
+   "addr": "0x10ff",
+   "ref": "0x1107",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:114f",
+   "addr": "0x114f",
+   "ref": "0x1157",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:115f",
+   "addr": "0x115f",
+   "ref": "0x116c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10282",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1174",
+   "addr": "0x1174",
+   "ref": "0x1196",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……！　あ……ご、ご免なさい、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:119e",
+   "addr": "0x119e",
+   "ref": "0x11ac",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "私ったら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:11b4",
+   "addr": "0x11b4",
+   "ref": "0x11d0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ほ、本当にご免なさいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:11ea",
+   "addr": "0x11ea",
+   "ref": "0x11ef",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1220",
+   "addr": "0x1220",
+   "ref": "0x1228",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1230",
+   "addr": "0x1230",
+   "ref": "0x123d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10285",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1245",
+   "addr": "0x1245",
+   "ref": "0x1267",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "じゃあ、私、そろそろ帰ります。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:126f",
+   "addr": "0x126f",
+   "ref": "0x128b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ね、途中まででもいいから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1293",
+   "addr": "0x1293",
+   "ref": "0x12a5",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "送ってくれる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:12bf",
+   "addr": "0x12bf",
+   "ref": "0x12c4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1323",
+   "addr": "0x1323",
+   "ref": "0x132b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:144c",
+   "addr": "0x144c",
+   "ref": "0x1450",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1458",
+   "addr": "0x1458",
+   "ref": "0x1470",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごめんなさい、今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1478",
+   "addr": "0x1478",
+   "ref": "0x1492",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "散らかってるから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:14ac",
+   "addr": "0x14ac",
+   "ref": "0x14b1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1544",
+   "addr": "0x1544",
+   "ref": "0x154c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1554",
+   "addr": "0x1554",
+   "ref": "0x1561",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10283",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1569",
+   "addr": "0x1569",
+   "ref": "0x158d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "うーん、だったら仕方ないわよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1595",
+   "addr": "0x1595",
+   "ref": "0x15b9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ごめんなさい、突然無理を言って。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:15d3",
+   "addr": "0x15d3",
+   "ref": "0x15d8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1654",
+   "addr": "0x1654",
+   "ref": "0x165c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1664",
+   "addr": "0x1664",
+   "ref": "0x1671",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10284",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1679",
+   "addr": "0x1679",
+   "ref": "0x1699",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "掃除でもしてあげようかなー、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:16a1",
+   "addr": "0x16a1",
+   "ref": "0x16b7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なんて思ったけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:16bf",
+   "addr": "0x16bf",
+   "ref": "0x16e1",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ふふっ、それもお節介かしらね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:16fb",
+   "addr": "0x16fb",
+   "ref": "0x1700",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:177c",
+   "addr": "0x177c",
+   "ref": "0x1784",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:178c",
+   "addr": "0x178c",
+   "ref": "0x1799",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10285",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:17a1",
+   "addr": "0x17a1",
+   "ref": "0x17c3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "じゃあ、私、そろそろ帰ります。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:17cb",
+   "addr": "0x17cb",
+   "ref": "0x17e7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ね、途中まででもいいから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:17ef",
+   "addr": "0x17ef",
+   "ref": "0x1801",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "送ってくれる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:181b",
+   "addr": "0x181b",
+   "ref": "0x1820",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:189c",
+   "addr": "0x189c",
+   "ref": "0x18a4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "gal3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:190f",
+   "addr": "0x190f",
+   "ref": "0x1917",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:191f",
+   "addr": "0x191f",
+   "ref": "0x192c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10286",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1934",
+   "addr": "0x1934",
+   "ref": "0x1950",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今日はどうもありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1958",
+   "addr": "0x1958",
+   "ref": "0x1980",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今度都合の良い時に、お部屋を見せて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:1988",
+   "addr": "0x1988",
+   "ref": "0x19ae",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……それじゃあ、おやすみなさいっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_D3A3:19c8",
+   "addr": "0x19c8",
+   "ref": "0x19cd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_D3A3:1a2c",
+   "addr": "0x1a2c",
+   "ref": "0x1a34",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

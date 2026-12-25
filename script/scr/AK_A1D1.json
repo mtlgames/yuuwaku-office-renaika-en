@@ -1,0 +1,595 @@
+{
+ "file": "AK_A1D1._SP",
+ "entries": [
+  {
+   "id": "AK_A1D1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:00fd",
+   "addr": "0x00fd",
+   "ref": "0x0101",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0109",
+   "addr": "0x0109",
+   "ref": "0x012b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（さて、今度の仕事は、営業部の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0133",
+   "addr": "0x0133",
+   "ref": "0x0157",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　サポートだ。誰にあいさつすれば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:015f",
+   "addr": "0x015f",
+   "ref": "0x0173",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　いいのかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:018d",
+   "addr": "0x018d",
+   "ref": "0x0192",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:01c3",
+   "addr": "0x01c3",
+   "ref": "0x01c7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:01cf",
+   "addr": "0x01cf",
+   "ref": "0x01f3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プロジェクト推進部から来ました、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:020e",
+   "addr": "0x020e",
+   "ref": "0x0218",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "です。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0223",
+   "addr": "0x0223",
+   "ref": "0x0249",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度の仕事の件でごあいさつに……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0267",
+   "addr": "0x0267",
+   "ref": "0x026c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:030b",
+   "addr": "0x030b",
+   "ref": "0x0313",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:031b",
+   "addr": "0x031b",
+   "ref": "0x0328",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04284",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0330",
+   "addr": "0x0330",
+   "ref": "0x0358",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "営業部の責任者は、今、席を外しており",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0360",
+   "addr": "0x0360",
+   "ref": "0x0388",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ます。あ、でも、その件は私も担当者の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0390",
+   "addr": "0x0390",
+   "ref": "0x03b6",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ひとりですので、私がうかがいます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:03d0",
+   "addr": "0x03d0",
+   "ref": "0x03d5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:047f",
+   "addr": "0x047f",
+   "ref": "0x0487",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:048f",
+   "addr": "0x048f",
+   "ref": "0x049c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04285",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:04a4",
+   "addr": "0x04a4",
+   "ref": "0x04c0",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私は秋月杏子といいます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:04c8",
+   "addr": "0x04c8",
+   "ref": "0x04e2",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "よろしくお願いします。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:04ea",
+   "addr": "0x04ea",
+   "ref": "0x0510",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "え、と、プロジェクト推進部の……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:052a",
+   "addr": "0x052a",
+   "ref": "0x052f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0577",
+   "addr": "0x0577",
+   "ref": "0x057b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0596",
+   "addr": "0x0596",
+   "ref": "0x05b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "です。サポート中は、オレが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:05bf",
+   "addr": "0x05bf",
+   "ref": "0x05e5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "推進部と営業部の連絡役もするので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:05ed",
+   "addr": "0x05ed",
+   "ref": "0x0615",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これからよく顔を出します。よろしく！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0633",
+   "addr": "0x0633",
+   "ref": "0x0638",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0680",
+   "addr": "0x0680",
+   "ref": "0x0688",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0690",
+   "addr": "0x0690",
+   "ref": "0x069d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04286",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:06a5",
+   "addr": "0x06a5",
+   "ref": "0x06c9",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あ、私もそうなんだ。連絡役とか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:06d1",
+   "addr": "0x06d1",
+   "ref": "0x06ef",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "雑用とか後片付けとか……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:06f7",
+   "addr": "0x06f7",
+   "ref": "0x0717",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "いろいろ、教えてくださいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0731",
+   "addr": "0x0731",
+   "ref": "0x0736",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:077e",
+   "addr": "0x077e",
+   "ref": "0x0782",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:078a",
+   "addr": "0x078a",
+   "ref": "0x07ae",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレも、わからないことがたくさん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:07b6",
+   "addr": "0x07b6",
+   "ref": "0x07da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あるから、協力しあおうよ。こんな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:07e2",
+   "addr": "0x07e2",
+   "ref": "0x0808",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ステキなコが担当で、良かったなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0822",
+   "addr": "0x0822",
+   "ref": "0x0827",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:08ba",
+   "addr": "0x08ba",
+   "ref": "0x08c2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:08ca",
+   "addr": "0x08ca",
+   "ref": "0x08d7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04287",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:08df",
+   "addr": "0x08df",
+   "ref": "0x0907",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "えっ……。またまた、うまいんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0922",
+   "addr": "0x0922",
+   "ref": "0x0936",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "さんこそ、頼りに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0941",
+   "addr": "0x0941",
+   "ref": "0x0963",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "なりそうな人で、安心しました。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0983",
+   "addr": "0x0983",
+   "ref": "0x0988",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:09d0",
+   "addr": "0x09d0",
+   "ref": "0x09d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:09dc",
+   "addr": "0x09dc",
+   "ref": "0x0a02",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレのことは、名前で呼んでくれると",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0a0a",
+   "addr": "0x0a0a",
+   "ref": "0x0a32",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うれしいな。じゃ、戻ります。営業部の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0a3a",
+   "addr": "0x0a3a",
+   "ref": "0x0a5e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "責任者によろしく伝えてください。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0a78",
+   "addr": "0x0a78",
+   "ref": "0x0a7d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0b10",
+   "addr": "0x0b10",
+   "ref": "0x0b18",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0b20",
+   "addr": "0x0b20",
+   "ref": "0x0b2d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04288",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0b35",
+   "addr": "0x0b35",
+   "ref": "0x0b53",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "こちらこそ、よろしくお願い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0b5b",
+   "addr": "0x0b5b",
+   "ref": "0x0b69",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "しますね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0b83",
+   "addr": "0x0b83",
+   "ref": "0x0b88",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0bd0",
+   "addr": "0x0bd0",
+   "ref": "0x0bd4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_A1D1:0bdc",
+   "addr": "0x0bdc",
+   "ref": "0x0c02",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（営業部の仕事は、このコと一緒か。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0c0a",
+   "addr": "0x0c0a",
+   "ref": "0x0c26",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　これから、楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_A1D1:0c40",
+   "addr": "0x0c40",
+   "ref": "0x0c45",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

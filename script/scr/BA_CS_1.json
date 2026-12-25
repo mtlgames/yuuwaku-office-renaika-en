@@ -1,0 +1,765 @@
+{
+ "file": "BA_CS_1._SP",
+ "entries": [
+  {
+   "id": "BA_CS_1:007f",
+   "addr": "0x007f",
+   "ref": "0x0087",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00d3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:00db",
+   "addr": "0x00db",
+   "ref": "0x00ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（さて、会議が少し長引いたから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0107",
+   "addr": "0x0107",
+   "ref": "0x0121",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　昼メシは近くの食堂で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0129",
+   "addr": "0x0129",
+   "ref": "0x013f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　済ませておくか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0159",
+   "addr": "0x0159",
+   "ref": "0x015e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:018f",
+   "addr": "0x018f",
+   "ref": "0x0197",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:01c0",
+   "addr": "0x01c0",
+   "ref": "0x01c8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16044",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:026f",
+   "addr": "0x026f",
+   "ref": "0x028f",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "許さん、許さん、許さんぞ！！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0297",
+   "addr": "0x0297",
+   "ref": "0x02bb",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "キサマー！　またも、オレ様の前に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:02c3",
+   "addr": "0x02c3",
+   "ref": "0x02e5",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "立ちはだかろうというのかーっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:02ff",
+   "addr": "0x02ff",
+   "ref": "0x0304",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:034c",
+   "addr": "0x034c",
+   "ref": "0x0350",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0358",
+   "addr": "0x0358",
+   "ref": "0x036c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……オマエ、誰？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0386",
+   "addr": "0x0386",
+   "ref": "0x038b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:03bc",
+   "addr": "0x03bc",
+   "ref": "0x03c4",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:041b",
+   "addr": "0x041b",
+   "ref": "0x0423",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:042b",
+   "addr": "0x042b",
+   "ref": "0x0438",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16045",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0440",
+   "addr": "0x0440",
+   "ref": "0x0466",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "がびーん！　この、宿命のライバル、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:046e",
+   "addr": "0x046e",
+   "ref": "0x048c",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "馬場晴夫様を忘れるとはっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:04a6",
+   "addr": "0x04a6",
+   "ref": "0x04ab",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:04dc",
+   "addr": "0x04dc",
+   "ref": "0x04e4",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0524",
+   "addr": "0x0524",
+   "ref": "0x052c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0534",
+   "addr": "0x0534",
+   "ref": "0x0541",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0549",
+   "addr": "0x0549",
+   "ref": "0x0571",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "オレ様は忘れない！　まだ研修期間中の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0579",
+   "addr": "0x0579",
+   "ref": "0x059b",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "４月２日の１２時１８分３２秒！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:05b5",
+   "addr": "0x05b5",
+   "ref": "0x05ba",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:05eb",
+   "addr": "0x05eb",
+   "ref": "0x05f3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0633",
+   "addr": "0x0633",
+   "ref": "0x063b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0643",
+   "addr": "0x0643",
+   "ref": "0x0650",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0658",
+   "addr": "0x0658",
+   "ref": "0x0680",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "勇気を出して、ここで一番高いすき焼き",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0688",
+   "addr": "0x0688",
+   "ref": "0x06ac",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "定食を注文したのに、キサマが先に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:06b4",
+   "addr": "0x06b4",
+   "ref": "0x06dc",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "注文したせいで、品切れになったのだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:06f6",
+   "addr": "0x06f6",
+   "ref": "0x06fb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:072c",
+   "addr": "0x072c",
+   "ref": "0x0734",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:073c",
+   "addr": "0x073c",
+   "ref": "0x0749",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16048",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0751",
+   "addr": "0x0751",
+   "ref": "0x0777",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "入社試験で、オレ様の解答用紙が足り",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:077f",
+   "addr": "0x077f",
+   "ref": "0x07a5",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "ないトラブルがあった時も、キサマは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:07ad",
+   "addr": "0x07ad",
+   "ref": "0x07d5",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "前の席でのうのうと試験を受けていた！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:07ef",
+   "addr": "0x07ef",
+   "ref": "0x07f4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0825",
+   "addr": "0x0825",
+   "ref": "0x082d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:086d",
+   "addr": "0x086d",
+   "ref": "0x0875",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:087d",
+   "addr": "0x087d",
+   "ref": "0x088a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16049",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0892",
+   "addr": "0x0892",
+   "ref": "0x08ba",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "……同じ部署に配属された今、２度ある",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:08c2",
+   "addr": "0x08c2",
+   "ref": "0x08ea",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "ことはきっと３度ある。だが次は、オレ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:08f2",
+   "addr": "0x08f2",
+   "ref": "0x0918",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "様がキサマの前に立ちはだかる番だ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0932",
+   "addr": "0x0932",
+   "ref": "0x0937",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:097f",
+   "addr": "0x097f",
+   "ref": "0x0983",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:098b",
+   "addr": "0x098b",
+   "ref": "0x09ad",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……立ちはだかるのはいいけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:09b5",
+   "addr": "0x09b5",
+   "ref": "0x09d5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オマエ、うどんがのびてるぞ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:09ef",
+   "addr": "0x09ef",
+   "ref": "0x09f4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0a25",
+   "addr": "0x0a25",
+   "ref": "0x0a2d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0a84",
+   "addr": "0x0a84",
+   "ref": "0x0a8c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0a94",
+   "addr": "0x0a94",
+   "ref": "0x0aa1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16050",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0aa9",
+   "addr": "0x0aa9",
+   "ref": "0x0ad1",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "しまった！　おのれ、またしても……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0aeb",
+   "addr": "0x0aeb",
+   "ref": "0x0af0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0b21",
+   "addr": "0x0b21",
+   "ref": "0x0b29",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0b69",
+   "addr": "0x0b69",
+   "ref": "0x0b71",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0b79",
+   "addr": "0x0b79",
+   "ref": "0x0b86",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16051",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0b8e",
+   "addr": "0x0b8e",
+   "ref": "0x0ba8",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "この、うどんのうらみ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0bb0",
+   "addr": "0x0bb0",
+   "ref": "0x0bc8",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "きっと晴らしてやる！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0bd0",
+   "addr": "0x0bd0",
+   "ref": "0x0be0",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "さらばだっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0bfa",
+   "addr": "0x0bfa",
+   "ref": "0x0bff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0c5e",
+   "addr": "0x0c5e",
+   "ref": "0x0c62",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0c6a",
+   "addr": "0x0c6a",
+   "ref": "0x0c8c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……ドンブリかかえて、走って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0c94",
+   "addr": "0x0c94",
+   "ref": "0x0cb6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　行ってしまった。馬場晴夫か、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0cbe",
+   "addr": "0x0cbe",
+   "ref": "0x0ce4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　困ったヤツが同期にいるものだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0cfe",
+   "addr": "0x0cfe",
+   "ref": "0x0d03",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0d34",
+   "addr": "0x0d34",
+   "ref": "0x0d3c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0d84",
+   "addr": "0x0d84",
+   "ref": "0x0d88",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_CS_1:0d90",
+   "addr": "0x0d90",
+   "ref": "0x0db2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……話をしてる間に、昼メシに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0dba",
+   "addr": "0x0dba",
+   "ref": "0x0de0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　コショウが山ほどかけられていた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0de8",
+   "addr": "0x0de8",
+   "ref": "0x0dfe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　馬場のヤロー！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_CS_1:0e18",
+   "addr": "0x0e18",
+   "ref": "0x0e1d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,685 @@
+{
+ "file": "YM_E1D2._SP",
+ "entries": [
+  {
+   "id": "YM_E1D2:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14177",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:026f",
+   "addr": "0x026f",
+   "ref": "0x0287",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "新郎の役は馬場クンが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:028f",
+   "addr": "0x028f",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "担当することになったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0343",
+   "addr": "0x0343",
+   "ref": "0x034b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0353",
+   "addr": "0x0353",
+   "ref": "0x0360",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14180",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:037b",
+   "addr": "0x037b",
+   "ref": "0x0395",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンがもっと頑張れば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:03a0",
+   "addr": "0x03a0",
+   "ref": "0x03c0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "よかったのにね。でも、お陰で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:03c8",
+   "addr": "0x03c8",
+   "ref": "0x03ea",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "イベントはうまくいきそうだわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:040a",
+   "addr": "0x040a",
+   "ref": "0x040f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:046e",
+   "addr": "0x046e",
+   "ref": "0x0477",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:04bf",
+   "addr": "0x04bf",
+   "ref": "0x04c3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04d7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:04df",
+   "addr": "0x04df",
+   "ref": "0x04ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0519",
+   "addr": "0x0519",
+   "ref": "0x051e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:054f",
+   "addr": "0x054f",
+   "ref": "0x0557",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:05d9",
+   "addr": "0x05d9",
+   "ref": "0x05e1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:05e9",
+   "addr": "0x05e9",
+   "ref": "0x05f6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10152",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:05fe",
+   "addr": "0x05fe",
+   "ref": "0x0608",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ここが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0624",
+   "addr": "0x0624",
+   "ref": "0x0632",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンが最初",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:063d",
+   "addr": "0x063d",
+   "ref": "0x0663",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "に配属された、プロジェクト推進部が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:066b",
+   "addr": "0x066b",
+   "ref": "0x0689",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あったオフィスなのね……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:06a9",
+   "addr": "0x06a9",
+   "ref": "0x06ae",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:06df",
+   "addr": "0x06df",
+   "ref": "0x06e7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:06ef",
+   "addr": "0x06ef",
+   "ref": "0x06fc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10153",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0704",
+   "addr": "0x0704",
+   "ref": "0x072c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "３年前、ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0734",
+   "addr": "0x0734",
+   "ref": "0x0746",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "成功して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0760",
+   "addr": "0x0760",
+   "ref": "0x0765",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0796",
+   "addr": "0x0796",
+   "ref": "0x079e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:07a6",
+   "addr": "0x07a6",
+   "ref": "0x07b3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10158",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:07ce",
+   "addr": "0x07ce",
+   "ref": "0x07d8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:07e3",
+   "addr": "0x07e3",
+   "ref": "0x07ff",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今も相変わらず平社員ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:081d",
+   "addr": "0x081d",
+   "ref": "0x0822",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0853",
+   "addr": "0x0853",
+   "ref": "0x085b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0863",
+   "addr": "0x0863",
+   "ref": "0x0870",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10163",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0878",
+   "addr": "0x0878",
+   "ref": "0x089e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "私たち、ただの知り合いだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:08b8",
+   "addr": "0x08b8",
+   "ref": "0x08bd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:08ee",
+   "addr": "0x08ee",
+   "ref": "0x08f6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:08fe",
+   "addr": "0x08fe",
+   "ref": "0x090b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10169",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0913",
+   "addr": "0x0913",
+   "ref": "0x0937",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "これからよき同僚でいましょうね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0951",
+   "addr": "0x0951",
+   "ref": "0x0956",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0987",
+   "addr": "0x0987",
+   "ref": "0x098f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0997",
+   "addr": "0x0997",
+   "ref": "0x09a4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10201",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:09bf",
+   "addr": "0x09bf",
+   "ref": "0x09c9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:09d4",
+   "addr": "0x09d4",
+   "ref": "0x09f4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "人間関係って、大事なことよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0a12",
+   "addr": "0x0a12",
+   "ref": "0x0a17",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0a48",
+   "addr": "0x0a48",
+   "ref": "0x0a50",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0a58",
+   "addr": "0x0a58",
+   "ref": "0x0a65",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10213",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0a6d",
+   "addr": "0x0a6d",
+   "ref": "0x0a93",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "人は１人では生きていけないわ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0a9b",
+   "addr": "0x0a9b",
+   "ref": "0x0abf",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "もう少し、考えたほうがいいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0ad9",
+   "addr": "0x0ad9",
+   "ref": "0x0ade",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0b0f",
+   "addr": "0x0b0f",
+   "ref": "0x0b17",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0b1f",
+   "addr": "0x0b1f",
+   "ref": "0x0b2c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10202",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0b34",
+   "addr": "0x0b34",
+   "ref": "0x0b5c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あなたにとっては、余計なことだったか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0b64",
+   "addr": "0x0b64",
+   "ref": "0x0b8c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "しら……。でも、もう１度考えてみて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0b94",
+   "addr": "0x0b94",
+   "ref": "0x0bb4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それじゃあ、さようなら……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_E1D2:0bce",
+   "addr": "0x0bce",
+   "ref": "0x0bd3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_E1D2:0c1b",
+   "addr": "0x0c1b",
+   "ref": "0x0c24",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

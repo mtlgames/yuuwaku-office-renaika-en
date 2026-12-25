@@ -1,0 +1,305 @@
+{
+ "file": "SAVELOAD._SP",
+ "entries": [
+  {
+   "id": "SAVELOAD:002f",
+   "addr": "0x002f",
+   "ref": "0x004b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードチェック中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:0065",
+   "addr": "0x0065",
+   "ref": "0x0070",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardchk",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:00ca",
+   "addr": "0x00ca",
+   "ref": "0x00d6",
+   "box": "func:clear",
+   "speaker": "",
+   "jp": "SaveItem",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0317",
+   "addr": "0x0317",
+   "ref": "0x032a",
+   "box": "func:sprintf",
+   "speaker": "",
+   "jp": "%u-%02u-%02u %s",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0390",
+   "addr": "0x0390",
+   "ref": "0x03a2",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "－－－－－－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:03ee",
+   "addr": "0x03ee",
+   "ref": "0x03fa",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "SaveItem",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:045e",
+   "addr": "0x045e",
+   "ref": "0x0482",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ロードするデータを選んでください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:04a1",
+   "addr": "0x04a1",
+   "ref": "0x04c3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブする場所を選んでください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05dd",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ロードしますか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:05fc",
+   "addr": "0x05fc",
+   "ref": "0x0610",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブしますか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:06b2",
+   "addr": "0x06b2",
+   "ref": "0x06c2",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ロード中です",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:06ca",
+   "addr": "0x06ca",
+   "ref": "0x06f0",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードを抜かないでください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:070a",
+   "addr": "0x070a",
+   "ref": "0x0716",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardload",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0735",
+   "addr": "0x0735",
+   "ref": "0x0745",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブ中です",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:074d",
+   "addr": "0x074d",
+   "ref": "0x0773",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードを抜かないでください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:078d",
+   "addr": "0x078d",
+   "ref": "0x0799",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardsave",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0860",
+   "addr": "0x0860",
+   "ref": "0x087e",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "セーブデータがありません。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:0886",
+   "addr": "0x0886",
+   "ref": "0x088b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:08c1",
+   "addr": "0x08c1",
+   "ref": "0x08df",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードがありません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:08e7",
+   "addr": "0x08e7",
+   "ref": "0x08ec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0922",
+   "addr": "0x0922",
+   "ref": "0x0942",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードが壊れています",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:094a",
+   "addr": "0x094a",
+   "ref": "0x094f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0985",
+   "addr": "0x0985",
+   "ref": "0x09a1",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "空きブロックが足りません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:09a9",
+   "addr": "0x09a9",
+   "ref": "0x09ae",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:09e4",
+   "addr": "0x09e4",
+   "ref": "0x0a00",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブデータがありません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:0a08",
+   "addr": "0x0a08",
+   "ref": "0x0a0d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0a43",
+   "addr": "0x0a43",
+   "ref": "0x0a65",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードが交換されました",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:0a6d",
+   "addr": "0x0a6d",
+   "ref": "0x0a72",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SAVELOAD:0aa8",
+   "addr": "0x0aa8",
+   "ref": "0x0ac2",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "チェックに失敗しました",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SAVELOAD:0aca",
+   "addr": "0x0aca",
+   "ref": "0x0acf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

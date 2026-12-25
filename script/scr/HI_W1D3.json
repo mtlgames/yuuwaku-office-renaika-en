@@ -1,0 +1,475 @@
+{
+ "file": "HI_W1D3._SP",
+ "entries": [
+  {
+   "id": "HI_W1D3:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "shp0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:011a",
+   "addr": "0x011a",
+   "ref": "0x0122",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:012a",
+   "addr": "0x012a",
+   "ref": "0x0137",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12586",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:013f",
+   "addr": "0x013f",
+   "ref": "0x015d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "せんぱぁーい、こんにちは。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0165",
+   "addr": "0x0165",
+   "ref": "0x0187",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "こんなところで先輩に会えるとは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:018f",
+   "addr": "0x018f",
+   "ref": "0x01ab",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "思っていませんでしたぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:01c5",
+   "addr": "0x01c5",
+   "ref": "0x01ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:01fb",
+   "addr": "0x01fb",
+   "ref": "0x0203",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:020b",
+   "addr": "0x020b",
+   "ref": "0x0218",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12600",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0220",
+   "addr": "0x0220",
+   "ref": "0x023c",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "どこ行かれるんですかぁ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:026d",
+   "addr": "0x026d",
+   "ref": "0x0287",
+   "box": "select",
+   "speaker": "",
+   "jp": "あえるような予感がして",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:028f",
+   "addr": "0x028f",
+   "ref": "0x02a9",
+   "box": "select",
+   "speaker": "",
+   "jp": "ただ、通りかかっただけ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:03da",
+   "addr": "0x03da",
+   "ref": "0x03de",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:03e6",
+   "addr": "0x03e6",
+   "ref": "0x040e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なんとなく、あえるような予感がして。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0428",
+   "addr": "0x0428",
+   "ref": "0x042d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0475",
+   "addr": "0x0475",
+   "ref": "0x047d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0485",
+   "addr": "0x0485",
+   "ref": "0x0492",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12587",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:049a",
+   "addr": "0x049a",
+   "ref": "0x04bc",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "まったまたぁ。そんなジョーダン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:04c4",
+   "addr": "0x04c4",
+   "ref": "0x04e0",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ばっかり言うんだからぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:04e8",
+   "addr": "0x04e8",
+   "ref": "0x0504",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "口うまいな、先輩は……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:051e",
+   "addr": "0x051e",
+   "ref": "0x0523",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0616",
+   "addr": "0x0616",
+   "ref": "0x061a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0622",
+   "addr": "0x0622",
+   "ref": "0x0642",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ただ、通りかかっただけだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:065c",
+   "addr": "0x065c",
+   "ref": "0x0661",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:06a9",
+   "addr": "0x06a9",
+   "ref": "0x06b1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:06b9",
+   "addr": "0x06b9",
+   "ref": "0x06c6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12588",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:06ce",
+   "addr": "0x06ce",
+   "ref": "0x06e0",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "偶然ですねぇ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:06e8",
+   "addr": "0x06e8",
+   "ref": "0x0700",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩とは、なんとなく",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0708",
+   "addr": "0x0708",
+   "ref": "0x071e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "縁があるのかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0738",
+   "addr": "0x0738",
+   "ref": "0x073d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0785",
+   "addr": "0x0785",
+   "ref": "0x0789",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0791",
+   "addr": "0x0791",
+   "ref": "0x07a9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そーかもしれないよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:07c3",
+   "addr": "0x07c3",
+   "ref": "0x07c8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0810",
+   "addr": "0x0810",
+   "ref": "0x0818",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0820",
+   "addr": "0x0820",
+   "ref": "0x082d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12589",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:0835",
+   "addr": "0x0835",
+   "ref": "0x0843",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "うっふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:084b",
+   "addr": "0x084b",
+   "ref": "0x0861",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩って、ホントに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0869",
+   "addr": "0x0869",
+   "ref": "0x0881",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "おもしろい人ですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:089b",
+   "addr": "0x089b",
+   "ref": "0x08a0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:08f8",
+   "addr": "0x08f8",
+   "ref": "0x0900",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0908",
+   "addr": "0x0908",
+   "ref": "0x0915",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12590",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:091d",
+   "addr": "0x091d",
+   "ref": "0x0945",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃあ、私はこれで失礼しまぁす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:095f",
+   "addr": "0x095f",
+   "ref": "0x0964",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:09c3",
+   "addr": "0x09c3",
+   "ref": "0x09c7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_W1D3:09cf",
+   "addr": "0x09cf",
+   "ref": "0x09e7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（天音ちゃんと会えて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:09ef",
+   "addr": "0x09ef",
+   "ref": "0x0a07",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ラッキーだったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_W1D3:0a21",
+   "addr": "0x0a21",
+   "ref": "0x0a26",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

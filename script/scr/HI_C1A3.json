@@ -1,0 +1,615 @@
+{
+ "file": "HI_C1A3._SP",
+ "entries": [
+  {
+   "id": "HI_C1A3:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:011a",
+   "addr": "0x011a",
+   "ref": "0x0122",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:012a",
+   "addr": "0x012a",
+   "ref": "0x0137",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12160",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:013f",
+   "addr": "0x013f",
+   "ref": "0x0165",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "せんぱぁーい、食事まだなんでしょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:016d",
+   "addr": "0x016d",
+   "ref": "0x018b",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "つきあってもらえませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:01bc",
+   "addr": "0x01bc",
+   "ref": "0x01d0",
+   "box": "select",
+   "speaker": "",
+   "jp": "うん、付き合うよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:01d8",
+   "addr": "0x01d8",
+   "ref": "0x01f0",
+   "box": "select",
+   "speaker": "",
+   "jp": "手がはなせなくて……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0321",
+   "addr": "0x0321",
+   "ref": "0x0325",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:032d",
+   "addr": "0x032d",
+   "ref": "0x0343",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、付き合うよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:034b",
+   "addr": "0x034b",
+   "ref": "0x0369",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃ、どこに行こうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0383",
+   "addr": "0x0383",
+   "ref": "0x0388",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:041b",
+   "addr": "0x041b",
+   "ref": "0x0423",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:042b",
+   "addr": "0x042b",
+   "ref": "0x0438",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12169",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0440",
+   "addr": "0x0440",
+   "ref": "0x0464",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "いつもおごってもらっているから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:046c",
+   "addr": "0x046c",
+   "ref": "0x0490",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "今日は私が先輩にごちそうしようと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0498",
+   "addr": "0x0498",
+   "ref": "0x04ae",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "思っているんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:04c8",
+   "addr": "0x04c8",
+   "ref": "0x04cd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0515",
+   "addr": "0x0515",
+   "ref": "0x051d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:057c",
+   "addr": "0x057c",
+   "ref": "0x0584",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:058c",
+   "addr": "0x058c",
+   "ref": "0x0599",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12170",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:05a1",
+   "addr": "0x05a1",
+   "ref": "0x05bf",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "……おいしかったですか？　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:05c7",
+   "addr": "0x05c7",
+   "ref": "0x05e1",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩、遠慮してあんまり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:05e9",
+   "addr": "0x05e9",
+   "ref": "0x05ff",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "食べないんだもん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0619",
+   "addr": "0x0619",
+   "ref": "0x061e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0666",
+   "addr": "0x0666",
+   "ref": "0x066a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0672",
+   "addr": "0x0672",
+   "ref": "0x0694",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いや、気持ちだけでうれしいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:06ae",
+   "addr": "0x06ae",
+   "ref": "0x06b3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0746",
+   "addr": "0x0746",
+   "ref": "0x074e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0756",
+   "addr": "0x0756",
+   "ref": "0x0763",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12171",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:076b",
+   "addr": "0x076b",
+   "ref": "0x0791",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "これで、しばらくは安心しておごって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0799",
+   "addr": "0x0799",
+   "ref": "0x07b5",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もらえるってものですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:07cf",
+   "addr": "0x07cf",
+   "ref": "0x07d4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0805",
+   "addr": "0x0805",
+   "ref": "0x080d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0815",
+   "addr": "0x0815",
+   "ref": "0x0822",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12172",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:082a",
+   "addr": "0x082a",
+   "ref": "0x084e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あは、ジョーダンですよ。……あ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0856",
+   "addr": "0x0856",
+   "ref": "0x0878",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私、仕事あるから、そろそろ帰ら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0880",
+   "addr": "0x0880",
+   "ref": "0x08a2",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "なくっちゃ……。失礼しまぁす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:08bc",
+   "addr": "0x08bc",
+   "ref": "0x08c1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0920",
+   "addr": "0x0920",
+   "ref": "0x0924",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:092c",
+   "addr": "0x092c",
+   "ref": "0x0946",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:094e",
+   "addr": "0x094e",
+   "ref": "0x0966",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　格別な味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0980",
+   "addr": "0x0980",
+   "ref": "0x0985",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0a78",
+   "addr": "0x0a78",
+   "ref": "0x0a7c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0a84",
+   "addr": "0x0a84",
+   "ref": "0x0aaa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごめん、今は手がはなせなくて……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0ac4",
+   "addr": "0x0ac4",
+   "ref": "0x0ac9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0b5c",
+   "addr": "0x0b5c",
+   "ref": "0x0b64",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0b6c",
+   "addr": "0x0b6c",
+   "ref": "0x0b79",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12182",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0b81",
+   "addr": "0x0b81",
+   "ref": "0x0b95",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "そうなんですか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0b9d",
+   "addr": "0x0b9d",
+   "ref": "0x0bbd",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃしかたありませんね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0bc5",
+   "addr": "0x0bc5",
+   "ref": "0x0be1",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、また今度……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0bfb",
+   "addr": "0x0bfb",
+   "ref": "0x0c00",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0c5f",
+   "addr": "0x0c5f",
+   "ref": "0x0c63",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0c6b",
+   "addr": "0x0c6b",
+   "ref": "0x0c8d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（うーん、悪いことをしたかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0c95",
+   "addr": "0x0c95",
+   "ref": "0x0cb5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　……さて、そろそろ昼メシを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0cbd",
+   "addr": "0x0cbd",
+   "ref": "0x0cd1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　食べに行くか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0ceb",
+   "addr": "0x0ceb",
+   "ref": "0x0cf0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0d21",
+   "addr": "0x0d21",
+   "ref": "0x0d29",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0d71",
+   "addr": "0x0d71",
+   "ref": "0x0d75",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_C1A3:0d7d",
+   "addr": "0x0d7d",
+   "ref": "0x0d97",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0dbd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ちょっとすっぱかったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_C1A3:0dd7",
+   "addr": "0x0dd7",
+   "ref": "0x0ddc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

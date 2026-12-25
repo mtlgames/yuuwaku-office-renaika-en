@@ -1,0 +1,235 @@
+{
+ "file": "CHA_ANIM._SP",
+ "entries": [
+  {
+   "id": "CHA_ANIM:0017",
+   "addr": "0x0017",
+   "ref": "0x001f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CHA_ANIM:0091",
+   "addr": "0x0091",
+   "ref": "0x00aa",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "休日自宅[n]だったっけ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0104",
+   "addr": "0x0104",
+   "ref": "0x0114",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "病気パターン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0129",
+   "addr": "0x0129",
+   "ref": "0x0139",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "休息パターン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:014e",
+   "addr": "0x014e",
+   "ref": "0x015e",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "体操パターン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0173",
+   "addr": "0x0173",
+   "ref": "0x0189",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "身だしなみパターン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:019e",
+   "addr": "0x019e",
+   "ref": "0x01ae",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "ＴＶパターン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:01c3",
+   "addr": "0x01c3",
+   "ref": "0x01d3",
+   "box": "svar:pat",
+   "speaker": "",
+   "jp": "？？？？？？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:01e8",
+   "addr": "0x01e8",
+   "ref": "0x01f6",
+   "box": "svar:mov_pat",
+   "speaker": "",
+   "jp": "右から左へ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:020b",
+   "addr": "0x020b",
+   "ref": "0x0219",
+   "box": "svar:mov_pat",
+   "speaker": "",
+   "jp": "上から下へ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:022e",
+   "addr": "0x022e",
+   "ref": "0x0236",
+   "box": "svar:mov_pat",
+   "speaker": "",
+   "jp": "斜め",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:024b",
+   "addr": "0x024b",
+   "ref": "0x0255",
+   "box": "svar:mov_pat",
+   "speaker": "",
+   "jp": "？？？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:026a",
+   "addr": "0x026a",
+   "ref": "0x0278",
+   "box": "svar:mov_pat",
+   "speaker": "",
+   "jp": "中で止める",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:03b0",
+   "addr": "0x03b0",
+   "ref": "0x03b7",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "pat",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CHA_ANIM:061d",
+   "addr": "0x061d",
+   "ref": "0x0628",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "mov_pat",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CHA_ANIM:0b1c",
+   "addr": "0x0b1c",
+   "ref": "0x0b2c",
+   "box": "select",
+   "speaker": "",
+   "jp": "もーいっかい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0b34",
+   "addr": "0x0b34",
+   "ref": "0x0b44",
+   "box": "select",
+   "speaker": "",
+   "jp": "パターン変え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0b4c",
+   "addr": "0x0b4c",
+   "ref": "0x0b56",
+   "box": "select",
+   "speaker": "",
+   "jp": "おわり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0f3d",
+   "addr": "0x0f3d",
+   "ref": "0x0f5b",
+   "box": "svar:test",
+   "speaker": "",
+   "jp": "○ボタンを押していると動作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:0f6e",
+   "addr": "0x0f6e",
+   "ref": "0x0f76",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "test",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CHA_ANIM:1625",
+   "addr": "0x1625",
+   "ref": "0x1635",
+   "box": "select",
+   "speaker": "",
+   "jp": "もーいっかい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:163d",
+   "addr": "0x163d",
+   "ref": "0x164d",
+   "box": "select",
+   "speaker": "",
+   "jp": "パターン変え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CHA_ANIM:1655",
+   "addr": "0x1655",
+   "ref": "0x165f",
+   "box": "select",
+   "speaker": "",
+   "jp": "おわり",
+   "en": "",
+   "status": ""
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "file": "YM_PVB1._SP",
+ "entries": [
+  {
+   "id": "YM_PVB1:016a",
+   "addr": "0x016a",
+   "ref": "0x0172",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:01f4",
+   "addr": "0x01f4",
+   "ref": "0x01f8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:0200",
+   "addr": "0x0200",
+   "ref": "0x0226",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（ん？　オレ宛に電子メールが届いて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:022e",
+   "addr": "0x022e",
+   "ref": "0x0254",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　るな……女の子からの呼び出しだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:025c",
+   "addr": "0x025c",
+   "ref": "0x027a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ちょっと出かけてこよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0294",
+   "addr": "0x0294",
+   "ref": "0x0299",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:02ca",
+   "addr": "0x02ca",
+   "ref": "0x02d2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:0385",
+   "addr": "0x0385",
+   "ref": "0x038d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0395",
+   "addr": "0x0395",
+   "ref": "0x03a2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10360",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:03aa",
+   "addr": "0x03aa",
+   "ref": "0x03be",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……早く入って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:03da",
+   "addr": "0x03da",
+   "ref": "0x03e4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:03ef",
+   "addr": "0x03ef",
+   "ref": "0x0409",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……ふう。はい、これ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0411",
+   "addr": "0x0411",
+   "ref": "0x0431",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "バレンタインのチョコレート。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0451",
+   "addr": "0x0451",
+   "ref": "0x0456",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:049e",
+   "addr": "0x049e",
+   "ref": "0x04a2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:04aa",
+   "addr": "0x04aa",
+   "ref": "0x04ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "え？、あ、ありがとうございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:04d6",
+   "addr": "0x04d6",
+   "ref": "0x04fc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "な、なにもそんなにあせって渡すこと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0504",
+   "addr": "0x0504",
+   "ref": "0x051a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ないんじゃあ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0534",
+   "addr": "0x0534",
+   "ref": "0x0539",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:056a",
+   "addr": "0x056a",
+   "ref": "0x0572",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05d1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:05d9",
+   "addr": "0x05d9",
+   "ref": "0x05e6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10361",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:05ee",
+   "addr": "0x05ee",
+   "ref": "0x0600",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……え、だって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:061c",
+   "addr": "0x061c",
+   "ref": "0x0626",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0631",
+   "addr": "0x0631",
+   "ref": "0x0659",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "チョコって、役員の人たちの分と比べて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0661",
+   "addr": "0x0661",
+   "ref": "0x0685",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ひとりだけ大きさが違ってて……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:06a5",
+   "addr": "0x06a5",
+   "ref": "0x06aa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:06db",
+   "addr": "0x06db",
+   "ref": "0x06e3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:0723",
+   "addr": "0x0723",
+   "ref": "0x072b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0733",
+   "addr": "0x0733",
+   "ref": "0x0740",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10362",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:0748",
+   "addr": "0x0748",
+   "ref": "0x076a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……て……な、なによう。もう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0784",
+   "addr": "0x0784",
+   "ref": "0x0789",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:07ba",
+   "addr": "0x07ba",
+   "ref": "0x07c2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:07ca",
+   "addr": "0x07ca",
+   "ref": "0x07d7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10363",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PVB1:07df",
+   "addr": "0x07df",
+   "ref": "0x0801",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "もっと話していたかったけど……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0809",
+   "addr": "0x0809",
+   "ref": "0x082b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "誰かくる前にオフィスに戻るわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0833",
+   "addr": "0x0833",
+   "ref": "0x0859",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "また今度ゆっくり、ね。それじゃあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PVB1:0873",
+   "addr": "0x0873",
+   "ref": "0x0878",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

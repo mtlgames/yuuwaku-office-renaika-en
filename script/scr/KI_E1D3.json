@@ -1,0 +1,585 @@
+{
+ "file": "KI_E1D3._SP",
+ "entries": [
+  {
+   "id": "KI_E1D3:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14177",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:026f",
+   "addr": "0x026f",
+   "ref": "0x0287",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "新郎の役は馬場クンが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:028f",
+   "addr": "0x028f",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "担当することになったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:030b",
+   "addr": "0x030b",
+   "ref": "0x0318",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14179",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0333",
+   "addr": "0x0333",
+   "ref": "0x034f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンのせいだとは言わない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:035a",
+   "addr": "0x035a",
+   "ref": "0x0380",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "けど、イベントが成功するかどうか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0388",
+   "addr": "0x0388",
+   "ref": "0x03a8",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "うーん……。微妙なところね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:03c8",
+   "addr": "0x03c8",
+   "ref": "0x03cd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:042c",
+   "addr": "0x042c",
+   "ref": "0x0435",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:047d",
+   "addr": "0x047d",
+   "ref": "0x0481",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0489",
+   "addr": "0x0489",
+   "ref": "0x0495",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:049d",
+   "addr": "0x049d",
+   "ref": "0x04bd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:04d7",
+   "addr": "0x04d7",
+   "ref": "0x04dc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:050d",
+   "addr": "0x050d",
+   "ref": "0x0515",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0597",
+   "addr": "0x0597",
+   "ref": "0x059f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:05a7",
+   "addr": "0x05a7",
+   "ref": "0x05b4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02144",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:05bc",
+   "addr": "0x05bc",
+   "ref": "0x05dc",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ふふっ、なつかしいですよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:05f7",
+   "addr": "0x05f7",
+   "ref": "0x0613",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんの最初に配属された、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:061e",
+   "addr": "0x061e",
+   "ref": "0x0640",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "プロジェクト推進部のオフィス。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0660",
+   "addr": "0x0660",
+   "ref": "0x0665",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0696",
+   "addr": "0x0696",
+   "ref": "0x069e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:06a6",
+   "addr": "0x06a6",
+   "ref": "0x06b3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02157",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:06bb",
+   "addr": "0x06bb",
+   "ref": "0x06e3",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "３年前、ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:06eb",
+   "addr": "0x06eb",
+   "ref": "0x06ff",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "大失敗して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0719",
+   "addr": "0x0719",
+   "ref": "0x071e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:074f",
+   "addr": "0x074f",
+   "ref": "0x0757",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:075f",
+   "addr": "0x075f",
+   "ref": "0x076c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02158",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0787",
+   "addr": "0x0787",
+   "ref": "0x0793",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:079e",
+   "addr": "0x079e",
+   "ref": "0x07c0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "今はきままなフリーターですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:07de",
+   "addr": "0x07de",
+   "ref": "0x07e3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0814",
+   "addr": "0x0814",
+   "ref": "0x081c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0824",
+   "addr": "0x0824",
+   "ref": "0x0831",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02159",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0839",
+   "addr": "0x0839",
+   "ref": "0x085f",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私たち、ただの知り合いだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0879",
+   "addr": "0x0879",
+   "ref": "0x087e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:08af",
+   "addr": "0x08af",
+   "ref": "0x08b7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:08bf",
+   "addr": "0x08bf",
+   "ref": "0x08cc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02166",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:08d4",
+   "addr": "0x08d4",
+   "ref": "0x08f0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "これからは、もうあんまり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:08f8",
+   "addr": "0x08f8",
+   "ref": "0x090e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "会わない方が……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0928",
+   "addr": "0x0928",
+   "ref": "0x092d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:095e",
+   "addr": "0x095e",
+   "ref": "0x0966",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:096e",
+   "addr": "0x096e",
+   "ref": "0x097b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02198",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0983",
+   "addr": "0x0983",
+   "ref": "0x098b",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:09a7",
+   "addr": "0x09a7",
+   "ref": "0x09bf",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんには、もっと合う",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:09ca",
+   "addr": "0x09ca",
+   "ref": "0x09f0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "タイプの人がいるんじゃないかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:09f8",
+   "addr": "0x09f8",
+   "ref": "0x0a16",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……じゃあ、また、いつか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_E1D3:0a36",
+   "addr": "0x0a36",
+   "ref": "0x0a3b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_E1D3:0a83",
+   "addr": "0x0a83",
+   "ref": "0x0a8c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

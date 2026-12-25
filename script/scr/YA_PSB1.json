@@ -1,0 +1,1065 @@
+{
+ "file": "YA_PSB1._SP",
+ "entries": [
+  {
+   "id": "YA_PSB1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00d3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:00db",
+   "addr": "0x00db",
+   "ref": "0x0101",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（あれ？　ＡＭ事業部のオフィスには",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0109",
+   "addr": "0x0109",
+   "ref": "0x0131",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　誰もいないのかな？　それにしても、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0139",
+   "addr": "0x0139",
+   "ref": "0x015d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　この部屋はずいぶん暑いな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0177",
+   "addr": "0x0177",
+   "ref": "0x017c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:01ad",
+   "addr": "0x01ad",
+   "ref": "0x01b7",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ya_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:01d1",
+   "addr": "0x01d1",
+   "ref": "0x01db",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:026c",
+   "addr": "0x026c",
+   "ref": "0x0274",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:027c",
+   "addr": "0x027c",
+   "ref": "0x0289",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00115",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0291",
+   "addr": "0x0291",
+   "ref": "0x0299",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:02b5",
+   "addr": "0x02b5",
+   "ref": "0x02bf",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:02ca",
+   "addr": "0x02ca",
+   "ref": "0x02e2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "やだ、恥ずかしいっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:02ea",
+   "addr": "0x02ea",
+   "ref": "0x0308",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ちょ、ちょっと待っててね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0328",
+   "addr": "0x0328",
+   "ref": "0x032d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0375",
+   "addr": "0x0375",
+   "ref": "0x0379",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0381",
+   "addr": "0x0381",
+   "ref": "0x03a5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あれ？　暑いから、脱ぐところだと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:03ad",
+   "addr": "0x03ad",
+   "ref": "0x03cf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "思ってたのに、着ちゃうのかあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:03e9",
+   "addr": "0x03e9",
+   "ref": "0x03ee",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0436",
+   "addr": "0x0436",
+   "ref": "0x043e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0446",
+   "addr": "0x0446",
+   "ref": "0x0453",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00116",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:045b",
+   "addr": "0x045b",
+   "ref": "0x047f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うん、だって、誰かさんがエッチな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0487",
+   "addr": "0x0487",
+   "ref": "0x04af",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "目つきで見つめるんだもん。なーんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:04b7",
+   "addr": "0x04b7",
+   "ref": "0x04db",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ちょっと自意識過剰だったかなっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:04f5",
+   "addr": "0x04f5",
+   "ref": "0x04fa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0559",
+   "addr": "0x0559",
+   "ref": "0x0561",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:058a",
+   "addr": "0x058a",
+   "ref": "0x0592",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:05da",
+   "addr": "0x05da",
+   "ref": "0x05de",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:05e6",
+   "addr": "0x05e6",
+   "ref": "0x060a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ところで、他の人たちはどこへ行っ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0612",
+   "addr": "0x0612",
+   "ref": "0x063a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちゃったの？　それと、エアコンが全然",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0642",
+   "addr": "0x0642",
+   "ref": "0x0660",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "効いてないようだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:067a",
+   "addr": "0x067a",
+   "ref": "0x067f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:06b0",
+   "addr": "0x06b0",
+   "ref": "0x06b8",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:070f",
+   "addr": "0x070f",
+   "ref": "0x0717",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:071f",
+   "addr": "0x071f",
+   "ref": "0x072c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00117",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0734",
+   "addr": "0x0734",
+   "ref": "0x075a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うん、エアコン、故障しちゃったんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0762",
+   "addr": "0x0762",
+   "ref": "0x0788",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よね。だから、みんな空いてる会議室",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0790",
+   "addr": "0x0790",
+   "ref": "0x07b0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "とか喫茶店に退避したみたい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:07ca",
+   "addr": "0x07ca",
+   "ref": "0x07cf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0800",
+   "addr": "0x0800",
+   "ref": "0x0808",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0831",
+   "addr": "0x0831",
+   "ref": "0x0839",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0841",
+   "addr": "0x0841",
+   "ref": "0x084e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00118",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0856",
+   "addr": "0x0856",
+   "ref": "0x087a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私は急ぎの仕事があって、パソコン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0882",
+   "addr": "0x0882",
+   "ref": "0x08a4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "使わないとまとめられないから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:08ac",
+   "addr": "0x08ac",
+   "ref": "0x08ca",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "オフィスでお留守番なんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:08fb",
+   "addr": "0x08fb",
+   "ref": "0x0915",
+   "box": "select",
+   "speaker": "",
+   "jp": "飲み物買ってこようか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:091d",
+   "addr": "0x091d",
+   "ref": "0x0939",
+   "box": "select",
+   "speaker": "",
+   "jp": "服を脱がしてあげようか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:09ad",
+   "addr": "0x09ad",
+   "ref": "0x09b1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:09b9",
+   "addr": "0x09b9",
+   "ref": "0x09dd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "冷たい飲み物でも買ってこようか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:09f7",
+   "addr": "0x09f7",
+   "ref": "0x09fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0a95",
+   "addr": "0x0a95",
+   "ref": "0x0a9d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0aa5",
+   "addr": "0x0aa5",
+   "ref": "0x0ab2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00125",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0aba",
+   "addr": "0x0aba",
+   "ref": "0x0ae0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あー、お願いっ。私、アイスティーが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0ae8",
+   "addr": "0x0ae8",
+   "ref": "0x0b10",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "いいなっ。ストレートの。助かるなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0b2a",
+   "addr": "0x0b2a",
+   "ref": "0x0b2f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0b60",
+   "addr": "0x0b60",
+   "ref": "0x0b68",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0b99",
+   "addr": "0x0b99",
+   "ref": "0x0ba1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0ba9",
+   "addr": "0x0ba9",
+   "ref": "0x0bb6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00120",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0bbe",
+   "addr": "0x0bbe",
+   "ref": "0x0be6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ふう、ひと休みしようかな。こう忙しい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0bee",
+   "addr": "0x0bee",
+   "ref": "0x0c10",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "時って、ふと、なにもかも忘れて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0c18",
+   "addr": "0x0c18",
+   "ref": "0x0c3a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "旅行したくなっちゃうことない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0c54",
+   "addr": "0x0c54",
+   "ref": "0x0c59",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0c8a",
+   "addr": "0x0c8a",
+   "ref": "0x0c92",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0cbb",
+   "addr": "0x0cbb",
+   "ref": "0x0cc3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0ccb",
+   "addr": "0x0ccb",
+   "ref": "0x0cd8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00121",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0ce0",
+   "addr": "0x0ce0",
+   "ref": "0x0d06",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "前は旅行とかよく行ってたんだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0d0e",
+   "addr": "0x0d0e",
+   "ref": "0x0d2c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "最近は家と会社の往復だけに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0d34",
+   "addr": "0x0d34",
+   "ref": "0x0d4c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "なっちゃってて……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0d66",
+   "addr": "0x0d66",
+   "ref": "0x0d6b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0db3",
+   "addr": "0x0db3",
+   "ref": "0x0db7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0dbf",
+   "addr": "0x0dbf",
+   "ref": "0x0de1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうなんだ。それじゃあ、今度、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0de9",
+   "addr": "0x0de9",
+   "ref": "0x0e03",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に遊びに行こうよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0e1d",
+   "addr": "0x0e1d",
+   "ref": "0x0e22",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0e53",
+   "addr": "0x0e53",
+   "ref": "0x0e5b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0eb2",
+   "addr": "0x0eb2",
+   "ref": "0x0eba",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0ec2",
+   "addr": "0x0ec2",
+   "ref": "0x0ecf",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00122",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0ed7",
+   "addr": "0x0ed7",
+   "ref": "0x0ef5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それって、デートのお誘い？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0efd",
+   "addr": "0x0efd",
+   "ref": "0x0f09",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0f25",
+   "addr": "0x0f25",
+   "ref": "0x0f35",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンとなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0f40",
+   "addr": "0x0f40",
+   "ref": "0x0f5c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "遊びに行ってもいいかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0f7c",
+   "addr": "0x0f7c",
+   "ref": "0x0f81",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0fb2",
+   "addr": "0x0fb2",
+   "ref": "0x0fba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:0fe3",
+   "addr": "0x0fe3",
+   "ref": "0x0feb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:0ff3",
+   "addr": "0x0ff3",
+   "ref": "0x1000",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00124",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1008",
+   "addr": "0x1008",
+   "ref": "0x102e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、そろそろ仕事に戻るね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:1036",
+   "addr": "0x1036",
+   "ref": "0x1054",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "アイスティー、ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:106f",
+   "addr": "0x106f",
+   "ref": "0x108d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンも、仕事がんばってね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:10b0",
+   "addr": "0x10b0",
+   "ref": "0x10b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1130",
+   "addr": "0x1130",
+   "ref": "0x1134",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:113c",
+   "addr": "0x113c",
+   "ref": "0x114e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "暑そうだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:1156",
+   "addr": "0x1156",
+   "ref": "0x1172",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "服を脱がしてあげようか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:118c",
+   "addr": "0x118c",
+   "ref": "0x1191",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1213",
+   "addr": "0x1213",
+   "ref": "0x121b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1272",
+   "addr": "0x1272",
+   "ref": "0x127a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:1282",
+   "addr": "0x1282",
+   "ref": "0x128f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00126",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1297",
+   "addr": "0x1297",
+   "ref": "0x12bb",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そうね……えっ、あ、やだやだっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:12c3",
+   "addr": "0x12c3",
+   "ref": "0x12e5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "もう、人が暑さでボンヤリしてる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:12ed",
+   "addr": "0x12ed",
+   "ref": "0x130f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "からって、なに言い出すかなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:1329",
+   "addr": "0x1329",
+   "ref": "0x132e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:135f",
+   "addr": "0x135f",
+   "ref": "0x1367",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:1390",
+   "addr": "0x1390",
+   "ref": "0x1398",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:13a0",
+   "addr": "0x13a0",
+   "ref": "0x13ad",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00127",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_PSB1:13b5",
+   "addr": "0x13b5",
+   "ref": "0x13d7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "さあて、ちょっとひと休みして、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:13df",
+   "addr": "0x13df",
+   "ref": "0x1403",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "冷たい飲み物でも買ってこよっと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:140b",
+   "addr": "0x140b",
+   "ref": "0x1425",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、またねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_PSB1:143f",
+   "addr": "0x143f",
+   "ref": "0x1444",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

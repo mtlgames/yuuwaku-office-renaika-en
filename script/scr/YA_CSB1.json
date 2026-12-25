@@ -1,0 +1,935 @@
+{
+ "file": "YA_CSB1._SP",
+ "entries": [
+  {
+   "id": "YA_CSB1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00d7",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0168",
+   "addr": "0x0168",
+   "ref": "0x0170",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0178",
+   "addr": "0x0178",
+   "ref": "0x0185",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00454",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:018d",
+   "addr": "0x018d",
+   "ref": "0x0195",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:01b1",
+   "addr": "0x01b1",
+   "ref": "0x01c3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン。これから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:01ce",
+   "addr": "0x01ce",
+   "ref": "0x01ea",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "お昼ご飯、食べに行くの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:021f",
+   "addr": "0x021f",
+   "ref": "0x0235",
+   "box": "select",
+   "speaker": "",
+   "jp": "一緒に食べに行こう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:023d",
+   "addr": "0x023d",
+   "ref": "0x024f",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシおごるよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0257",
+   "addr": "0x0257",
+   "ref": "0x026d",
+   "box": "select",
+   "speaker": "",
+   "jp": "まだ出られないんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:02e1",
+   "addr": "0x02e1",
+   "ref": "0x02e5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:02ed",
+   "addr": "0x02ed",
+   "ref": "0x030f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん！　一緒に食べに行こうよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0329",
+   "addr": "0x0329",
+   "ref": "0x032e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:035f",
+   "addr": "0x035f",
+   "ref": "0x0367",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:03be",
+   "addr": "0x03be",
+   "ref": "0x03c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:03ce",
+   "addr": "0x03ce",
+   "ref": "0x03db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00455",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:03e3",
+   "addr": "0x03e3",
+   "ref": "0x0403",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うんっ！　よかった、ほんとは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:041e",
+   "addr": "0x041e",
+   "ref": "0x042e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0439",
+   "addr": "0x0439",
+   "ref": "0x044f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "待ってたんだ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:046f",
+   "addr": "0x046f",
+   "ref": "0x0474",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:04a5",
+   "addr": "0x04a5",
+   "ref": "0x04ad",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:04de",
+   "addr": "0x04de",
+   "ref": "0x04e6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:04ee",
+   "addr": "0x04ee",
+   "ref": "0x04fb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00686",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0503",
+   "addr": "0x0503",
+   "ref": "0x052b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふぅ、ごちそうさま。そういえば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0546",
+   "addr": "0x0546",
+   "ref": "0x0560",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、社員旅行はウチの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:056b",
+   "addr": "0x056b",
+   "ref": "0x0587",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "部署と同行するんだって？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:05a7",
+   "addr": "0x05a7",
+   "ref": "0x05ac",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:05c6",
+   "addr": "0x05c6",
+   "ref": "0x05ce",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:05d6",
+   "addr": "0x05d6",
+   "ref": "0x05e3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00689",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:05fe",
+   "addr": "0x05fe",
+   "ref": "0x0614",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンと一緒に旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:061f",
+   "addr": "0x061f",
+   "ref": "0x0645",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "行けるなんて、うれしいなっ。今から",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:064d",
+   "addr": "0x064d",
+   "ref": "0x0671",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "もう楽しみで、わくわくしてるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0691",
+   "addr": "0x0691",
+   "ref": "0x0696",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:06c7",
+   "addr": "0x06c7",
+   "ref": "0x06cf",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:06f8",
+   "addr": "0x06f8",
+   "ref": "0x0700",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0708",
+   "addr": "0x0708",
+   "ref": "0x0715",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00688",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:071d",
+   "addr": "0x071d",
+   "ref": "0x073f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、先に戻ってるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0747",
+   "addr": "0x0747",
+   "ref": "0x075b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また誘ってねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0775",
+   "addr": "0x0775",
+   "ref": "0x077a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:07d9",
+   "addr": "0x07d9",
+   "ref": "0x07dd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:07e5",
+   "addr": "0x07e5",
+   "ref": "0x07ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0807",
+   "addr": "0x0807",
+   "ref": "0x081f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　すごく楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0839",
+   "addr": "0x0839",
+   "ref": "0x083e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:088b",
+   "addr": "0x088b",
+   "ref": "0x088f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0897",
+   "addr": "0x0897",
+   "ref": "0x08a1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:08a9",
+   "addr": "0x08a9",
+   "ref": "0x08cd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから一緒に食べに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:08e7",
+   "addr": "0x08e7",
+   "ref": "0x08ec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:091d",
+   "addr": "0x091d",
+   "ref": "0x0925",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:097c",
+   "addr": "0x097c",
+   "ref": "0x0984",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:098c",
+   "addr": "0x098c",
+   "ref": "0x0999",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00459",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:09a1",
+   "addr": "0x09a1",
+   "ref": "0x09b5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うん、行こうっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:09bd",
+   "addr": "0x09bd",
+   "ref": "0x09c9",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ほんとは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:09e5",
+   "addr": "0x09e5",
+   "ref": "0x09f5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0a00",
+   "addr": "0x0a00",
+   "ref": "0x0a16",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "待ってたんだよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0a36",
+   "addr": "0x0a36",
+   "ref": "0x0a3b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0a6c",
+   "addr": "0x0a6c",
+   "ref": "0x0a74",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0aa5",
+   "addr": "0x0aa5",
+   "ref": "0x0aad",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0ab5",
+   "addr": "0x0ab5",
+   "ref": "0x0ac2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00686",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0aca",
+   "addr": "0x0aca",
+   "ref": "0x0af2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふぅ、ごちそうさま。そういえば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0b0d",
+   "addr": "0x0b0d",
+   "ref": "0x0b27",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、社員旅行はウチの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0b32",
+   "addr": "0x0b32",
+   "ref": "0x0b4e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "部署と同行するんだって？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0b6e",
+   "addr": "0x0b6e",
+   "ref": "0x0b73",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0b8d",
+   "addr": "0x0b8d",
+   "ref": "0x0b95",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0b9d",
+   "addr": "0x0b9d",
+   "ref": "0x0baa",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00689",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0bc5",
+   "addr": "0x0bc5",
+   "ref": "0x0bdb",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンと一緒に旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0be6",
+   "addr": "0x0be6",
+   "ref": "0x0c0c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "行けるなんて、うれしいなっ。今から",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0c14",
+   "addr": "0x0c14",
+   "ref": "0x0c38",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "もう楽しみで、わくわくしてるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0c58",
+   "addr": "0x0c58",
+   "ref": "0x0c5d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0c8e",
+   "addr": "0x0c8e",
+   "ref": "0x0c96",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0cbf",
+   "addr": "0x0cbf",
+   "ref": "0x0cc7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0ccf",
+   "addr": "0x0ccf",
+   "ref": "0x0cdc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00688",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0ce4",
+   "addr": "0x0ce4",
+   "ref": "0x0d06",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、先に戻ってるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0d0e",
+   "addr": "0x0d0e",
+   "ref": "0x0d22",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また誘ってねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0d3c",
+   "addr": "0x0d3c",
+   "ref": "0x0d41",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0da0",
+   "addr": "0x0da0",
+   "ref": "0x0da4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0dac",
+   "addr": "0x0dac",
+   "ref": "0x0dc6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0dce",
+   "addr": "0x0dce",
+   "ref": "0x0de6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　すごく楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0e00",
+   "addr": "0x0e00",
+   "ref": "0x0e05",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0e52",
+   "addr": "0x0e52",
+   "ref": "0x0e56",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0e5e",
+   "addr": "0x0e5e",
+   "ref": "0x0e6e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0e76",
+   "addr": "0x0e76",
+   "ref": "0x0e96",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "まだちょっと出られないんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0eb0",
+   "addr": "0x0eb0",
+   "ref": "0x0eb5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0efd",
+   "addr": "0x0efd",
+   "ref": "0x0f05",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0f0d",
+   "addr": "0x0f0d",
+   "ref": "0x0f1a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00463",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:0f22",
+   "addr": "0x0f22",
+   "ref": "0x0f48",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それは残念だな。じゃあ、私、友だち",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0f50",
+   "addr": "0x0f50",
+   "ref": "0x0f72",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "誘って食べに行ってきちゃうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0f7a",
+   "addr": "0x0f7a",
+   "ref": "0x0f88",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "またねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:0fa2",
+   "addr": "0x0fa2",
+   "ref": "0x0fa7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:1006",
+   "addr": "0x1006",
+   "ref": "0x100e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:1056",
+   "addr": "0x1056",
+   "ref": "0x105a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSB1:1062",
+   "addr": "0x1062",
+   "ref": "0x107a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:1082",
+   "addr": "0x1082",
+   "ref": "0x109c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　火が通りすぎてたな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSB1:10b6",
+   "addr": "0x10b6",
+   "ref": "0x10bb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

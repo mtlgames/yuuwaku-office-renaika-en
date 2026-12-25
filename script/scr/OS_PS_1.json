@@ -1,0 +1,455 @@
+{
+ "file": "OS_PS_1._SP",
+ "entries": [
+  {
+   "id": "OS_PS_1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:00ac",
+   "addr": "0x00ac",
+   "ref": "0x00b0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:00b8",
+   "addr": "0x00b8",
+   "ref": "0x00da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（トレジア・愛ランドでは、今頃",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:00e2",
+   "addr": "0x00e2",
+   "ref": "0x0106",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　イベントの準備をしてる頃だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:010e",
+   "addr": "0x010e",
+   "ref": "0x0134",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　オレも、後で手伝いに行くか……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:014e",
+   "addr": "0x014e",
+   "ref": "0x0153",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0184",
+   "addr": "0x0184",
+   "ref": "0x018e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ob_sp2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:01a8",
+   "addr": "0x01a8",
+   "ref": "0x01b2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_sp2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0243",
+   "addr": "0x0243",
+   "ref": "0x024b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0253",
+   "addr": "0x0253",
+   "ref": "0x0260",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18123",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0268",
+   "addr": "0x0268",
+   "ref": "0x028c",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "困ったことになった。予定の時間に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0294",
+   "addr": "0x0294",
+   "ref": "0x02ba",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "なっても、モデルが到着しないので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:02c2",
+   "addr": "0x02c2",
+   "ref": "0x02e0",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "事務所に問い合わせたのだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:02fa",
+   "addr": "0x02fa",
+   "ref": "0x02ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0330",
+   "addr": "0x0330",
+   "ref": "0x0338",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0340",
+   "addr": "0x0340",
+   "ref": "0x034d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18124",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0355",
+   "addr": "0x0355",
+   "ref": "0x0375",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "すると、スケジュールが来月に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:037d",
+   "addr": "0x037d",
+   "ref": "0x0393",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "なっていたそうだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:039b",
+   "addr": "0x039b",
+   "ref": "0x03bf",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "どうやら、馬場の連絡ミスらしい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:03d9",
+   "addr": "0x03d9",
+   "ref": "0x03de",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:040f",
+   "addr": "0x040f",
+   "ref": "0x0417",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:041f",
+   "addr": "0x041f",
+   "ref": "0x042c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18125",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0434",
+   "addr": "0x0434",
+   "ref": "0x0456",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "まあ、この場にいたのが不幸だと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:045e",
+   "addr": "0x045e",
+   "ref": "0x0480",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "思って、オマエがモデルの代役を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0488",
+   "addr": "0x0488",
+   "ref": "0x04a4",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "やってくれ。上司命令だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:04be",
+   "addr": "0x04be",
+   "ref": "0x04c3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:04f4",
+   "addr": "0x04f4",
+   "ref": "0x04fc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0504",
+   "addr": "0x0504",
+   "ref": "0x0511",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18126",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0519",
+   "addr": "0x0519",
+   "ref": "0x052f",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "馬場が見つかれば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0537",
+   "addr": "0x0537",
+   "ref": "0x0557",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "アイツにやらせるのだが……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0571",
+   "addr": "0x0571",
+   "ref": "0x0576",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:05be",
+   "addr": "0x05be",
+   "ref": "0x05c2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:05ca",
+   "addr": "0x05ca",
+   "ref": "0x05ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "女性モデルは、どうするんですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0608",
+   "addr": "0x0608",
+   "ref": "0x060d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0655",
+   "addr": "0x0655",
+   "ref": "0x065d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0665",
+   "addr": "0x0665",
+   "ref": "0x0672",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18127",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:067a",
+   "addr": "0x067a",
+   "ref": "0x069e",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "本当の結婚式ではないが、オマエの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:06a6",
+   "addr": "0x06a6",
+   "ref": "0x06cc",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "相手だ。断わられたらそれまでだが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:06d4",
+   "addr": "0x06d4",
+   "ref": "0x06fc",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "誰を呼んで来ても、責任はオレが持つ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0704",
+   "addr": "0x0704",
+   "ref": "0x0718",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "オマエが決めろ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:0732",
+   "addr": "0x0732",
+   "ref": "0x0737",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:0796",
+   "addr": "0x0796",
+   "ref": "0x079e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:07e6",
+   "addr": "0x07e6",
+   "ref": "0x07ea",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_PS_1:07f2",
+   "addr": "0x07f2",
+   "ref": "0x0814",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（よし、オレが選ぶ相手は……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_PS_1:082e",
+   "addr": "0x082e",
+   "ref": "0x0833",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

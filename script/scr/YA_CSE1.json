@@ -1,0 +1,895 @@
+{
+ "file": "YA_CSE1._SP",
+ "entries": [
+  {
+   "id": "YA_CSE1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0151",
+   "addr": "0x0151",
+   "ref": "0x0155",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:015d",
+   "addr": "0x015d",
+   "ref": "0x0185",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（矢作さん、怒ってるみたいだな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:01b6",
+   "addr": "0x01b6",
+   "ref": "0x01d0",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ食べに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:01d8",
+   "addr": "0x01d8",
+   "ref": "0x01f2",
+   "box": "select",
+   "speaker": "",
+   "jp": "おごるから、つきあって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:01fa",
+   "addr": "0x01fa",
+   "ref": "0x0216",
+   "box": "select",
+   "speaker": "",
+   "jp": "（こわいから黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0273",
+   "addr": "0x0273",
+   "ref": "0x0277",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:027f",
+   "addr": "0x027f",
+   "ref": "0x029f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねえ、昼メシ食べに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:02b9",
+   "addr": "0x02b9",
+   "ref": "0x02be",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:02ef",
+   "addr": "0x02ef",
+   "ref": "0x02f7",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:034e",
+   "addr": "0x034e",
+   "ref": "0x0356",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:035e",
+   "addr": "0x035e",
+   "ref": "0x036b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00473",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0373",
+   "addr": "0x0373",
+   "ref": "0x0391",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん。話があるなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0399",
+   "addr": "0x0399",
+   "ref": "0x03bf",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しくらいは聞いてあげてもいいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:03c7",
+   "addr": "0x03c7",
+   "ref": "0x03dd",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "じゃあ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:03f7",
+   "addr": "0x03f7",
+   "ref": "0x03fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:042d",
+   "addr": "0x042d",
+   "ref": "0x0435",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0466",
+   "addr": "0x0466",
+   "ref": "0x046e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0476",
+   "addr": "0x0476",
+   "ref": "0x0483",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00690",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:048b",
+   "addr": "0x048b",
+   "ref": "0x0495",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:04b1",
+   "addr": "0x04b1",
+   "ref": "0x04c5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、社員旅行で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:04d0",
+   "addr": "0x04d0",
+   "ref": "0x04f6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "同行するの、ウチの部署じゃなくても",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:04fe",
+   "addr": "0x04fe",
+   "ref": "0x0510",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よかったのに。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0530",
+   "addr": "0x0530",
+   "ref": "0x0535",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:054f",
+   "addr": "0x054f",
+   "ref": "0x0557",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:055f",
+   "addr": "0x055f",
+   "ref": "0x056c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00691",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0574",
+   "addr": "0x0574",
+   "ref": "0x0596",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よその部署の旅行に便乗なんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:059e",
+   "addr": "0x059e",
+   "ref": "0x05ba",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "プロジェクト推進部って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:05c2",
+   "addr": "0x05c2",
+   "ref": "0x05d6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ヘンな部署だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:05f0",
+   "addr": "0x05f0",
+   "ref": "0x05f5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:060f",
+   "addr": "0x060f",
+   "ref": "0x0617",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:061f",
+   "addr": "0x061f",
+   "ref": "0x062c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00692",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0634",
+   "addr": "0x0634",
+   "ref": "0x0656",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "他のみんなに迷惑かけないよう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:065e",
+   "addr": "0x065e",
+   "ref": "0x0670",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気をつけてよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0678",
+   "addr": "0x0678",
+   "ref": "0x06a0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、仕事があるから、これで。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:06ba",
+   "addr": "0x06ba",
+   "ref": "0x06bf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:071e",
+   "addr": "0x071e",
+   "ref": "0x0722",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:072a",
+   "addr": "0x072a",
+   "ref": "0x0750",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……なんだか、いいたい放題いわれ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0758",
+   "addr": "0x0758",
+   "ref": "0x0776",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　てるな。今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:077e",
+   "addr": "0x077e",
+   "ref": "0x079e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　慎重に行動しなくちゃ……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:07b8",
+   "addr": "0x07b8",
+   "ref": "0x07bd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:080a",
+   "addr": "0x080a",
+   "ref": "0x080e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0816",
+   "addr": "0x0816",
+   "ref": "0x083a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから、つきあって欲しいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0854",
+   "addr": "0x0854",
+   "ref": "0x0859",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:088a",
+   "addr": "0x088a",
+   "ref": "0x0892",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:08e9",
+   "addr": "0x08e9",
+   "ref": "0x08f1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:08f9",
+   "addr": "0x08f9",
+   "ref": "0x0906",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00473",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:090e",
+   "addr": "0x090e",
+   "ref": "0x092c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん。話があるなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0934",
+   "addr": "0x0934",
+   "ref": "0x095a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しくらいは聞いてあげてもいいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0962",
+   "addr": "0x0962",
+   "ref": "0x0978",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "じゃあ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0992",
+   "addr": "0x0992",
+   "ref": "0x0997",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:09c8",
+   "addr": "0x09c8",
+   "ref": "0x09d0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0a01",
+   "addr": "0x0a01",
+   "ref": "0x0a09",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0a11",
+   "addr": "0x0a11",
+   "ref": "0x0a1e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00690",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0a26",
+   "addr": "0x0a26",
+   "ref": "0x0a30",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0a4c",
+   "addr": "0x0a4c",
+   "ref": "0x0a60",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、社員旅行で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0a6b",
+   "addr": "0x0a6b",
+   "ref": "0x0a91",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "同行するの、ウチの部署じゃなくても",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0a99",
+   "addr": "0x0a99",
+   "ref": "0x0aab",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よかったのに。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0acb",
+   "addr": "0x0acb",
+   "ref": "0x0ad0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0aea",
+   "addr": "0x0aea",
+   "ref": "0x0af2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0afa",
+   "addr": "0x0afa",
+   "ref": "0x0b07",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00691",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0b0f",
+   "addr": "0x0b0f",
+   "ref": "0x0b31",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よその部署の旅行に便乗なんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0b39",
+   "addr": "0x0b39",
+   "ref": "0x0b55",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "プロジェクト推進部って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0b5d",
+   "addr": "0x0b5d",
+   "ref": "0x0b71",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ヘンな部署だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0b8b",
+   "addr": "0x0b8b",
+   "ref": "0x0b90",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0baa",
+   "addr": "0x0baa",
+   "ref": "0x0bb2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0bba",
+   "addr": "0x0bba",
+   "ref": "0x0bc7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00692",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0bcf",
+   "addr": "0x0bcf",
+   "ref": "0x0bf1",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "他のみんなに迷惑かけないよう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0bf9",
+   "addr": "0x0bf9",
+   "ref": "0x0c0b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気をつけてよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0c13",
+   "addr": "0x0c13",
+   "ref": "0x0c3b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、仕事があるから、これで。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0c55",
+   "addr": "0x0c55",
+   "ref": "0x0c5a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0cb9",
+   "addr": "0x0cb9",
+   "ref": "0x0cbd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0cc5",
+   "addr": "0x0cc5",
+   "ref": "0x0ceb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……なんだか、いいたい放題いわれ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0cf3",
+   "addr": "0x0cf3",
+   "ref": "0x0d11",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　てるな。今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0d19",
+   "addr": "0x0d19",
+   "ref": "0x0d39",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　慎重に行動しなくちゃ……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0d53",
+   "addr": "0x0d53",
+   "ref": "0x0d58",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0da5",
+   "addr": "0x0da5",
+   "ref": "0x0da9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0db1",
+   "addr": "0x0db1",
+   "ref": "0x0dcd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（こわいから黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0de7",
+   "addr": "0x0de7",
+   "ref": "0x0dec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0e34",
+   "addr": "0x0e34",
+   "ref": "0x0e3c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0e44",
+   "addr": "0x0e44",
+   "ref": "0x0e51",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00479",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0e59",
+   "addr": "0x0e59",
+   "ref": "0x0e63",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0e7d",
+   "addr": "0x0e7d",
+   "ref": "0x0e82",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0ee1",
+   "addr": "0x0ee1",
+   "ref": "0x0ee9",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0f31",
+   "addr": "0x0f31",
+   "ref": "0x0f35",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_CSE1:0f3d",
+   "addr": "0x0f3d",
+   "ref": "0x0f55",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0f5d",
+   "addr": "0x0f5d",
+   "ref": "0x0f75",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　孤独の味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_CSE1:0f8f",
+   "addr": "0x0f8f",
+   "ref": "0x0f94",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

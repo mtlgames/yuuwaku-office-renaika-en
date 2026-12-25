@@ -1,0 +1,825 @@
+{
+ "file": "LOOK_IT._SP",
+ "entries": [
+  {
+   "id": "LOOK_IT:000a",
+   "addr": "0x000a",
+   "ref": "0x0013",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "mochi",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:00a9",
+   "addr": "0x00a9",
+   "ref": "0x00ad",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:00b5",
+   "addr": "0x00b5",
+   "ref": "0x00d1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "赤いスカーフ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:00d9",
+   "addr": "0x00d9",
+   "ref": "0x00e9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "高級スカーフ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0108",
+   "addr": "0x0108",
+   "ref": "0x010c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0114",
+   "addr": "0x0114",
+   "ref": "0x012a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バッグ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0132",
+   "addr": "0x0132",
+   "ref": "0x0152",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ＯＲＩＥのデザインしたバッグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0171",
+   "addr": "0x0171",
+   "ref": "0x0175",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:017d",
+   "addr": "0x017d",
+   "ref": "0x019b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ブランドスーツ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:01a3",
+   "addr": "0x01a3",
+   "ref": "0x01c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "伊国の有名ブランドのスーツ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:01e2",
+   "addr": "0x01e2",
+   "ref": "0x01e6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:01ee",
+   "addr": "0x01ee",
+   "ref": "0x0208",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誘惑ドレス：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0210",
+   "addr": "0x0210",
+   "ref": "0x0236",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "Ｈぽく過激。大胆カットで男心ゲット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0255",
+   "addr": "0x0255",
+   "ref": "0x0259",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0261",
+   "addr": "0x0261",
+   "ref": "0x027f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "シルバーリング：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0287",
+   "addr": "0x0287",
+   "ref": "0x02a1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "銀の指輪。若い娘に人気",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:02c0",
+   "addr": "0x02c0",
+   "ref": "0x02c4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:02cc",
+   "addr": "0x02cc",
+   "ref": "0x02ea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "アクアマリング：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:02f2",
+   "addr": "0x02f2",
+   "ref": "0x0310",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "アクアマリンがついたリング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:032f",
+   "addr": "0x032f",
+   "ref": "0x0333",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:033b",
+   "addr": "0x033b",
+   "ref": "0x0359",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オープンハート：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0361",
+   "addr": "0x0361",
+   "ref": "0x0381",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "かわいいハート型のペンダント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:03a0",
+   "addr": "0x03a0",
+   "ref": "0x03a4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:03ac",
+   "addr": "0x03ac",
+   "ref": "0x03c8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ダイヤの指輪：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:03d0",
+   "addr": "0x03d0",
+   "ref": "0x03f0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ブランド品で、高価。効果あり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:040f",
+   "addr": "0x040f",
+   "ref": "0x0413",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:041b",
+   "addr": "0x041b",
+   "ref": "0x0439",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スポーツタオル：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0441",
+   "addr": "0x0441",
+   "ref": "0x0467",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ピカＱのキャラクターがついたタオル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0486",
+   "addr": "0x0486",
+   "ref": "0x048a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0492",
+   "addr": "0x0492",
+   "ref": "0x04b0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ムシムシロック：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:04b8",
+   "addr": "0x04b8",
+   "ref": "0x04da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "音に反応して、踊る虫のおもちゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:04f9",
+   "addr": "0x04f9",
+   "ref": "0x04fd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0505",
+   "addr": "0x0505",
+   "ref": "0x0525",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誘惑パーティー７：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:052d",
+   "addr": "0x052d",
+   "ref": "0x0555",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "意中の相手にアタック！恋愛格闘ゲーム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0574",
+   "addr": "0x0574",
+   "ref": "0x0578",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0580",
+   "addr": "0x0580",
+   "ref": "0x0598",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "村雨画集：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:05a0",
+   "addr": "0x05a0",
+   "ref": "0x05c6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ミステリアス画家村雨貴雄の風景画集",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:05e5",
+   "addr": "0x05e5",
+   "ref": "0x05e9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:05f1",
+   "addr": "0x05f1",
+   "ref": "0x060d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ＳＱＥＥＤ３：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0615",
+   "addr": "0x0615",
+   "ref": "0x063d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ＳＱＥＥＤの最新アルバム。ポップス系",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:065c",
+   "addr": "0x065c",
+   "ref": "0x0660",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0668",
+   "addr": "0x0668",
+   "ref": "0x0686",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "燃えろヒーロー：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:068e",
+   "addr": "0x068e",
+   "ref": "0x06b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "響史郎がロックに初挑戦、自費で発売",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:06d3",
+   "addr": "0x06d3",
+   "ref": "0x06d7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:06df",
+   "addr": "0x06df",
+   "ref": "0x06f9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ジャズコレ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0701",
+   "addr": "0x0701",
+   "ref": "0x0725",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ジャズの名曲を集めたＣＤアルバム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0744",
+   "addr": "0x0744",
+   "ref": "0x0748",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0750",
+   "addr": "0x0750",
+   "ref": "0x0768",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "パンジー：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0770",
+   "addr": "0x0770",
+   "ref": "0x0784",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "パンジーの鉢植え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:07a3",
+   "addr": "0x07a3",
+   "ref": "0x07a7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:07af",
+   "addr": "0x07af",
+   "ref": "0x07c9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バラの花束：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:07d1",
+   "addr": "0x07d1",
+   "ref": "0x07e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "赤いバラ。派手",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0802",
+   "addr": "0x0802",
+   "ref": "0x0806",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:080e",
+   "addr": "0x080e",
+   "ref": "0x0826",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１輪の花：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:082e",
+   "addr": "0x082e",
+   "ref": "0x084a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ものすごく貴重な花。高い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0869",
+   "addr": "0x0869",
+   "ref": "0x086d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0875",
+   "addr": "0x0875",
+   "ref": "0x0893",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "宇宙ドリンクＡ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:089b",
+   "addr": "0x089b",
+   "ref": "0x08c1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "某国開発の健康清涼飲料水。宇宙の味",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:08e0",
+   "addr": "0x08e0",
+   "ref": "0x08e4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:08ec",
+   "addr": "0x08ec",
+   "ref": "0x0908",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "カニ玉四川風：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0910",
+   "addr": "0x0910",
+   "ref": "0x0936",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "辛い味付けの中華料理。上海ガニ使用",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0955",
+   "addr": "0x0955",
+   "ref": "0x0959",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0961",
+   "addr": "0x0961",
+   "ref": "0x097d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お化けの人形：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0985",
+   "addr": "0x0985",
+   "ref": "0x09a9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "限定版で稲山ジュンの怖いＣＤ付き",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:09c8",
+   "addr": "0x09c8",
+   "ref": "0x09cc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:09d4",
+   "addr": "0x09d4",
+   "ref": "0x09f0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "アクセサリー：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:09f8",
+   "addr": "0x09f8",
+   "ref": "0x0a1c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "熱帯魚のアクセサリー。彩り鮮やか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0a3b",
+   "addr": "0x0a3b",
+   "ref": "0x0a3f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0a47",
+   "addr": "0x0a47",
+   "ref": "0x0a65",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "馬のぬいぐるみ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0a6d",
+   "addr": "0x0a6d",
+   "ref": "0x0a93",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "無敗の５冠馬ソウカイテイオーの商品",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0ab2",
+   "addr": "0x0ab2",
+   "ref": "0x0ab6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0abe",
+   "addr": "0x0abe",
+   "ref": "0x0adc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ロイヤルカリン：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0ae4",
+   "addr": "0x0ae4",
+   "ref": "0x0b0c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "トレジアにもないレアカリンちゃん人形",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0b2b",
+   "addr": "0x0b2b",
+   "ref": "0x0b2f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0b37",
+   "addr": "0x0b37",
+   "ref": "0x0b53",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "甘党ようかん：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0b5b",
+   "addr": "0x0b5b",
+   "ref": "0x0b7f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "稲屋の普通より１０倍甘いようかん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0b9e",
+   "addr": "0x0b9e",
+   "ref": "0x0ba2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0baa",
+   "addr": "0x0baa",
+   "ref": "0x0bc8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バーガーチップ：プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0bd0",
+   "addr": "0x0bd0",
+   "ref": "0x0bf6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "激辛ハンバーガー風味のスナック菓子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0c2c",
+   "addr": "0x0c2c",
+   "ref": "0x0c30",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "LOOK_IT:0c38",
+   "addr": "0x0c38",
+   "ref": "0x0c5a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そういえば何も買ってなかったな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "LOOK_IT:0d59",
+   "addr": "0x0d59",
+   "ref": "0x0d5e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

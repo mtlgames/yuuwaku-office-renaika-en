@@ -1,0 +1,885 @@
+{
+ "file": "AK_CSD1._SP",
+ "entries": [
+  {
+   "id": "AK_CSD1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0168",
+   "addr": "0x0168",
+   "ref": "0x0170",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0178",
+   "addr": "0x0178",
+   "ref": "0x0182",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:019c",
+   "addr": "0x019c",
+   "ref": "0x01a1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:01e9",
+   "addr": "0x01e9",
+   "ref": "0x01ed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:01f5",
+   "addr": "0x01f5",
+   "ref": "0x0215",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（秋月さんが、昼メシを食べに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:021d",
+   "addr": "0x021d",
+   "ref": "0x023b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　出かけるところみたいだ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:026c",
+   "addr": "0x026c",
+   "ref": "0x0288",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ、一緒に行こうよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0290",
+   "addr": "0x0290",
+   "ref": "0x02a4",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ、おごるよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:02ac",
+   "addr": "0x02ac",
+   "ref": "0x02c6",
+   "box": "select",
+   "speaker": "",
+   "jp": "（……黙って見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0323",
+   "addr": "0x0323",
+   "ref": "0x0327",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:032f",
+   "addr": "0x032f",
+   "ref": "0x0345",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "昼メシ、これから？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:034d",
+   "addr": "0x034d",
+   "ref": "0x0361",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に行こうよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:037b",
+   "addr": "0x037b",
+   "ref": "0x0380",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:03b1",
+   "addr": "0x03b1",
+   "ref": "0x03b9",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0410",
+   "addr": "0x0410",
+   "ref": "0x0418",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0420",
+   "addr": "0x0420",
+   "ref": "0x042d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04088",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0448",
+   "addr": "0x0448",
+   "ref": "0x0462",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "クンも、ひとりで食べに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:046d",
+   "addr": "0x046d",
+   "ref": "0x0493",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "行くとこだったの？　いいよ、一緒に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:049b",
+   "addr": "0x049b",
+   "ref": "0x04a7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "行こう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:04c7",
+   "addr": "0x04c7",
+   "ref": "0x04cc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0514",
+   "addr": "0x0514",
+   "ref": "0x051c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0564",
+   "addr": "0x0564",
+   "ref": "0x056c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0574",
+   "addr": "0x0574",
+   "ref": "0x0581",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04501",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0589",
+   "addr": "0x0589",
+   "ref": "0x05ad",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……ごちそうさまっ。あ、そうだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:05c8",
+   "addr": "0x05c8",
+   "ref": "0x05e0",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "クンって、社員旅行は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:05eb",
+   "addr": "0x05eb",
+   "ref": "0x0607",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ウチの部署と一緒なんだ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0627",
+   "addr": "0x0627",
+   "ref": "0x062c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0646",
+   "addr": "0x0646",
+   "ref": "0x064e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0656",
+   "addr": "0x0656",
+   "ref": "0x0663",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04543",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:066b",
+   "addr": "0x066b",
+   "ref": "0x0693",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ウチの会社って、おもしろいシステムに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:069b",
+   "addr": "0x069b",
+   "ref": "0x06b1",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "なってるよね。でも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:06cd",
+   "addr": "0x06cd",
+   "ref": "0x06d7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:06e2",
+   "addr": "0x06e2",
+   "ref": "0x070a",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "一緒に旅行なら、きっとおもしろいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0712",
+   "addr": "0x0712",
+   "ref": "0x0736",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "じゃ、私は戻りまーすっ。お先っ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0758",
+   "addr": "0x0758",
+   "ref": "0x075d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:07bc",
+   "addr": "0x07bc",
+   "ref": "0x07c0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:07c8",
+   "addr": "0x07c8",
+   "ref": "0x07e2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:07ea",
+   "addr": "0x07ea",
+   "ref": "0x07fc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0816",
+   "addr": "0x0816",
+   "ref": "0x081b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0851",
+   "addr": "0x0851",
+   "ref": "0x0855",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:085d",
+   "addr": "0x085d",
+   "ref": "0x0877",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に食べに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:087f",
+   "addr": "0x087f",
+   "ref": "0x0895",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "昼メシ、おごるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:08af",
+   "addr": "0x08af",
+   "ref": "0x08b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:08e5",
+   "addr": "0x08e5",
+   "ref": "0x08ed",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0944",
+   "addr": "0x0944",
+   "ref": "0x094c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0954",
+   "addr": "0x0954",
+   "ref": "0x0961",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04093",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0969",
+   "addr": "0x0969",
+   "ref": "0x0985",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "えっ、おごってくれるの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:098d",
+   "addr": "0x098d",
+   "ref": "0x099d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "助かるなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:09a5",
+   "addr": "0x09a5",
+   "ref": "0x09c3",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "それじゃ、一緒に行こうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:09dd",
+   "addr": "0x09dd",
+   "ref": "0x09e2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0a2a",
+   "addr": "0x0a2a",
+   "ref": "0x0a32",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0a7a",
+   "addr": "0x0a7a",
+   "ref": "0x0a82",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0a8a",
+   "addr": "0x0a8a",
+   "ref": "0x0a97",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04501",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0a9f",
+   "addr": "0x0a9f",
+   "ref": "0x0ac3",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……ごちそうさまっ。あ、そうだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0ade",
+   "addr": "0x0ade",
+   "ref": "0x0af6",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "クンって、社員旅行は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0b01",
+   "addr": "0x0b01",
+   "ref": "0x0b1d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ウチの部署と一緒なんだ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0b3d",
+   "addr": "0x0b3d",
+   "ref": "0x0b42",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0b5c",
+   "addr": "0x0b5c",
+   "ref": "0x0b64",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0b6c",
+   "addr": "0x0b6c",
+   "ref": "0x0b79",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04543",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0b81",
+   "addr": "0x0b81",
+   "ref": "0x0ba9",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ウチの会社って、おもしろいシステムに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0bb1",
+   "addr": "0x0bb1",
+   "ref": "0x0bc7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "なってるよね。でも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0be3",
+   "addr": "0x0be3",
+   "ref": "0x0bed",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0bf8",
+   "addr": "0x0bf8",
+   "ref": "0x0c20",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "一緒に旅行なら、きっとおもしろいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0c28",
+   "addr": "0x0c28",
+   "ref": "0x0c4c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "じゃ、私は戻りまーすっ。お先っ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0c6e",
+   "addr": "0x0c6e",
+   "ref": "0x0c73",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0cd2",
+   "addr": "0x0cd2",
+   "ref": "0x0cd6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0cde",
+   "addr": "0x0cde",
+   "ref": "0x0cf8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0d00",
+   "addr": "0x0d00",
+   "ref": "0x0d12",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0d2c",
+   "addr": "0x0d2c",
+   "ref": "0x0d31",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0d7e",
+   "addr": "0x0d7e",
+   "ref": "0x0d82",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0d8a",
+   "addr": "0x0d8a",
+   "ref": "0x0da4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……黙って見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0dbe",
+   "addr": "0x0dbe",
+   "ref": "0x0dc3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0e0b",
+   "addr": "0x0e0b",
+   "ref": "0x0e13",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0e1b",
+   "addr": "0x0e1b",
+   "ref": "0x0e28",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04098",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0e30",
+   "addr": "0x0e30",
+   "ref": "0x0e4e",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "それじゃ、食事してくるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0e68",
+   "addr": "0x0e68",
+   "ref": "0x0e6d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0ecc",
+   "addr": "0x0ecc",
+   "ref": "0x0ed0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0ed8",
+   "addr": "0x0ed8",
+   "ref": "0x0efa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（もう、みんな出かけちゃってる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0f02",
+   "addr": "0x0f02",
+   "ref": "0x0f20",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ようだし、今日はひとりで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0f28",
+   "addr": "0x0f28",
+   "ref": "0x0f44",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　昼メシを食べに行くか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0f5e",
+   "addr": "0x0f5e",
+   "ref": "0x0f63",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0f94",
+   "addr": "0x0f94",
+   "ref": "0x0f9c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0fcd",
+   "addr": "0x0fcd",
+   "ref": "0x0fd1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_CSD1:0fd9",
+   "addr": "0x0fd9",
+   "ref": "0x0ff5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日の昼メシは、なんて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:0ffd",
+   "addr": "0x0ffd",
+   "ref": "0x1023",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　いうか、ダーティーな味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_CSD1:103d",
+   "addr": "0x103d",
+   "ref": "0x1042",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

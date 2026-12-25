@@ -1,0 +1,845 @@
+{
+ "file": "HO_D3A1._SP",
+ "entries": [
+  {
+   "id": "HO_D3A1:0000",
+   "addr": "0x0000",
+   "ref": "0x0008",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kit4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:00be",
+   "addr": "0x00be",
+   "ref": "0x00c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:00ce",
+   "addr": "0x00ce",
+   "ref": "0x00db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14261",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:00e3",
+   "addr": "0x00e3",
+   "ref": "0x010b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ねえ、私のマンションに寄ってかない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0113",
+   "addr": "0x0113",
+   "ref": "0x0135",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "コーヒーぐらいごちそうするわよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:013d",
+   "addr": "0x013d",
+   "ref": "0x014d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "いいでしょ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0167",
+   "addr": "0x0167",
+   "ref": "0x016c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:01cb",
+   "addr": "0x01cb",
+   "ref": "0x01d3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:01fc",
+   "addr": "0x01fc",
+   "ref": "0x0204",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "galc",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:024c",
+   "addr": "0x024c",
+   "ref": "0x0250",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0258",
+   "addr": "0x0258",
+   "ref": "0x027a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "コーヒー、ごちそうさまでした。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0282",
+   "addr": "0x0282",
+   "ref": "0x02a2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それにしても……パジャマ姿、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:02aa",
+   "addr": "0x02aa",
+   "ref": "0x02c2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "すごく可愛いですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:02dc",
+   "addr": "0x02dc",
+   "ref": "0x02e1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0329",
+   "addr": "0x0329",
+   "ref": "0x0331",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0339",
+   "addr": "0x0339",
+   "ref": "0x0346",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14262",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:034e",
+   "addr": "0x034e",
+   "ref": "0x0376",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "１人でくつろいじゃってごめんなさい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0391",
+   "addr": "0x0391",
+   "ref": "0x03ad",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンだと、安心だからね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:03ce",
+   "addr": "0x03ce",
+   "ref": "0x03d3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:041b",
+   "addr": "0x041b",
+   "ref": "0x0425",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "hs_sp6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:043f",
+   "addr": "0x043f",
+   "ref": "0x0449",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_sp6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:04a0",
+   "addr": "0x04a0",
+   "ref": "0x04a8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:04b0",
+   "addr": "0x04b0",
+   "ref": "0x04bd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14850",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04e1",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あら、やだ。クリスティ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:04e9",
+   "addr": "0x04e9",
+   "ref": "0x0507",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そんな所に潜っちゃダメよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0521",
+   "addr": "0x0521",
+   "ref": "0x0526",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0557",
+   "addr": "0x0557",
+   "ref": "0x055f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0567",
+   "addr": "0x0567",
+   "ref": "0x0574",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14851",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:057c",
+   "addr": "0x057c",
+   "ref": "0x0596",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あーん、くすぐったい！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:059e",
+   "addr": "0x059e",
+   "ref": "0x05b4",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "やめてったら……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:05ce",
+   "addr": "0x05ce",
+   "ref": "0x05d3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:061b",
+   "addr": "0x061b",
+   "ref": "0x061f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0627",
+   "addr": "0x0627",
+   "ref": "0x064b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（こいつ……フェネックのくせに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0653",
+   "addr": "0x0653",
+   "ref": "0x066f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　うらやましいヤツ……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0689",
+   "addr": "0x0689",
+   "ref": "0x068e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:06d6",
+   "addr": "0x06d6",
+   "ref": "0x06de",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:06e6",
+   "addr": "0x06e6",
+   "ref": "0x06f3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14852",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:06fb",
+   "addr": "0x06fb",
+   "ref": "0x0715",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あはははっ、こらーっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:071d",
+   "addr": "0x071d",
+   "ref": "0x072f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ダメだったら！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0749",
+   "addr": "0x0749",
+   "ref": "0x074e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0796",
+   "addr": "0x0796",
+   "ref": "0x079e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:07c7",
+   "addr": "0x07c7",
+   "ref": "0x07cf",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "galc",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0817",
+   "addr": "0x0817",
+   "ref": "0x081f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0827",
+   "addr": "0x0827",
+   "ref": "0x0834",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14263",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:083c",
+   "addr": "0x083c",
+   "ref": "0x085c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ふう、ごめんなさい。えっと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0864",
+   "addr": "0x0864",
+   "ref": "0x0886",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今、食べるものは何もないのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:088e",
+   "addr": "0x088e",
+   "ref": "0x08a6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "お腹は、減ってない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:08d7",
+   "addr": "0x08d7",
+   "ref": "0x08ef",
+   "box": "select",
+   "speaker": "",
+   "jp": "大丈夫、減ってません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:08f7",
+   "addr": "0x08f7",
+   "ref": "0x090b",
+   "box": "select",
+   "speaker": "",
+   "jp": "そろそろ帰ります",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0a4f",
+   "addr": "0x0a4f",
+   "ref": "0x0a53",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0a5b",
+   "addr": "0x0a5b",
+   "ref": "0x0a7d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "大丈夫、お腹は減ってないので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0a85",
+   "addr": "0x0a85",
+   "ref": "0x0a9f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "気にしないでください。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0ab9",
+   "addr": "0x0ab9",
+   "ref": "0x0abe",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0aef",
+   "addr": "0x0aef",
+   "ref": "0x0af7",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0b4e",
+   "addr": "0x0b4e",
+   "ref": "0x0b56",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0b5e",
+   "addr": "0x0b5e",
+   "ref": "0x0b6b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14264",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0b73",
+   "addr": "0x0b73",
+   "ref": "0x0b99",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そう……。今度、私の手作りの料理を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0ba1",
+   "addr": "0x0ba1",
+   "ref": "0x0bc7",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ごちそうするわね。絶対の自信作よ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0be1",
+   "addr": "0x0be1",
+   "ref": "0x0be6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0c17",
+   "addr": "0x0c17",
+   "ref": "0x0c1f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0c5f",
+   "addr": "0x0c5f",
+   "ref": "0x0c67",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0c6f",
+   "addr": "0x0c6f",
+   "ref": "0x0c7c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14266",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0c84",
+   "addr": "0x0c84",
+   "ref": "0x0ca8",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今日は残念だけど、また誘ってね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0cb0",
+   "addr": "0x0cb0",
+   "ref": "0x0cba",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0cd4",
+   "addr": "0x0cd4",
+   "ref": "0x0cd9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0d38",
+   "addr": "0x0d38",
+   "ref": "0x0d40",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0e61",
+   "addr": "0x0e61",
+   "ref": "0x0e65",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0e6d",
+   "addr": "0x0e6d",
+   "ref": "0x0e85",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はもう遅いから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0e8d",
+   "addr": "0x0e8d",
+   "ref": "0x0ea5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そろそろ帰りますよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0ebf",
+   "addr": "0x0ebf",
+   "ref": "0x0ec4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0ef5",
+   "addr": "0x0ef5",
+   "ref": "0x0efd",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0f54",
+   "addr": "0x0f54",
+   "ref": "0x0f5c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0f64",
+   "addr": "0x0f64",
+   "ref": "0x0f71",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14265",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:0f79",
+   "addr": "0x0f79",
+   "ref": "0x0f9d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あら、どうして？　もっとゆっくり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0fa5",
+   "addr": "0x0fa5",
+   "ref": "0x0fc7",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "していけばいいのに。……でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:0fcf",
+   "addr": "0x0fcf",
+   "ref": "0x0fed",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あまりムリは言えないわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:1007",
+   "addr": "0x1007",
+   "ref": "0x100c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:103d",
+   "addr": "0x103d",
+   "ref": "0x1045",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:1085",
+   "addr": "0x1085",
+   "ref": "0x108d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:1095",
+   "addr": "0x1095",
+   "ref": "0x10a2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14266",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:10aa",
+   "addr": "0x10aa",
+   "ref": "0x10ce",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今日は残念だけど、また誘ってね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:10d6",
+   "addr": "0x10d6",
+   "ref": "0x10e0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D3A1:10fa",
+   "addr": "0x10fa",
+   "ref": "0x10ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D3A1:115e",
+   "addr": "0x115e",
+   "ref": "0x1166",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

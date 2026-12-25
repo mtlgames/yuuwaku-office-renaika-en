@@ -1,0 +1,435 @@
+{
+ "file": "YM_GCD3._SP",
+ "entries": [
+  {
+   "id": "YM_GCD3:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0198",
+   "addr": "0x0198",
+   "ref": "0x01ba",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日は山下さんの誕生日だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:01c2",
+   "addr": "0x01c2",
+   "ref": "0x01ea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、プレゼントを渡しに行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0204",
+   "addr": "0x0204",
+   "ref": "0x0209",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:023a",
+   "addr": "0x023a",
+   "ref": "0x0242",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "prj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:028a",
+   "addr": "0x028a",
+   "ref": "0x028e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0296",
+   "addr": "0x0296",
+   "ref": "0x02bc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（山下さんを電話で強引に呼びだした",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:02c4",
+   "addr": "0x02c4",
+   "ref": "0x02e4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　けど、来てくれるかな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:02fe",
+   "addr": "0x02fe",
+   "ref": "0x0303",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:031d",
+   "addr": "0x031d",
+   "ref": "0x0325",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0365",
+   "addr": "0x0365",
+   "ref": "0x0369",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0371",
+   "addr": "0x0371",
+   "ref": "0x038f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "山下さん、はいプレゼント。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:03a9",
+   "addr": "0x03a9",
+   "ref": "0x03ae",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0419",
+   "addr": "0x0419",
+   "ref": "0x0421",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0429",
+   "addr": "0x0429",
+   "ref": "0x0436",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10288",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:043e",
+   "addr": "0x043e",
+   "ref": "0x044e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "プレゼント？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0456",
+   "addr": "0x0456",
+   "ref": "0x0476",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なあに、どうしたのいきなり？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0490",
+   "addr": "0x0490",
+   "ref": "0x0495",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:04dd",
+   "addr": "0x04dd",
+   "ref": "0x04e1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:04e9",
+   "addr": "0x04e9",
+   "ref": "0x0509",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誕生日おめでとうございます！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0523",
+   "addr": "0x0523",
+   "ref": "0x0528",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0559",
+   "addr": "0x0559",
+   "ref": "0x0561",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:05b8",
+   "addr": "0x05b8",
+   "ref": "0x05c0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:05c8",
+   "addr": "0x05c8",
+   "ref": "0x05d5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10289",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:05dd",
+   "addr": "0x05dd",
+   "ref": "0x05f9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "えっ……あ、私の誕生日、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0601",
+   "addr": "0x0601",
+   "ref": "0x0627",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "憶えてくれていたの？　ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:062f",
+   "addr": "0x062f",
+   "ref": "0x0649",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なんだか照れちゃうわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0663",
+   "addr": "0x0663",
+   "ref": "0x0668",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0699",
+   "addr": "0x0699",
+   "ref": "0x06a1",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:06e1",
+   "addr": "0x06e1",
+   "ref": "0x06e9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:06f1",
+   "addr": "0x06f1",
+   "ref": "0x06fe",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10292",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0706",
+   "addr": "0x0706",
+   "ref": "0x072c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どうもありがとうっ。プレゼント……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0734",
+   "addr": "0x0734",
+   "ref": "0x0750",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あ、これ……。誕生日を、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:0758",
+   "addr": "0x0758",
+   "ref": "0x077e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "憶えてくれてたただけでも嬉しいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:07af",
+   "addr": "0x07af",
+   "ref": "0x07b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:07e5",
+   "addr": "0x07e5",
+   "ref": "0x07ed",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:082d",
+   "addr": "0x082d",
+   "ref": "0x0835",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:083d",
+   "addr": "0x083d",
+   "ref": "0x084a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V11091",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_GCD3:0852",
+   "addr": "0x0852",
+   "ref": "0x0872",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "前から言っておいてくれれば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:087a",
+   "addr": "0x087a",
+   "ref": "0x08a2",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今日も、どこかでお祝いできたのにね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:08aa",
+   "addr": "0x08aa",
+   "ref": "0x08ca",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "じゃあまた、ね。失礼するわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_GCD3:08e4",
+   "addr": "0x08e4",
+   "ref": "0x08e9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

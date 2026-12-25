@@ -1,0 +1,1635 @@
+{
+ "file": "HI_CSD1._SP",
+ "entries": [
+  {
+   "id": "HI_CSD1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0151",
+   "addr": "0x0151",
+   "ref": "0x0155",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:015d",
+   "addr": "0x015d",
+   "ref": "0x017f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（天音ちゃんが、昼メシを食べに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0187",
+   "addr": "0x0187",
+   "ref": "0x01af",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ひとりで出かけるところみたいだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:01e0",
+   "addr": "0x01e0",
+   "ref": "0x01fc",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ、一緒に行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0204",
+   "addr": "0x0204",
+   "ref": "0x021e",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ、ごちそうするよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0226",
+   "addr": "0x0226",
+   "ref": "0x0240",
+   "box": "select",
+   "speaker": "",
+   "jp": "（……黙って見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:029d",
+   "addr": "0x029d",
+   "ref": "0x02a1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:02a9",
+   "addr": "0x02a9",
+   "ref": "0x02b9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人で食事？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:02c1",
+   "addr": "0x02c1",
+   "ref": "0x02d5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:02ef",
+   "addr": "0x02ef",
+   "ref": "0x02f4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0325",
+   "addr": "0x0325",
+   "ref": "0x032d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0384",
+   "addr": "0x0384",
+   "ref": "0x038c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0394",
+   "addr": "0x0394",
+   "ref": "0x03a1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12075",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:03a9",
+   "addr": "0x03a9",
+   "ref": "0x03c5",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ん？　ああ、いいですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:03cd",
+   "addr": "0x03cd",
+   "ref": "0x03f3",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩はいつもどこに行くんですかぁ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:03fb",
+   "addr": "0x03fb",
+   "ref": "0x0423",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "いいお店があったら教えてくださいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:043d",
+   "addr": "0x043d",
+   "ref": "0x0442",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:048a",
+   "addr": "0x048a",
+   "ref": "0x048e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0496",
+   "addr": "0x0496",
+   "ref": "0x04a2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:04bc",
+   "addr": "0x04bc",
+   "ref": "0x04c1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0509",
+   "addr": "0x0509",
+   "ref": "0x0511",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0519",
+   "addr": "0x0519",
+   "ref": "0x0526",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12076",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:052e",
+   "addr": "0x052e",
+   "ref": "0x0554",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "うれしい。いつも同じ所ばっかしで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:055c",
+   "addr": "0x055c",
+   "ref": "0x0576",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あきちゃったんですぅ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0590",
+   "addr": "0x0590",
+   "ref": "0x0595",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:05dd",
+   "addr": "0x05dd",
+   "ref": "0x05e5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0644",
+   "addr": "0x0644",
+   "ref": "0x064c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0654",
+   "addr": "0x0654",
+   "ref": "0x0661",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12760",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0669",
+   "addr": "0x0669",
+   "ref": "0x0681",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "……ごちそうさまぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0689",
+   "addr": "0x0689",
+   "ref": "0x0695",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "るーん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:06af",
+   "addr": "0x06af",
+   "ref": "0x06b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:06fc",
+   "addr": "0x06fc",
+   "ref": "0x0700",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0708",
+   "addr": "0x0708",
+   "ref": "0x071c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うれしそうだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0736",
+   "addr": "0x0736",
+   "ref": "0x073b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0783",
+   "addr": "0x0783",
+   "ref": "0x078b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0793",
+   "addr": "0x0793",
+   "ref": "0x07a0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12761",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:07a8",
+   "addr": "0x07a8",
+   "ref": "0x07ce",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "だって、明日から社員旅行ですもん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:07d6",
+   "addr": "0x07d6",
+   "ref": "0x07fe",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私、すっごく楽しみにしているんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0818",
+   "addr": "0x0818",
+   "ref": "0x081d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0865",
+   "addr": "0x0865",
+   "ref": "0x0869",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0871",
+   "addr": "0x0871",
+   "ref": "0x088d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん、気が早いなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0895",
+   "addr": "0x0895",
+   "ref": "0x08b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "経理課の旅行は、明日じゃなくて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:08bf",
+   "addr": "0x08bf",
+   "ref": "0x08d1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "木曜からだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:08eb",
+   "addr": "0x08eb",
+   "ref": "0x08f0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0921",
+   "addr": "0x0921",
+   "ref": "0x0929",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0980",
+   "addr": "0x0980",
+   "ref": "0x0988",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0990",
+   "addr": "0x0990",
+   "ref": "0x099d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13153",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:09a5",
+   "addr": "0x09a5",
+   "ref": "0x09cd",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "うーん、おっちょこちょいなんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:09d5",
+   "addr": "0x09d5",
+   "ref": "0x09e9",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もう、バカバカ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0a03",
+   "addr": "0x0a03",
+   "ref": "0x0a08",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0a50",
+   "addr": "0x0a50",
+   "ref": "0x0a54",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0a5c",
+   "addr": "0x0a5c",
+   "ref": "0x0a7c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "天音ちゃんらしい勘違いだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0a84",
+   "addr": "0x0a84",
+   "ref": "0x0a90",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あはは。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0aaa",
+   "addr": "0x0aaa",
+   "ref": "0x0aaf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0ae0",
+   "addr": "0x0ae0",
+   "ref": "0x0ae8",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0b3f",
+   "addr": "0x0b3f",
+   "ref": "0x0b47",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0b4f",
+   "addr": "0x0b4f",
+   "ref": "0x0b5c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12762",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0b64",
+   "addr": "0x0b64",
+   "ref": "0x0b8a",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩の部署の社員旅行はいつですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0ba4",
+   "addr": "0x0ba4",
+   "ref": "0x0ba9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0bf1",
+   "addr": "0x0bf1",
+   "ref": "0x0bf5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0bfd",
+   "addr": "0x0bfd",
+   "ref": "0x0c1f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "実は、オレは経理課の社員旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0c27",
+   "addr": "0x0c27",
+   "ref": "0x0c45",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "同行することになったんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0c4d",
+   "addr": "0x0c4d",
+   "ref": "0x0c6b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "だから日程も詳しいのさっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0c85",
+   "addr": "0x0c85",
+   "ref": "0x0c8a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0cbb",
+   "addr": "0x0cbb",
+   "ref": "0x0cc3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0d1a",
+   "addr": "0x0d1a",
+   "ref": "0x0d22",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0d2a",
+   "addr": "0x0d2a",
+   "ref": "0x0d37",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12763",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0d3f",
+   "addr": "0x0d3f",
+   "ref": "0x0d5d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、旅行も先輩と一緒",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0d65",
+   "addr": "0x0d65",
+   "ref": "0x0d85",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "なんですね。ますます楽しみ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0da4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0dd5",
+   "addr": "0x0dd5",
+   "ref": "0x0ddd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0de5",
+   "addr": "0x0de5",
+   "ref": "0x0df2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12764",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0dfa",
+   "addr": "0x0dfa",
+   "ref": "0x0e14",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "今日は昼休み中に旅行の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0e1c",
+   "addr": "0x0e1c",
+   "ref": "0x0e34",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "買い物してくるので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0e3c",
+   "addr": "0x0e3c",
+   "ref": "0x0e56",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "お先に失礼しまぁーす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0e70",
+   "addr": "0x0e70",
+   "ref": "0x0e75",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0ed4",
+   "addr": "0x0ed4",
+   "ref": "0x0ed8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0ee0",
+   "addr": "0x0ee0",
+   "ref": "0x0efa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0f02",
+   "addr": "0x0f02",
+   "ref": "0x0f14",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0f2e",
+   "addr": "0x0f2e",
+   "ref": "0x0f33",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0f69",
+   "addr": "0x0f69",
+   "ref": "0x0f6d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0f75",
+   "addr": "0x0f75",
+   "ref": "0x0f89",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "食事に行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0f91",
+   "addr": "0x0f91",
+   "ref": "0x0fa5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごちそうするよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:0fbf",
+   "addr": "0x0fbf",
+   "ref": "0x0fc4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:0ff5",
+   "addr": "0x0ff5",
+   "ref": "0x0ffd",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1054",
+   "addr": "0x1054",
+   "ref": "0x105c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1064",
+   "addr": "0x1064",
+   "ref": "0x1071",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12081",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1079",
+   "addr": "0x1079",
+   "ref": "0x109d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "えっ、いいんですかぁ。うれしい！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:10a5",
+   "addr": "0x10a5",
+   "ref": "0x10c5",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "やさしい先輩がいてよかった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:10df",
+   "addr": "0x10df",
+   "ref": "0x10e4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:112c",
+   "addr": "0x112c",
+   "ref": "0x1130",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1138",
+   "addr": "0x1138",
+   "ref": "0x1156",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃ、さっそく行こう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1170",
+   "addr": "0x1170",
+   "ref": "0x1175",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:11a6",
+   "addr": "0x11a6",
+   "ref": "0x11ae",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:120d",
+   "addr": "0x120d",
+   "ref": "0x1215",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:121d",
+   "addr": "0x121d",
+   "ref": "0x122a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12760",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1232",
+   "addr": "0x1232",
+   "ref": "0x124a",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "……ごちそうさまぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1252",
+   "addr": "0x1252",
+   "ref": "0x125e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "るーん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1278",
+   "addr": "0x1278",
+   "ref": "0x127d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:12c5",
+   "addr": "0x12c5",
+   "ref": "0x12c9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:12d1",
+   "addr": "0x12d1",
+   "ref": "0x12e5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うれしそうだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:12ff",
+   "addr": "0x12ff",
+   "ref": "0x1304",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:134c",
+   "addr": "0x134c",
+   "ref": "0x1354",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:135c",
+   "addr": "0x135c",
+   "ref": "0x1369",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12761",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1371",
+   "addr": "0x1371",
+   "ref": "0x1397",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "だって、明日から社員旅行ですもん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:139f",
+   "addr": "0x139f",
+   "ref": "0x13c7",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私、すっごく楽しみにしているんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:13e1",
+   "addr": "0x13e1",
+   "ref": "0x13e6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:142e",
+   "addr": "0x142e",
+   "ref": "0x1432",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:143a",
+   "addr": "0x143a",
+   "ref": "0x1456",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん、気が早いなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:145e",
+   "addr": "0x145e",
+   "ref": "0x1480",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "経理課の旅行は、明日じゃなくて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1488",
+   "addr": "0x1488",
+   "ref": "0x149a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "木曜からだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:14b4",
+   "addr": "0x14b4",
+   "ref": "0x14b9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:14ea",
+   "addr": "0x14ea",
+   "ref": "0x14f2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1549",
+   "addr": "0x1549",
+   "ref": "0x1551",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1559",
+   "addr": "0x1559",
+   "ref": "0x1566",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13153",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:156e",
+   "addr": "0x156e",
+   "ref": "0x1596",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "うーん、おっちょこちょいなんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:159e",
+   "addr": "0x159e",
+   "ref": "0x15b2",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もう、バカバカ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:15cc",
+   "addr": "0x15cc",
+   "ref": "0x15d1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1619",
+   "addr": "0x1619",
+   "ref": "0x161d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1625",
+   "addr": "0x1625",
+   "ref": "0x1645",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "天音ちゃんらしい勘違いだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:164d",
+   "addr": "0x164d",
+   "ref": "0x1659",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あはは。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1673",
+   "addr": "0x1673",
+   "ref": "0x1678",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:16a9",
+   "addr": "0x16a9",
+   "ref": "0x16b1",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1708",
+   "addr": "0x1708",
+   "ref": "0x1710",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1718",
+   "addr": "0x1718",
+   "ref": "0x1725",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12762",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:172d",
+   "addr": "0x172d",
+   "ref": "0x1753",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩の部署の社員旅行はいつですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:176d",
+   "addr": "0x176d",
+   "ref": "0x1772",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:17ba",
+   "addr": "0x17ba",
+   "ref": "0x17be",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:17c6",
+   "addr": "0x17c6",
+   "ref": "0x17e8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "実は、オレは経理課の社員旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:17f0",
+   "addr": "0x17f0",
+   "ref": "0x180e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "同行することになったんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1816",
+   "addr": "0x1816",
+   "ref": "0x1834",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "だから日程も詳しいのさっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:184e",
+   "addr": "0x184e",
+   "ref": "0x1853",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1884",
+   "addr": "0x1884",
+   "ref": "0x188c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:18e3",
+   "addr": "0x18e3",
+   "ref": "0x18eb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:18f3",
+   "addr": "0x18f3",
+   "ref": "0x1900",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12763",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1908",
+   "addr": "0x1908",
+   "ref": "0x1926",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、旅行も先輩と一緒",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:192e",
+   "addr": "0x192e",
+   "ref": "0x194e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "なんですね。ますます楽しみ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1968",
+   "addr": "0x1968",
+   "ref": "0x196d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:199e",
+   "addr": "0x199e",
+   "ref": "0x19a6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:19ae",
+   "addr": "0x19ae",
+   "ref": "0x19bb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12764",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:19c3",
+   "addr": "0x19c3",
+   "ref": "0x19dd",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "今日は昼休み中に旅行の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:19e5",
+   "addr": "0x19e5",
+   "ref": "0x19fd",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "買い物してくるので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1a05",
+   "addr": "0x1a05",
+   "ref": "0x1a1f",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "お先に失礼しまぁーす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1a39",
+   "addr": "0x1a39",
+   "ref": "0x1a3e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1a9d",
+   "addr": "0x1a9d",
+   "ref": "0x1aa1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1aa9",
+   "addr": "0x1aa9",
+   "ref": "0x1ac3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1acb",
+   "addr": "0x1acb",
+   "ref": "0x1add",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1af7",
+   "addr": "0x1af7",
+   "ref": "0x1afc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1b32",
+   "addr": "0x1b32",
+   "ref": "0x1b36",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1b3e",
+   "addr": "0x1b3e",
+   "ref": "0x1b58",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……黙って見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1b72",
+   "addr": "0x1b72",
+   "ref": "0x1b77",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1ba8",
+   "addr": "0x1ba8",
+   "ref": "0x1bb0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1c07",
+   "addr": "0x1c07",
+   "ref": "0x1c0f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1c17",
+   "addr": "0x1c17",
+   "ref": "0x1c24",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12087",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1c2c",
+   "addr": "0x1c2c",
+   "ref": "0x1c50",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あ、先輩。食事に行ってきまぁす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1c6a",
+   "addr": "0x1c6a",
+   "ref": "0x1c6f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1cce",
+   "addr": "0x1cce",
+   "ref": "0x1cd6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1d1e",
+   "addr": "0x1d1e",
+   "ref": "0x1d22",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_CSD1:1d2a",
+   "addr": "0x1d2a",
+   "ref": "0x1d44",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1d4c",
+   "addr": "0x1d4c",
+   "ref": "0x1d72",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　なんだかダーティーな味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_CSD1:1d8c",
+   "addr": "0x1d8c",
+   "ref": "0x1d91",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

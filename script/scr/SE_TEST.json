@@ -1,0 +1,205 @@
+{
+ "file": "SE_TEST._SP",
+ "entries": [
+  {
+   "id": "SE_TEST:01a5",
+   "addr": "0x01a5",
+   "ref": "0x01b5",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "カーソル移動",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:01ca",
+   "addr": "0x01ca",
+   "ref": "0x01d2",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "決定",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:01e7",
+   "addr": "0x01e7",
+   "ref": "0x01f5",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "キャンセル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:020a",
+   "addr": "0x020a",
+   "ref": "0x021c",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "コマンド選択？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:0231",
+   "addr": "0x0231",
+   "ref": "0x0245",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "コマンドアラーム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:025a",
+   "addr": "0x025a",
+   "ref": "0x026a",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "成功ジングル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:027f",
+   "addr": "0x027f",
+   "ref": "0x028f",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "失敗ジングル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:02a4",
+   "addr": "0x02a4",
+   "ref": "0x02ae",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "評価良",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:02c3",
+   "addr": "0x02c3",
+   "ref": "0x02cb",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "並み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:02e0",
+   "addr": "0x02e0",
+   "ref": "0x02ea",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "評価悪",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:02ff",
+   "addr": "0x02ff",
+   "ref": "0x030b",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "ぶつかる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:0320",
+   "addr": "0x0320",
+   "ref": "0x032a",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "ノック",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:033f",
+   "addr": "0x033f",
+   "ref": "0x034d",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "メール到着",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:0362",
+   "addr": "0x0362",
+   "ref": "0x036e",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "倒れ込み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:0383",
+   "addr": "0x0383",
+   "ref": "0x038f",
+   "box": "svar:seno",
+   "speaker": "",
+   "jp": "机たたき",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:03b5",
+   "addr": "0x03b5",
+   "ref": "0x03bd",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "seno",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SE_TEST:0651",
+   "addr": "0x0651",
+   "ref": "0x0663",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "もう一度聞く？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:066b",
+   "addr": "0x066b",
+   "ref": "0x0670",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SE_TEST:06cf",
+   "addr": "0x06cf",
+   "ref": "0x06df",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "他のを聞く？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SE_TEST:06e7",
+   "addr": "0x06e7",
+   "ref": "0x06ec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

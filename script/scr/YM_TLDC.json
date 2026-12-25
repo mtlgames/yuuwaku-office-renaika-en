@@ -1,0 +1,365 @@
+{
+ "file": "YM_TLDC._SP",
+ "entries": [
+  {
+   "id": "YM_TLDC:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0023",
+   "addr": "0x0023",
+   "ref": "0x0047",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明日、一緒にどこかへでかけない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0061",
+   "addr": "0x0061",
+   "ref": "0x0066",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:00e6",
+   "addr": "0x00e6",
+   "ref": "0x00ee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:00f6",
+   "addr": "0x00f6",
+   "ref": "0x0103",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10966",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:010b",
+   "addr": "0x010b",
+   "ref": "0x012f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「明日？　そうねぇ……ええ、いい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0137",
+   "addr": "0x0137",
+   "ref": "0x015d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　わよ。特に予定もないようだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0165",
+   "addr": "0x0165",
+   "ref": "0x018b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それで、どこへ行きましょうか？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:01a5",
+   "addr": "0x01a5",
+   "ref": "0x01af",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_dp",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:01d5",
+   "addr": "0x01d5",
+   "ref": "0x01dd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:01e5",
+   "addr": "0x01e5",
+   "ref": "0x01f2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10967",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:01fa",
+   "addr": "0x01fa",
+   "ref": "0x021a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「いいわね、そうしましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0222",
+   "addr": "0x0222",
+   "ref": "0x0242",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　じゃあ、明日、待ってるわ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:025c",
+   "addr": "0x025c",
+   "ref": "0x0261",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:027b",
+   "addr": "0x027b",
+   "ref": "0x0283",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:028b",
+   "addr": "0x028b",
+   "ref": "0x0298",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10968",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:02a0",
+   "addr": "0x02a0",
+   "ref": "0x02c0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「それから、寝坊しない様に、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:02c8",
+   "addr": "0x02c8",
+   "ref": "0x02e4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　今日は早く寝なさいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:02ec",
+   "addr": "0x02ec",
+   "ref": "0x0308",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　じゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0322",
+   "addr": "0x0322",
+   "ref": "0x0327",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0341",
+   "addr": "0x0341",
+   "ref": "0x034b",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0398",
+   "addr": "0x0398",
+   "ref": "0x039c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:03a4",
+   "addr": "0x03a4",
+   "ref": "0x03ca",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やった、明日は山下さんとデートだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:03e4",
+   "addr": "0x03e4",
+   "ref": "0x03e9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0449",
+   "addr": "0x0449",
+   "ref": "0x0451",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0459",
+   "addr": "0x0459",
+   "ref": "0x0466",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10969",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:046e",
+   "addr": "0x046e",
+   "ref": "0x0496",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「ごめんなさい、明日は予定があるの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:049e",
+   "addr": "0x049e",
+   "ref": "0x04c2",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　また今度誘ってもらえるかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:04ca",
+   "addr": "0x04ca",
+   "ref": "0x04ea",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それじゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:0504",
+   "addr": "0x0504",
+   "ref": "0x0509",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0523",
+   "addr": "0x0523",
+   "ref": "0x052d",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:057a",
+   "addr": "0x057a",
+   "ref": "0x057e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDC:0586",
+   "addr": "0x0586",
+   "ref": "0x05ac",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（うーん、一緒に晩メシ食べて帰れる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:05b4",
+   "addr": "0x05b4",
+   "ref": "0x05da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　くらい親しくなれば、デートもＯＫ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:05e2",
+   "addr": "0x05e2",
+   "ref": "0x0602",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　してもらえるかなあ……？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDC:061c",
+   "addr": "0x061c",
+   "ref": "0x0621",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

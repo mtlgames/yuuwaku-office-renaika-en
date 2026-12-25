@@ -1,0 +1,975 @@
+{
+ "file": "YA_E1C2._SP",
+ "entries": [
+  {
+   "id": "YA_E1C2:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00804",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:026f",
+   "addr": "0x026f",
+   "ref": "0x028f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "なんだか、夢みたい。これで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0297",
+   "addr": "0x0297",
+   "ref": "0x02b7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "隣がステキな旦那様だったら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:02bf",
+   "addr": "0x02bf",
+   "ref": "0x02d9",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "いうことないんだけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:02f3",
+   "addr": "0x02f3",
+   "ref": "0x02f8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0329",
+   "addr": "0x0329",
+   "ref": "0x0331",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:035a",
+   "addr": "0x035a",
+   "ref": "0x0362",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:036a",
+   "addr": "0x036a",
+   "ref": "0x0377",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00805",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0392",
+   "addr": "0x0392",
+   "ref": "0x03ae",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンから連絡がきた時は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:03b9",
+   "addr": "0x03b9",
+   "ref": "0x03db",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ホントのプロポーズかと思って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:03e3",
+   "addr": "0x03e3",
+   "ref": "0x03f7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ビックリしたよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0417",
+   "addr": "0x0417",
+   "ref": "0x041c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0464",
+   "addr": "0x0464",
+   "ref": "0x046c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0495",
+   "addr": "0x0495",
+   "ref": "0x049d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:04ce",
+   "addr": "0x04ce",
+   "ref": "0x04d6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:04de",
+   "addr": "0x04de",
+   "ref": "0x04eb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00806",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:04f3",
+   "addr": "0x04f3",
+   "ref": "0x050d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "始めは、迷ったんだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0515",
+   "addr": "0x0515",
+   "ref": "0x053d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "形だけとはいえ、結婚式をやるなんて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0557",
+   "addr": "0x0557",
+   "ref": "0x055c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:058d",
+   "addr": "0x058d",
+   "ref": "0x0595",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:05be",
+   "addr": "0x05be",
+   "ref": "0x05c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:05ce",
+   "addr": "0x05ce",
+   "ref": "0x05db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00810",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:05e3",
+   "addr": "0x05e3",
+   "ref": "0x0609",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "プロジェクトを成功させるためには、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0611",
+   "addr": "0x0611",
+   "ref": "0x0623",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "仕方ないよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:063d",
+   "addr": "0x063d",
+   "ref": "0x0642",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:068a",
+   "addr": "0x068a",
+   "ref": "0x0693",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_n3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:06bc",
+   "addr": "0x06bc",
+   "ref": "0x06c4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0723",
+   "addr": "0x0723",
+   "ref": "0x072b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0733",
+   "addr": "0x0733",
+   "ref": "0x0740",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00812",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0748",
+   "addr": "0x0748",
+   "ref": "0x075c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "さて、イベントも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0764",
+   "addr": "0x0764",
+   "ref": "0x077e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "もうすぐおしまいだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0786",
+   "addr": "0x0786",
+   "ref": "0x079a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "がんばろうねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:07b4",
+   "addr": "0x07b4",
+   "ref": "0x07b9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0818",
+   "addr": "0x0818",
+   "ref": "0x0821",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0869",
+   "addr": "0x0869",
+   "ref": "0x086d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0875",
+   "addr": "0x0875",
+   "ref": "0x0881",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0889",
+   "addr": "0x0889",
+   "ref": "0x08a9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:08c3",
+   "addr": "0x08c3",
+   "ref": "0x08c8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:08f9",
+   "addr": "0x08f9",
+   "ref": "0x0901",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:096c",
+   "addr": "0x096c",
+   "ref": "0x0970",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0978",
+   "addr": "0x0978",
+   "ref": "0x09a0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ここだよ。オレがこの会社に入社して、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:09a8",
+   "addr": "0x09a8",
+   "ref": "0x09ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "最初に配属された部署、プロジェクト",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:09d6",
+   "addr": "0x09d6",
+   "ref": "0x09f4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "推進部があったオフィスは。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0a0e",
+   "addr": "0x0a0e",
+   "ref": "0x0a13",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0a5b",
+   "addr": "0x0a5b",
+   "ref": "0x0a63",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0a6b",
+   "addr": "0x0a6b",
+   "ref": "0x0a78",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00837",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0a80",
+   "addr": "0x0a80",
+   "ref": "0x0aa4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……私、今度、課長代理に昇格する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0aac",
+   "addr": "0x0aac",
+   "ref": "0x0ace",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "んだ。ごめんね、部は違うけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0ad6",
+   "addr": "0x0ad6",
+   "ref": "0x0af8",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私のほうが先に出世しちゃって。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0b12",
+   "addr": "0x0b12",
+   "ref": "0x0b17",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0b5f",
+   "addr": "0x0b5f",
+   "ref": "0x0b63",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0b6b",
+   "addr": "0x0b6b",
+   "ref": "0x0b85",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おめでとう、恵ちゃん！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0b8d",
+   "addr": "0x0b8d",
+   "ref": "0x0baf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……オレは相変わらず、平社員の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0bb7",
+   "addr": "0x0bb7",
+   "ref": "0x0bc5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ままだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0bdf",
+   "addr": "0x0bdf",
+   "ref": "0x0be4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0c2c",
+   "addr": "0x0c2c",
+   "ref": "0x0c34",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0c3c",
+   "addr": "0x0c3c",
+   "ref": "0x0c49",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00838",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0c51",
+   "addr": "0x0c51",
+   "ref": "0x0c79",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "でも、部下がつくと、社内では、あまり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0c81",
+   "addr": "0x0c81",
+   "ref": "0x0ca3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気が抜けなくて、たいへんだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0cbd",
+   "addr": "0x0cbd",
+   "ref": "0x0cc2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0cdc",
+   "addr": "0x0cdc",
+   "ref": "0x0ce4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0cec",
+   "addr": "0x0cec",
+   "ref": "0x0cf9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00839",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0d01",
+   "addr": "0x0d01",
+   "ref": "0x0d27",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ウェディング・イベントの時のこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0d2f",
+   "addr": "0x0d2f",
+   "ref": "0x0d55",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "まだ憶えてる？　あの頃は、気ままで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0d5d",
+   "addr": "0x0d5d",
+   "ref": "0x0d73",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "幸せだったな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0d8d",
+   "addr": "0x0d8d",
+   "ref": "0x0d92",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0dda",
+   "addr": "0x0dda",
+   "ref": "0x0dde",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0de6",
+   "addr": "0x0de6",
+   "ref": "0x0e0a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん。そのプロジェクトが成功した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0e12",
+   "addr": "0x0e12",
+   "ref": "0x0e38",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おかげで、推進部が事業部に格上げに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0e40",
+   "addr": "0x0e40",
+   "ref": "0x0e56",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なったんだからね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0e70",
+   "addr": "0x0e70",
+   "ref": "0x0e75",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0e8f",
+   "addr": "0x0e8f",
+   "ref": "0x0e93",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0e9b",
+   "addr": "0x0e9b",
+   "ref": "0x0ebf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オフィスも広い部屋に移っちゃった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0ec7",
+   "addr": "0x0ec7",
+   "ref": "0x0eef",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "から、ここに来ると、なんだか懐かしい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0ef7",
+   "addr": "0x0ef7",
+   "ref": "0x0f0b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "気持ちになるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0f25",
+   "addr": "0x0f25",
+   "ref": "0x0f2a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0f72",
+   "addr": "0x0f72",
+   "ref": "0x0f7a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0f82",
+   "addr": "0x0f82",
+   "ref": "0x0f8f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00840",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:0f97",
+   "addr": "0x0f97",
+   "ref": "0x0fb9",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "どちらがどんなに偉くなっても、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0fd4",
+   "addr": "0x0fd4",
+   "ref": "0x0ff0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンとは、今までみたいな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:0ffb",
+   "addr": "0x0ffb",
+   "ref": "0x1015",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気楽な関係でいたいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:1035",
+   "addr": "0x1035",
+   "ref": "0x103a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:1054",
+   "addr": "0x1054",
+   "ref": "0x105c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:1064",
+   "addr": "0x1064",
+   "ref": "0x1071",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00841",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:1079",
+   "addr": "0x1079",
+   "ref": "0x1099",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……早く、私を追い抜いてよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:10a1",
+   "addr": "0x10a1",
+   "ref": "0x10c3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、またね。元気でね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_E1C2:10dd",
+   "addr": "0x10dd",
+   "ref": "0x10e2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_E1C2:112a",
+   "addr": "0x112a",
+   "ref": "0x1133",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,5655 @@
+{
+ "file": "FD_INIT2._SP",
+ "entries": [
+  {
+   "id": "FD_INIT2:000c",
+   "addr": "0x000c",
+   "ref": "0x0016",
+   "box": "svar:surename",
+   "speaker": "",
+   "jp": "佐々木",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:002b",
+   "addr": "0x002b",
+   "ref": "0x0031",
+   "box": "svar:name",
+   "speaker": "",
+   "jp": "保",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0046",
+   "addr": "0x0046",
+   "ref": "0x0052",
+   "box": "svar:nickname",
+   "speaker": "",
+   "jp": "タモッチ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0067",
+   "addr": "0x0067",
+   "ref": "0x0071",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "美術館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0086",
+   "addr": "0x0086",
+   "ref": "0x0090",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "水族館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:00a5",
+   "addr": "0x00a5",
+   "ref": "0x00af",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "博物館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:00c4",
+   "addr": "0x00c4",
+   "ref": "0x00ce",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "動物園",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:00e3",
+   "addr": "0x00e3",
+   "ref": "0x00f7",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "映画（コメディ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:010c",
+   "addr": "0x010c",
+   "ref": "0x0122",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "映画（推理ホラー）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0137",
+   "addr": "0x0137",
+   "ref": "0x0147",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "映画（恋愛）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:015c",
+   "addr": "0x015c",
+   "ref": "0x0176",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "映画（ＳＦアクション）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:018b",
+   "addr": "0x018b",
+   "ref": "0x0193",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "劇場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:01a8",
+   "addr": "0x01a8",
+   "ref": "0x01b8",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "ライブハウス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:01cd",
+   "addr": "0x01cd",
+   "ref": "0x01e5",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "クラシックコンサート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:01fa",
+   "addr": "0x01fa",
+   "ref": "0x0206",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "プロレス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:021b",
+   "addr": "0x021b",
+   "ref": "0x022f",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "カラオケボックス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0244",
+   "addr": "0x0244",
+   "ref": "0x024c",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "公園",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0261",
+   "addr": "0x0261",
+   "ref": "0x0271",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "ボーリング場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0286",
+   "addr": "0x0286",
+   "ref": "0x0298",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "ゲームセンター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:02ad",
+   "addr": "0x02ad",
+   "ref": "0x02b7",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "図書館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:02cc",
+   "addr": "0x02cc",
+   "ref": "0x02de",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "プラネタリウム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:02f3",
+   "addr": "0x02f3",
+   "ref": "0x0305",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "野球スタジアム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:031a",
+   "addr": "0x031a",
+   "ref": "0x0330",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "サッカースタジアム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0345",
+   "addr": "0x0345",
+   "ref": "0x0357",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "アイススケート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:036c",
+   "addr": "0x036c",
+   "ref": "0x037a",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "屋内プール",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:038f",
+   "addr": "0x038f",
+   "ref": "0x0399",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "遊園地",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:03ae",
+   "addr": "0x03ae",
+   "ref": "0x03b4",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "海",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:03c9",
+   "addr": "0x03c9",
+   "ref": "0x03d7",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "ベイエリア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:03ec",
+   "addr": "0x03ec",
+   "ref": "0x03fe",
+   "box": "svar:datescene",
+   "speaker": "",
+   "jp": "ドライブ（山）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0413",
+   "addr": "0x0413",
+   "ref": "0x0421",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "ブティック",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0436",
+   "addr": "0x0436",
+   "ref": "0x0442",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "貴金属店",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0457",
+   "addr": "0x0457",
+   "ref": "0x0461",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "玩具店",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0476",
+   "addr": "0x0476",
+   "ref": "0x0484",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "本、ＣＤ屋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0499",
+   "addr": "0x0499",
+   "ref": "0x04a1",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "花屋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:04b6",
+   "addr": "0x04b6",
+   "ref": "0x04c8",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "ドラッグストア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:04dd",
+   "addr": "0x04dd",
+   "ref": "0x04e7",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "食品店",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:04fc",
+   "addr": "0x04fc",
+   "ref": "0x0512",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "ファンシーショップ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0527",
+   "addr": "0x0527",
+   "ref": "0x0533",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "コンビニ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0548",
+   "addr": "0x0548",
+   "ref": "0x0554",
+   "box": "svar:shop",
+   "speaker": "",
+   "jp": "もう帰る",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0569",
+   "addr": "0x0569",
+   "ref": "0x0577",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "取得賞無し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:058c",
+   "addr": "0x058c",
+   "ref": "0x059c",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "ＡＭ部の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:05b1",
+   "addr": "0x05b1",
+   "ref": "0x05c3",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "グッズ部の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:05d8",
+   "addr": "0x05d8",
+   "ref": "0x05e8",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "営業部の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:05fd",
+   "addr": "0x05fd",
+   "ref": "0x060d",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "広報部の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0622",
+   "addr": "0x0622",
+   "ref": "0x0632",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "経理課の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0647",
+   "addr": "0x0647",
+   "ref": "0x0657",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "秘書課の宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:066c",
+   "addr": "0x066c",
+   "ref": "0x067e",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "Ｐ推進部新人賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0693",
+   "addr": "0x0693",
+   "ref": "0x06a5",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "Ｐ推進部部長賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:06ba",
+   "addr": "0x06ba",
+   "ref": "0x06ca",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "宝生かおり賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:06df",
+   "addr": "0x06df",
+   "ref": "0x06f1",
+   "box": "svar:shou",
+   "speaker": "",
+   "jp": "トレジアの宝賞",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0706",
+   "addr": "0x0706",
+   "ref": "0x0718",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "なにも買わない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:072d",
+   "addr": "0x072d",
+   "ref": "0x073d",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "赤いスカーフ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0752",
+   "addr": "0x0752",
+   "ref": "0x075c",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "バッグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0771",
+   "addr": "0x0771",
+   "ref": "0x0783",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ブランドスーツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0798",
+   "addr": "0x0798",
+   "ref": "0x07a6",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "誘惑ドレス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:07bb",
+   "addr": "0x07bb",
+   "ref": "0x07cd",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "シルバーリング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:07e2",
+   "addr": "0x07e2",
+   "ref": "0x07f4",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "アクアマリング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0809",
+   "addr": "0x0809",
+   "ref": "0x081b",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "オープンハート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0830",
+   "addr": "0x0830",
+   "ref": "0x0840",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ダイヤの指輪",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0855",
+   "addr": "0x0855",
+   "ref": "0x0867",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "スポーツタオル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:087c",
+   "addr": "0x087c",
+   "ref": "0x088e",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ムシムシロック",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:08a3",
+   "addr": "0x08a3",
+   "ref": "0x08b7",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "誘惑パーティー７",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:08cc",
+   "addr": "0x08cc",
+   "ref": "0x08d8",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "村雨画集",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:08ed",
+   "addr": "0x08ed",
+   "ref": "0x08fd",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ＳＱＥＥＤ３",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0912",
+   "addr": "0x0912",
+   "ref": "0x0924",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "燃えろヒーロー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0939",
+   "addr": "0x0939",
+   "ref": "0x0947",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ジャズコレ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:095c",
+   "addr": "0x095c",
+   "ref": "0x0968",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "パンジー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:097d",
+   "addr": "0x097d",
+   "ref": "0x098b",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "バラの花束",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:09a0",
+   "addr": "0x09a0",
+   "ref": "0x09ac",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "１輪の花",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:09c1",
+   "addr": "0x09c1",
+   "ref": "0x09d2",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "宇宙ドリンクA",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:09e7",
+   "addr": "0x09e7",
+   "ref": "0x09f7",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "カニ玉四川風",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0a0c",
+   "addr": "0x0a0c",
+   "ref": "0x0a1c",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "お化けの人形",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0a31",
+   "addr": "0x0a31",
+   "ref": "0x0a41",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "アクセサリー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0a56",
+   "addr": "0x0a56",
+   "ref": "0x0a68",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "馬のぬいぐるみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0a7d",
+   "addr": "0x0a7d",
+   "ref": "0x0a8f",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ロイヤルカリン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0aa4",
+   "addr": "0x0aa4",
+   "ref": "0x0ab4",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "甘党ようかん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0ac9",
+   "addr": "0x0ac9",
+   "ref": "0x0adb",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "バーガーチップ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0af0",
+   "addr": "0x0af0",
+   "ref": "0x0b00",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "高級ネクタイ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0b15",
+   "addr": "0x0b15",
+   "ref": "0x0b25",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "好感触スーツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0b3a",
+   "addr": "0x0b3a",
+   "ref": "0x0b4a",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ペアウォッチ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0b5f",
+   "addr": "0x0b5f",
+   "ref": "0x0b71",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "モバイルリング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0b86",
+   "addr": "0x0b86",
+   "ref": "0x0b98",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "砂のつまった袋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0bad",
+   "addr": "0x0bad",
+   "ref": "0x0bbf",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ロイヤルツアー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0bd4",
+   "addr": "0x0bd4",
+   "ref": "0x0be4",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "金のツアパー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0bf9",
+   "addr": "0x0bf9",
+   "ref": "0x0c05",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "百科事典",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0c1a",
+   "addr": "0x0c1a",
+   "ref": "0x0c2c",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "なれる八方美人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0c41",
+   "addr": "0x0c41",
+   "ref": "0x0c51",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "小さな鉢植え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0c66",
+   "addr": "0x0c66",
+   "ref": "0x0c76",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "大きな鉢植え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0c8b",
+   "addr": "0x0c8b",
+   "ref": "0x0c9d",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ルームフラワー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0cb2",
+   "addr": "0x0cb2",
+   "ref": "0x0cc1",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "チノビタンC",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0cd6",
+   "addr": "0x0cd6",
+   "ref": "0x0ce8",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "シャコビタンＤ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0cfd",
+   "addr": "0x0cfd",
+   "ref": "0x0d0f",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ウンケル帝王液",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0d24",
+   "addr": "0x0d24",
+   "ref": "0x0d34",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "カルシーム剤",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0d49",
+   "addr": "0x0d49",
+   "ref": "0x0d59",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "パワーエキス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0d6e",
+   "addr": "0x0d6e",
+   "ref": "0x0d7e",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "やさいセット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0d93",
+   "addr": "0x0d93",
+   "ref": "0x0d9b",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "エビ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0db0",
+   "addr": "0x0db0",
+   "ref": "0x0dc2",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ブランド松坂牛",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0dd7",
+   "addr": "0x0dd7",
+   "ref": "0x0de1",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "未来食",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0df6",
+   "addr": "0x0df6",
+   "ref": "0x0e06",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "世界満願全席",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0e1b",
+   "addr": "0x0e1b",
+   "ref": "0x0e29",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "フグちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0e3e",
+   "addr": "0x0e3e",
+   "ref": "0x0e50",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "セクシーデビル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0e65",
+   "addr": "0x0e65",
+   "ref": "0x0e77",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "東京トレジャー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0e8c",
+   "addr": "0x0e8c",
+   "ref": "0x0e9c",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "ゆうわく特選",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0eb1",
+   "addr": "0x0eb1",
+   "ref": "0x0ec3",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "大盛りスナック",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0ed8",
+   "addr": "0x0ed8",
+   "ref": "0x0ee6",
+   "box": "svar:item",
+   "speaker": "",
+   "jp": "お菓子の山",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0efb",
+   "addr": "0x0efb",
+   "ref": "0x0f01",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f16",
+   "addr": "0x0f16",
+   "ref": "0x0f1c",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f31",
+   "addr": "0x0f31",
+   "ref": "0x0f37",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f4c",
+   "addr": "0x0f4c",
+   "ref": "0x0f52",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f67",
+   "addr": "0x0f67",
+   "ref": "0x0f6d",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f82",
+   "addr": "0x0f82",
+   "ref": "0x0f88",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0f9d",
+   "addr": "0x0f9d",
+   "ref": "0x0fa3",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0fb8",
+   "addr": "0x0fb8",
+   "ref": "0x0fbe",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0fd3",
+   "addr": "0x0fd3",
+   "ref": "0x0fd9",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:0fee",
+   "addr": "0x0fee",
+   "ref": "0x0ff4",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1009",
+   "addr": "0x1009",
+   "ref": "0x100f",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1024",
+   "addr": "0x1024",
+   "ref": "0x102a",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:103f",
+   "addr": "0x103f",
+   "ref": "0x1045",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:105a",
+   "addr": "0x105a",
+   "ref": "0x1060",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1075",
+   "addr": "0x1075",
+   "ref": "0x107b",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1090",
+   "addr": "0x1090",
+   "ref": "0x1096",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:10ab",
+   "addr": "0x10ab",
+   "ref": "0x10c5",
+   "box": "svar:mochi",
+   "speaker": "",
+   "jp": "持ち物なんてないですよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:10da",
+   "addr": "0x10da",
+   "ref": "0x10de",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:10f3",
+   "addr": "0x10f3",
+   "ref": "0x10ff",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "児童公園",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1114",
+   "addr": "0x1114",
+   "ref": "0x111e",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "喫茶店",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1133",
+   "addr": "0x1133",
+   "ref": "0x113d",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "競馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1152",
+   "addr": "0x1152",
+   "ref": "0x115a",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "神社",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:116f",
+   "addr": "0x116f",
+   "ref": "0x1179",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "並木道",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:118e",
+   "addr": "0x118e",
+   "ref": "0x1198",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "並木道",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:11ad",
+   "addr": "0x11ad",
+   "ref": "0x11bf",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "レジャービル前",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:11d4",
+   "addr": "0x11d4",
+   "ref": "0x11da",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "池",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:11ef",
+   "addr": "0x11ef",
+   "ref": "0x1203",
+   "box": "svar:sanposcene",
+   "speaker": "",
+   "jp": "ファーストフード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1218",
+   "addr": "0x1218",
+   "ref": "0x121c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:1231",
+   "addr": "0x1231",
+   "ref": "0x123f",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "ＡＭ事業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1254",
+   "addr": "0x1254",
+   "ref": "0x1264",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "グッズ事業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1279",
+   "addr": "0x1279",
+   "ref": "0x1283",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "営業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1298",
+   "addr": "0x1298",
+   "ref": "0x12a2",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "広報部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:12b7",
+   "addr": "0x12b7",
+   "ref": "0x12c7",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "総務部秘書課",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:12dc",
+   "addr": "0x12dc",
+   "ref": "0x12ec",
+   "box": "svar:suport",
+   "speaker": "",
+   "jp": "総務部経理課",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1301",
+   "addr": "0x1301",
+   "ref": "0x1305",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:131a",
+   "addr": "0x131a",
+   "ref": "0x132c",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "光速ジェッター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1341",
+   "addr": "0x1341",
+   "ref": "0x1353",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カリンコーナー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1368",
+   "addr": "0x1368",
+   "ref": "0x137a",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "マリンワールド",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:138f",
+   "addr": "0x138f",
+   "ref": "0x13a1",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カートでＧＯ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:13b6",
+   "addr": "0x13b6",
+   "ref": "0x13c8",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "ナイトパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:13dd",
+   "addr": "0x13dd",
+   "ref": "0x13ed",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "地方売り込み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1402",
+   "addr": "0x1402",
+   "ref": "0x1410",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "南国見本市",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1425",
+   "addr": "0x1425",
+   "ref": "0x1431",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "おみやげ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1446",
+   "addr": "0x1446",
+   "ref": "0x1450",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "店巡回",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1465",
+   "addr": "0x1465",
+   "ref": "0x1477",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "新規ルート開拓",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:148c",
+   "addr": "0x148c",
+   "ref": "0x149a",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "キャラバン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:14af",
+   "addr": "0x14af",
+   "ref": "0x14c1",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カリンパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:14d6",
+   "addr": "0x14d6",
+   "ref": "0x14e8",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "おもちゃフェア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:14fd",
+   "addr": "0x14fd",
+   "ref": "0x150b",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "Ｔ－ＬＡＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1520",
+   "addr": "0x1520",
+   "ref": "0x1530",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カリンちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1545",
+   "addr": "0x1545",
+   "ref": "0x1553",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カーレース",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1568",
+   "addr": "0x1568",
+   "ref": "0x1578",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "経理システム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:158d",
+   "addr": "0x158d",
+   "ref": "0x159d",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "ＯＳ入れ替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:15b2",
+   "addr": "0x15b2",
+   "ref": "0x15be",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "年次決算",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:15d3",
+   "addr": "0x15d3",
+   "ref": "0x15dd",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "棚卸し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:15f2",
+   "addr": "0x15f2",
+   "ref": "0x1602",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "管理状況確認",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1617",
+   "addr": "0x1617",
+   "ref": "0x1623",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "社長避暑",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1638",
+   "addr": "0x1638",
+   "ref": "0x164a",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "タイアップ会見",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:165f",
+   "addr": "0x165f",
+   "ref": "0x166b",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "新人研修",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1680",
+   "addr": "0x1680",
+   "ref": "0x1690",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "社内不満調査",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:16a5",
+   "addr": "0x16a5",
+   "ref": "0x16b1",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "社内探偵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:16c6",
+   "addr": "0x16c6",
+   "ref": "0x16d8",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "新キャラクター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:16ed",
+   "addr": "0x16ed",
+   "ref": "0x16f7",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "デビル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:170c",
+   "addr": "0x170c",
+   "ref": "0x171c",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "カリン展示会",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1731",
+   "addr": "0x1731",
+   "ref": "0x173f",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "エンジェル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1754",
+   "addr": "0x1754",
+   "ref": "0x1766",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "クリスマス限定",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:177b",
+   "addr": "0x177b",
+   "ref": "0x1789",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "新商品試作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:179e",
+   "addr": "0x179e",
+   "ref": "0x17ae",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "ウエディング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:17c3",
+   "addr": "0x17c3",
+   "ref": "0x17d1",
+   "box": "svar:proj",
+   "speaker": "",
+   "jp": "参加しない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:17e6",
+   "addr": "0x17e6",
+   "ref": "0x17f2",
+   "box": "svar:market",
+   "speaker": "",
+   "jp": "デパート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1807",
+   "addr": "0x1807",
+   "ref": "0x181f",
+   "box": "svar:market",
+   "speaker": "",
+   "jp": "ショッピングセンター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1834",
+   "addr": "0x1834",
+   "ref": "0x1840",
+   "box": "svar:market",
+   "speaker": "",
+   "jp": "コンビニ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1855",
+   "addr": "0x1855",
+   "ref": "0x1859",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:186e",
+   "addr": "0x186e",
+   "ref": "0x1878",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:188d",
+   "addr": "0x188d",
+   "ref": "0x18a1",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　やはぎ　めぐみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:18b6",
+   "addr": "0x18b6",
+   "ref": "0x18c4",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:18d9",
+   "addr": "0x18d9",
+   "ref": "0x18e7",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　AM事業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:18fc",
+   "addr": "0x18fc",
+   "ref": "0x1910",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1925",
+   "addr": "0x1925",
+   "ref": "0x1936",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　3月8日　O型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:194b",
+   "addr": "0x194b",
+   "ref": "0x195b",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1970",
+   "addr": "0x1970",
+   "ref": "0x1988",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　あたたかくおおらか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:199d",
+   "addr": "0x199d",
+   "ref": "0x19af",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:19c4",
+   "addr": "0x19c4",
+   "ref": "0x19da",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　静かで頭のいい人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:19ef",
+   "addr": "0x19ef",
+   "ref": "0x19ff",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1a14",
+   "addr": "0x1a14",
+   "ref": "0x1a28",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　アイドル系のCD",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1a3d",
+   "addr": "0x1a3d",
+   "ref": "0x1a49",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1a5e",
+   "addr": "0x1a5e",
+   "ref": "0x1a76",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　短大卒・家族と同居",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1a8b",
+   "addr": "0x1a8b",
+   "ref": "0x1a95",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1aaa",
+   "addr": "0x1aaa",
+   "ref": "0x1ab8",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　ドライブ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1acd",
+   "addr": "0x1acd",
+   "ref": "0x1add",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1af2",
+   "addr": "0x1af2",
+   "ref": "0x1b00",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　カラオケ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1b15",
+   "addr": "0x1b15",
+   "ref": "0x1b25",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1b3a",
+   "addr": "0x1b3a",
+   "ref": "0x1b46",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　水族館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1b5b",
+   "addr": "0x1b5b",
+   "ref": "0x1b6d",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1b82",
+   "addr": "0x1b82",
+   "ref": "0x1b90",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　中華料理",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1ba5",
+   "addr": "0x1ba5",
+   "ref": "0x1bbd",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1bd2",
+   "addr": "0x1bd2",
+   "ref": "0x1be2",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　ホラーもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1bf7",
+   "addr": "0x1bf7",
+   "ref": "0x1c07",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1c1c",
+   "addr": "0x1c1c",
+   "ref": "0x1c26",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　料理",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1c3b",
+   "addr": "0x1c3b",
+   "ref": "0x1c4b",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1c60",
+   "addr": "0x1c60",
+   "ref": "0x1c72",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　スタジアム系",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1c87",
+   "addr": "0x1c87",
+   "ref": "0x1c99",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1cae",
+   "addr": "0x1cae",
+   "ref": "0x1cc4",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　ファーストフード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1cd9",
+   "addr": "0x1cd9",
+   "ref": "0x1ce9",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1cfe",
+   "addr": "0x1cfe",
+   "ref": "0x1d0e",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　コメディ系",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1d23",
+   "addr": "0x1d23",
+   "ref": "0x1d2f",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1d44",
+   "addr": "0x1d44",
+   "ref": "0x1d54",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　ハムスター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1d69",
+   "addr": "0x1d69",
+   "ref": "0x1d7f",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1d94",
+   "addr": "0x1d94",
+   "ref": "0x1d9e",
+   "box": "svar:profyah",
+   "speaker": "",
+   "jp": "　なし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1db3",
+   "addr": "0x1db3",
+   "ref": "0x1db7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:1dcc",
+   "addr": "0x1dcc",
+   "ref": "0x1dd6",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1deb",
+   "addr": "0x1deb",
+   "ref": "0x1e01",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　きりしま　かすみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1e16",
+   "addr": "0x1e16",
+   "ref": "0x1e24",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1e39",
+   "addr": "0x1e39",
+   "ref": "0x1e4b",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　グッズ事業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1e60",
+   "addr": "0x1e60",
+   "ref": "0x1e74",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1e89",
+   "addr": "0x1e89",
+   "ref": "0x1e9b",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　1月30日　B型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1eb0",
+   "addr": "0x1eb0",
+   "ref": "0x1ec0",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1ed5",
+   "addr": "0x1ed5",
+   "ref": "0x1eed",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　まじめでおとなしい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1f02",
+   "addr": "0x1f02",
+   "ref": "0x1f14",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1f29",
+   "addr": "0x1f29",
+   "ref": "0x1f3b",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　ユニークな人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1f50",
+   "addr": "0x1f50",
+   "ref": "0x1f60",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1f75",
+   "addr": "0x1f75",
+   "ref": "0x1f7f",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　画集",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1f94",
+   "addr": "0x1f94",
+   "ref": "0x1fa0",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1fb5",
+   "addr": "0x1fb5",
+   "ref": "0x1fcd",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　短大卒・家族と同居",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:1fe2",
+   "addr": "0x1fe2",
+   "ref": "0x1fec",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2001",
+   "addr": "0x2001",
+   "ref": "0x200b",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　占い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2020",
+   "addr": "0x2020",
+   "ref": "0x2030",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2045",
+   "addr": "0x2045",
+   "ref": "0x2053",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　イラスト",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2068",
+   "addr": "0x2068",
+   "ref": "0x2078",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:208d",
+   "addr": "0x208d",
+   "ref": "0x2099",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　美術館",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:20ae",
+   "addr": "0x20ae",
+   "ref": "0x20c0",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:20d5",
+   "addr": "0x20d5",
+   "ref": "0x20e1",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　パスタ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:20f6",
+   "addr": "0x20f6",
+   "ref": "0x210e",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2123",
+   "addr": "0x2123",
+   "ref": "0x2135",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　コメディもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:214a",
+   "addr": "0x214a",
+   "ref": "0x215a",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:216f",
+   "addr": "0x216f",
+   "ref": "0x217d",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　スポーツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2192",
+   "addr": "0x2192",
+   "ref": "0x21a2",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:21b7",
+   "addr": "0x21b7",
+   "ref": "0x21cb",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　にぎやかな場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:21e0",
+   "addr": "0x21e0",
+   "ref": "0x21f2",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2207",
+   "addr": "0x2207",
+   "ref": "0x2215",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　辛いもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:222a",
+   "addr": "0x222a",
+   "ref": "0x223a",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:224f",
+   "addr": "0x224f",
+   "ref": "0x2263",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　アクションもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2278",
+   "addr": "0x2278",
+   "ref": "0x2284",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2299",
+   "addr": "0x2299",
+   "ref": "0x22a1",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　猫",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:22b6",
+   "addr": "0x22b6",
+   "ref": "0x22cc",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:22e1",
+   "addr": "0x22e1",
+   "ref": "0x22eb",
+   "box": "svar:profkir",
+   "speaker": "",
+   "jp": "　なし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2300",
+   "addr": "0x2300",
+   "ref": "0x2304",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:2319",
+   "addr": "0x2319",
+   "ref": "0x2323",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2338",
+   "addr": "0x2338",
+   "ref": "0x2350",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　あきづき　きょうこ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2365",
+   "addr": "0x2365",
+   "ref": "0x2373",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2388",
+   "addr": "0x2388",
+   "ref": "0x2394",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　営業部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:23a9",
+   "addr": "0x23a9",
+   "ref": "0x23bd",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:23d2",
+   "addr": "0x23d2",
+   "ref": "0x23e4",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　2月16日　O型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:23f9",
+   "addr": "0x23f9",
+   "ref": "0x2409",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:241e",
+   "addr": "0x241e",
+   "ref": "0x243a",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　はっきりしていて明るい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:244f",
+   "addr": "0x244f",
+   "ref": "0x2461",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2476",
+   "addr": "0x2476",
+   "ref": "0x2486",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　活動的な人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:249b",
+   "addr": "0x249b",
+   "ref": "0x24ab",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:24c0",
+   "addr": "0x24c0",
+   "ref": "0x24d2",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　スポーツ用品",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:24e7",
+   "addr": "0x24e7",
+   "ref": "0x24f3",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2508",
+   "addr": "0x2508",
+   "ref": "0x251c",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　高卒・兄と同居",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2531",
+   "addr": "0x2531",
+   "ref": "0x253b",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2550",
+   "addr": "0x2550",
+   "ref": "0x255a",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　旅行",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:256f",
+   "addr": "0x256f",
+   "ref": "0x257f",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2594",
+   "addr": "0x2594",
+   "ref": "0x259e",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　料理",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:25b3",
+   "addr": "0x25b3",
+   "ref": "0x25c3",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:25d8",
+   "addr": "0x25d8",
+   "ref": "0x25ea",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　スタジアム系",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:25ff",
+   "addr": "0x25ff",
+   "ref": "0x2611",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2626",
+   "addr": "0x2626",
+   "ref": "0x2630",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　カニ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2645",
+   "addr": "0x2645",
+   "ref": "0x265d",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2672",
+   "addr": "0x2672",
+   "ref": "0x2686",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　アクションもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:269b",
+   "addr": "0x269b",
+   "ref": "0x26ab",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:26c0",
+   "addr": "0x26c0",
+   "ref": "0x26c8",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　虫",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:26dd",
+   "addr": "0x26dd",
+   "ref": "0x26ed",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2702",
+   "addr": "0x2702",
+   "ref": "0x2712",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　オバケ屋敷",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2727",
+   "addr": "0x2727",
+   "ref": "0x2739",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:274e",
+   "addr": "0x274e",
+   "ref": "0x275c",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　ようかん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2771",
+   "addr": "0x2771",
+   "ref": "0x2781",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2796",
+   "addr": "0x2796",
+   "ref": "0x27a6",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　ホラーもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:27bb",
+   "addr": "0x27bb",
+   "ref": "0x27c7",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:27dc",
+   "addr": "0x27dc",
+   "ref": "0x27ea",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　カナリア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:27ff",
+   "addr": "0x27ff",
+   "ref": "0x2815",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:282a",
+   "addr": "0x282a",
+   "ref": "0x283c",
+   "box": "svar:profaki",
+   "speaker": "",
+   "jp": "　スポーツジム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2851",
+   "addr": "0x2851",
+   "ref": "0x2855",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:286a",
+   "addr": "0x286a",
+   "ref": "0x2874",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2889",
+   "addr": "0x2889",
+   "ref": "0x289b",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　あがの　なお",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:28b0",
+   "addr": "0x28b0",
+   "ref": "0x28be",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:28d3",
+   "addr": "0x28d3",
+   "ref": "0x28dd",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　なし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:28f2",
+   "addr": "0x28f2",
+   "ref": "0x2906",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:291b",
+   "addr": "0x291b",
+   "ref": "0x292d",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　9月29日　B型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2942",
+   "addr": "0x2942",
+   "ref": "0x2952",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2967",
+   "addr": "0x2967",
+   "ref": "0x297d",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　わがままで生意気",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2992",
+   "addr": "0x2992",
+   "ref": "0x29a4",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:29b9",
+   "addr": "0x29b9",
+   "ref": "0x29cb",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　カッコイイ人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:29e0",
+   "addr": "0x29e0",
+   "ref": "0x29f0",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2a05",
+   "addr": "0x2a05",
+   "ref": "0x2a17",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　アクセサリー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2a2c",
+   "addr": "0x2a2c",
+   "ref": "0x2a38",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2a4d",
+   "addr": "0x2a4d",
+   "ref": "0x2a63",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　学生・家族と同居",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2a78",
+   "addr": "0x2a78",
+   "ref": "0x2a82",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2a97",
+   "addr": "0x2a97",
+   "ref": "0x2aab",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　おごられること",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ac0",
+   "addr": "0x2ac0",
+   "ref": "0x2ad0",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ae5",
+   "addr": "0x2ae5",
+   "ref": "0x2aef",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　運動",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2b04",
+   "addr": "0x2b04",
+   "ref": "0x2b14",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2b29",
+   "addr": "0x2b29",
+   "ref": "0x2b37",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　スキー場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2b4c",
+   "addr": "0x2b4c",
+   "ref": "0x2b5e",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2b73",
+   "addr": "0x2b73",
+   "ref": "0x2b85",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　ハンバーガー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2b9a",
+   "addr": "0x2b9a",
+   "ref": "0x2bb2",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2bc7",
+   "addr": "0x2bc7",
+   "ref": "0x2bd5",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　恋愛もの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2bea",
+   "addr": "0x2bea",
+   "ref": "0x2bfa",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2c0f",
+   "addr": "0x2c0f",
+   "ref": "0x2c19",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　占い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2c2e",
+   "addr": "0x2c2e",
+   "ref": "0x2c3e",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2c53",
+   "addr": "0x2c53",
+   "ref": "0x2c69",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　流行ってない場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2c7e",
+   "addr": "0x2c7e",
+   "ref": "0x2c90",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ca5",
+   "addr": "0x2ca5",
+   "ref": "0x2cb3",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　中華料理",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2cc8",
+   "addr": "0x2cc8",
+   "ref": "0x2cd8",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ced",
+   "addr": "0x2ced",
+   "ref": "0x2cfd",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　ホラーもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2d12",
+   "addr": "0x2d12",
+   "ref": "0x2d1e",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2d33",
+   "addr": "0x2d33",
+   "ref": "0x2d3b",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　犬",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2d50",
+   "addr": "0x2d50",
+   "ref": "0x2d66",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2d7b",
+   "addr": "0x2d7b",
+   "ref": "0x2d87",
+   "box": "svar:profaga",
+   "speaker": "",
+   "jp": "　英会話",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2d9c",
+   "addr": "0x2d9c",
+   "ref": "0x2da0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:2db5",
+   "addr": "0x2db5",
+   "ref": "0x2dbf",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2dd4",
+   "addr": "0x2dd4",
+   "ref": "0x2de8",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　かんざき　まな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2dfd",
+   "addr": "0x2dfd",
+   "ref": "0x2e0b",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2e20",
+   "addr": "0x2e20",
+   "ref": "0x2e2c",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　広報部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2e41",
+   "addr": "0x2e41",
+   "ref": "0x2e55",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2e6a",
+   "addr": "0x2e6a",
+   "ref": "0x2e7d",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　12月22日　B型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2e92",
+   "addr": "0x2e92",
+   "ref": "0x2ea2",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2eb7",
+   "addr": "0x2eb7",
+   "ref": "0x2ed3",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　マイペースの変わった子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ee8",
+   "addr": "0x2ee8",
+   "ref": "0x2efa",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2f0f",
+   "addr": "0x2f0f",
+   "ref": "0x2f23",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　話題の豊富な人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2f38",
+   "addr": "0x2f38",
+   "ref": "0x2f48",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2f5d",
+   "addr": "0x2f5d",
+   "ref": "0x2f73",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　パソコン・ゲーム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2f88",
+   "addr": "0x2f88",
+   "ref": "0x2f94",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2fa9",
+   "addr": "0x2fa9",
+   "ref": "0x2fc1",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　専門卒・一人暮らし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2fd6",
+   "addr": "0x2fd6",
+   "ref": "0x2fe0",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:2ff5",
+   "addr": "0x2ff5",
+   "ref": "0x300d",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　通信販売での買い物",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3022",
+   "addr": "0x3022",
+   "ref": "0x3032",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3047",
+   "addr": "0x3047",
+   "ref": "0x3057",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　数字パズル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:306c",
+   "addr": "0x306c",
+   "ref": "0x307c",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3091",
+   "addr": "0x3091",
+   "ref": "0x30a5",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　ゲームセンター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:30ba",
+   "addr": "0x30ba",
+   "ref": "0x30cc",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:30e1",
+   "addr": "0x30e1",
+   "ref": "0x30f3",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　酒のつまみ系",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3108",
+   "addr": "0x3108",
+   "ref": "0x3120",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3135",
+   "addr": "0x3135",
+   "ref": "0x3149",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　SF・アクション",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:315e",
+   "addr": "0x315e",
+   "ref": "0x316e",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3183",
+   "addr": "0x3183",
+   "ref": "0x3195",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　アクセサリー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:31aa",
+   "addr": "0x31aa",
+   "ref": "0x31ba",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:31cf",
+   "addr": "0x31cf",
+   "ref": "0x31e3",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　高級そうな場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:31f8",
+   "addr": "0x31f8",
+   "ref": "0x320a",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:321f",
+   "addr": "0x321f",
+   "ref": "0x3235",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　甘いもの・ケーキ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:324a",
+   "addr": "0x324a",
+   "ref": "0x325a",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:326f",
+   "addr": "0x326f",
+   "ref": "0x327d",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　恋愛もの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3292",
+   "addr": "0x3292",
+   "ref": "0x329e",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:32b3",
+   "addr": "0x32b3",
+   "ref": "0x32bf",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　カエル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:32d4",
+   "addr": "0x32d4",
+   "ref": "0x32ea",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:32ff",
+   "addr": "0x32ff",
+   "ref": "0x3309",
+   "box": "svar:profkan",
+   "speaker": "",
+   "jp": "　なし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:331e",
+   "addr": "0x331e",
+   "ref": "0x3322",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:3337",
+   "addr": "0x3337",
+   "ref": "0x3341",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3356",
+   "addr": "0x3356",
+   "ref": "0x336c",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　やました　しづか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3381",
+   "addr": "0x3381",
+   "ref": "0x338f",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:33a4",
+   "addr": "0x33a4",
+   "ref": "0x33b6",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　総務部秘書課",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:33cb",
+   "addr": "0x33cb",
+   "ref": "0x33df",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:33f4",
+   "addr": "0x33f4",
+   "ref": "0x3407",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　10月31日　A型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:341c",
+   "addr": "0x341c",
+   "ref": "0x342c",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3441",
+   "addr": "0x3441",
+   "ref": "0x345b",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　クールだが内面は熱い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3470",
+   "addr": "0x3470",
+   "ref": "0x3482",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3497",
+   "addr": "0x3497",
+   "ref": "0x34a9",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　大人っぽい人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:34be",
+   "addr": "0x34be",
+   "ref": "0x34ce",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:34e3",
+   "addr": "0x34e3",
+   "ref": "0x34f1",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　推理小説",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3506",
+   "addr": "0x3506",
+   "ref": "0x3512",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3527",
+   "addr": "0x3527",
+   "ref": "0x353d",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　大卒・一人暮らし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3552",
+   "addr": "0x3552",
+   "ref": "0x355c",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3571",
+   "addr": "0x3571",
+   "ref": "0x357b",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　競馬",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3590",
+   "addr": "0x3590",
+   "ref": "0x35a0",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:35b5",
+   "addr": "0x35b5",
+   "ref": "0x35c1",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　ピアノ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:35d6",
+   "addr": "0x35d6",
+   "ref": "0x35e6",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:35fb",
+   "addr": "0x35fb",
+   "ref": "0x360f",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　落ち着いた場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3624",
+   "addr": "0x3624",
+   "ref": "0x3636",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:364b",
+   "addr": "0x364b",
+   "ref": "0x365b",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　寿司・ソバ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3670",
+   "addr": "0x3670",
+   "ref": "0x3688",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:369d",
+   "addr": "0x369d",
+   "ref": "0x36a9",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　恋愛物",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:36be",
+   "addr": "0x36be",
+   "ref": "0x36ce",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:36e3",
+   "addr": "0x36e3",
+   "ref": "0x36f1",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　スポーツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3706",
+   "addr": "0x3706",
+   "ref": "0x3716",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:372b",
+   "addr": "0x372b",
+   "ref": "0x373f",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　子供っぽい場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3754",
+   "addr": "0x3754",
+   "ref": "0x3766",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:377b",
+   "addr": "0x377b",
+   "ref": "0x3787",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　お菓子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:379c",
+   "addr": "0x379c",
+   "ref": "0x37ac",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:37c1",
+   "addr": "0x37c1",
+   "ref": "0x37d7",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　SFアクションもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:37ec",
+   "addr": "0x37ec",
+   "ref": "0x37f8",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:380d",
+   "addr": "0x380d",
+   "ref": "0x3819",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　熱帯魚",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:382e",
+   "addr": "0x382e",
+   "ref": "0x3844",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3859",
+   "addr": "0x3859",
+   "ref": "0x3867",
+   "box": "svar:profyam",
+   "speaker": "",
+   "jp": "　ビジネス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:387c",
+   "addr": "0x387c",
+   "ref": "0x3880",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:3895",
+   "addr": "0x3895",
+   "ref": "0x389f",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:38b4",
+   "addr": "0x38b4",
+   "ref": "0x38ca",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ひめかわ　あまね",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:38df",
+   "addr": "0x38df",
+   "ref": "0x38ed",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3902",
+   "addr": "0x3902",
+   "ref": "0x3914",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　総務部経理課",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3929",
+   "addr": "0x3929",
+   "ref": "0x393d",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3952",
+   "addr": "0x3952",
+   "ref": "0x3964",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　2月22日　O型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3979",
+   "addr": "0x3979",
+   "ref": "0x3989",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:399e",
+   "addr": "0x399e",
+   "ref": "0x39ba",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ロマンチストで甘えん坊",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:39cf",
+   "addr": "0x39cf",
+   "ref": "0x39e1",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:39f6",
+   "addr": "0x39f6",
+   "ref": "0x3a06",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　まじめな人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3a1b",
+   "addr": "0x3a1b",
+   "ref": "0x3a2b",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3a40",
+   "addr": "0x3a40",
+   "ref": "0x3a50",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ぬいぐるみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3a65",
+   "addr": "0x3a65",
+   "ref": "0x3a71",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3a86",
+   "addr": "0x3a86",
+   "ref": "0x3a9c",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　高卒・家族と同居",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ab1",
+   "addr": "0x3ab1",
+   "ref": "0x3abb",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ad0",
+   "addr": "0x3ad0",
+   "ref": "0x3ade",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　カラオケ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3af3",
+   "addr": "0x3af3",
+   "ref": "0x3b03",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3b18",
+   "addr": "0x3b18",
+   "ref": "0x3b28",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　お菓子作り",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3b3d",
+   "addr": "0x3b3d",
+   "ref": "0x3b4d",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3b62",
+   "addr": "0x3b62",
+   "ref": "0x3b6a",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　海",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3b7f",
+   "addr": "0x3b7f",
+   "ref": "0x3b91",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ba6",
+   "addr": "0x3ba6",
+   "ref": "0x3bb2",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　お菓子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3bc7",
+   "addr": "0x3bc7",
+   "ref": "0x3bdf",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3bf4",
+   "addr": "0x3bf4",
+   "ref": "0x3c06",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ＳＦ・ホラー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3c1b",
+   "addr": "0x3c1b",
+   "ref": "0x3c2b",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3c40",
+   "addr": "0x3c40",
+   "ref": "0x3c4e",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ゴキブリ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3c63",
+   "addr": "0x3c63",
+   "ref": "0x3c73",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3c88",
+   "addr": "0x3c88",
+   "ref": "0x3c94",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　人ごみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ca9",
+   "addr": "0x3ca9",
+   "ref": "0x3cbb",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3cd0",
+   "addr": "0x3cd0",
+   "ref": "0x3cd8",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　魚",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ced",
+   "addr": "0x3ced",
+   "ref": "0x3cfd",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3d12",
+   "addr": "0x3d12",
+   "ref": "0x3d26",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　アクションもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3d3b",
+   "addr": "0x3d3b",
+   "ref": "0x3d47",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3d5c",
+   "addr": "0x3d5c",
+   "ref": "0x3d6c",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　ミニウサギ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3d81",
+   "addr": "0x3d81",
+   "ref": "0x3d97",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3dac",
+   "addr": "0x3dac",
+   "ref": "0x3dc2",
+   "box": "svar:profhim",
+   "speaker": "",
+   "jp": "　英会話・ビジネス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3dd7",
+   "addr": "0x3dd7",
+   "ref": "0x3ddb",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:3df0",
+   "addr": "0x3df0",
+   "ref": "0x3dfa",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "名前：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3e0f",
+   "addr": "0x3e0f",
+   "ref": "0x3e27",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　ほうしょう　かおり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3e3c",
+   "addr": "0x3e3c",
+   "ref": "0x3e4a",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "所属部署：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3e5f",
+   "addr": "0x3e5f",
+   "ref": "0x3e69",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　社長",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3e7e",
+   "addr": "0x3e7e",
+   "ref": "0x3e92",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "誕生日・血液型：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ea7",
+   "addr": "0x3ea7",
+   "ref": "0x3eb9",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　4月15日　B型",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ece",
+   "addr": "0x3ece",
+   "ref": "0x3ede",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "性格タイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ef3",
+   "addr": "0x3ef3",
+   "ref": "0x3f03",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　しっかり者",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3f18",
+   "addr": "0x3f18",
+   "ref": "0x3f2a",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "好きなタイプ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3f3f",
+   "addr": "0x3f3f",
+   "ref": "0x3f4f",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　がんばる人",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3f64",
+   "addr": "0x3f64",
+   "ref": "0x3f74",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "好きなもの：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3f89",
+   "addr": "0x3f89",
+   "ref": "0x3f99",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　ジャズのCD",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3fae",
+   "addr": "0x3fae",
+   "ref": "0x3fba",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "その他：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3fcf",
+   "addr": "0x3fcf",
+   "ref": "0x3fe5",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　大卒・一人暮らし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:3ffa",
+   "addr": "0x3ffa",
+   "ref": "0x4004",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "趣味：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4019",
+   "addr": "0x4019",
+   "ref": "0x4027",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　スポーツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:403c",
+   "addr": "0x403c",
+   "ref": "0x404c",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "得意なこと：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4061",
+   "addr": "0x4061",
+   "ref": "0x406d",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　英会話",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4082",
+   "addr": "0x4082",
+   "ref": "0x4092",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "好きな場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:40a7",
+   "addr": "0x40a7",
+   "ref": "0x40b3",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　プール",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:40c8",
+   "addr": "0x40c8",
+   "ref": "0x40da",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "好きな食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:40ef",
+   "addr": "0x40ef",
+   "ref": "0x4105",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　あっさりしたもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:411a",
+   "addr": "0x411a",
+   "ref": "0x4132",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "好きな映画ジャンル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4147",
+   "addr": "0x4147",
+   "ref": "0x415f",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　アクションコメディ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4174",
+   "addr": "0x4174",
+   "ref": "0x4184",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "苦手な物事：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4199",
+   "addr": "0x4199",
+   "ref": "0x41a9",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　頑固オヤジ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:41be",
+   "addr": "0x41be",
+   "ref": "0x41ce",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "苦手な場所：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:41e3",
+   "addr": "0x41e3",
+   "ref": "0x41eb",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　海",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4200",
+   "addr": "0x4200",
+   "ref": "0x4212",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "苦手な食べ物：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4227",
+   "addr": "0x4227",
+   "ref": "0x423d",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　ピーマン・イタ飯",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4252",
+   "addr": "0x4252",
+   "ref": "0x4262",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "苦手な映画：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4277",
+   "addr": "0x4277",
+   "ref": "0x4285",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　恋愛もの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:429a",
+   "addr": "0x429a",
+   "ref": "0x42a6",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "ペット：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:42bb",
+   "addr": "0x42bb",
+   "ref": "0x42cb",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　フェネック",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:42e0",
+   "addr": "0x42e0",
+   "ref": "0x42f6",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "興味あるスクール：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:430b",
+   "addr": "0x430b",
+   "ref": "0x4315",
+   "box": "svar:profhou",
+   "speaker": "",
+   "jp": "　なし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:432a",
+   "addr": "0x432a",
+   "ref": "0x4332",
+   "box": "svar:seifukuyah",
+   "speaker": "",
+   "jp": "YA_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4347",
+   "addr": "0x4347",
+   "ref": "0x434f",
+   "box": "svar:seifukuyah",
+   "speaker": "",
+   "jp": "YA_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4364",
+   "addr": "0x4364",
+   "ref": "0x436c",
+   "box": "svar:seifukukir",
+   "speaker": "",
+   "jp": "KI_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4381",
+   "addr": "0x4381",
+   "ref": "0x4389",
+   "box": "svar:seifukukir",
+   "speaker": "",
+   "jp": "KI_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:439e",
+   "addr": "0x439e",
+   "ref": "0x43a6",
+   "box": "svar:seifukuaki",
+   "speaker": "",
+   "jp": "AK_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:43bb",
+   "addr": "0x43bb",
+   "ref": "0x43c3",
+   "box": "svar:seifukuaki",
+   "speaker": "",
+   "jp": "AK_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:43d8",
+   "addr": "0x43d8",
+   "ref": "0x43e0",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:43f5",
+   "addr": "0x43f5",
+   "ref": "0x43fd",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4412",
+   "addr": "0x4412",
+   "ref": "0x441a",
+   "box": "svar:seifukukan",
+   "speaker": "",
+   "jp": "KZ_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:442f",
+   "addr": "0x442f",
+   "ref": "0x4437",
+   "box": "svar:seifukukan",
+   "speaker": "",
+   "jp": "KZ_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:444c",
+   "addr": "0x444c",
+   "ref": "0x4454",
+   "box": "svar:seifukuyam",
+   "speaker": "",
+   "jp": "YS_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4469",
+   "addr": "0x4469",
+   "ref": "0x4471",
+   "box": "svar:seifukuyam",
+   "speaker": "",
+   "jp": "YS_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4486",
+   "addr": "0x4486",
+   "ref": "0x448e",
+   "box": "svar:seifukuhim",
+   "speaker": "",
+   "jp": "HK_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:44a3",
+   "addr": "0x44a3",
+   "ref": "0x44ab",
+   "box": "svar:seifukuhim",
+   "speaker": "",
+   "jp": "HK_b",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:44c0",
+   "addr": "0x44c0",
+   "ref": "0x44c8",
+   "box": "svar:seifukuhou",
+   "speaker": "",
+   "jp": "HS_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:44dd",
+   "addr": "0x44dd",
+   "ref": "0x44e5",
+   "box": "svar:seifukuhou",
+   "speaker": "",
+   "jp": "HS_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:44fa",
+   "addr": "0x44fa",
+   "ref": "0x4502",
+   "box": "svar:seifukubab",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4517",
+   "addr": "0x4517",
+   "ref": "0x451f",
+   "box": "svar:seifukubab",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4534",
+   "addr": "0x4534",
+   "ref": "0x453c",
+   "box": "svar:seifukuosa",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4551",
+   "addr": "0x4551",
+   "ref": "0x4559",
+   "box": "svar:seifukuosa",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:456e",
+   "addr": "0x456e",
+   "ref": "0x4576",
+   "box": "svar:sifukuyah",
+   "speaker": "",
+   "jp": "YA_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:458b",
+   "addr": "0x458b",
+   "ref": "0x4593",
+   "box": "svar:sifukuyah",
+   "speaker": "",
+   "jp": "YA_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:45a8",
+   "addr": "0x45a8",
+   "ref": "0x45b0",
+   "box": "svar:sifukuyah",
+   "speaker": "",
+   "jp": "YA_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:45c5",
+   "addr": "0x45c5",
+   "ref": "0x45cd",
+   "box": "svar:sifukukir",
+   "speaker": "",
+   "jp": "KI_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:45e2",
+   "addr": "0x45e2",
+   "ref": "0x45ea",
+   "box": "svar:sifukukir",
+   "speaker": "",
+   "jp": "KI_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:45ff",
+   "addr": "0x45ff",
+   "ref": "0x4607",
+   "box": "svar:sifukukir",
+   "speaker": "",
+   "jp": "KI_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:461c",
+   "addr": "0x461c",
+   "ref": "0x4624",
+   "box": "svar:sifukuaki",
+   "speaker": "",
+   "jp": "AK_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4639",
+   "addr": "0x4639",
+   "ref": "0x4641",
+   "box": "svar:sifukuaki",
+   "speaker": "",
+   "jp": "AK_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4656",
+   "addr": "0x4656",
+   "ref": "0x465e",
+   "box": "svar:sifukuaki",
+   "speaker": "",
+   "jp": "AK_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4673",
+   "addr": "0x4673",
+   "ref": "0x467b",
+   "box": "svar:sifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4690",
+   "addr": "0x4690",
+   "ref": "0x4698",
+   "box": "svar:sifukuaga",
+   "speaker": "",
+   "jp": "AG_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:46ad",
+   "addr": "0x46ad",
+   "ref": "0x46b5",
+   "box": "svar:sifukuaga",
+   "speaker": "",
+   "jp": "AG_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:46ca",
+   "addr": "0x46ca",
+   "ref": "0x46d2",
+   "box": "svar:sifukukan",
+   "speaker": "",
+   "jp": "KZ_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:46e7",
+   "addr": "0x46e7",
+   "ref": "0x46ef",
+   "box": "svar:sifukukan",
+   "speaker": "",
+   "jp": "KZ_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4704",
+   "addr": "0x4704",
+   "ref": "0x470c",
+   "box": "svar:sifukukan",
+   "speaker": "",
+   "jp": "KZ_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4721",
+   "addr": "0x4721",
+   "ref": "0x4729",
+   "box": "svar:sifukuyam",
+   "speaker": "",
+   "jp": "YS_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:473e",
+   "addr": "0x473e",
+   "ref": "0x4746",
+   "box": "svar:sifukuyam",
+   "speaker": "",
+   "jp": "YS_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:475b",
+   "addr": "0x475b",
+   "ref": "0x4763",
+   "box": "svar:sifukuyam",
+   "speaker": "",
+   "jp": "YS_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4778",
+   "addr": "0x4778",
+   "ref": "0x4780",
+   "box": "svar:sifukuhim",
+   "speaker": "",
+   "jp": "HK_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4795",
+   "addr": "0x4795",
+   "ref": "0x479d",
+   "box": "svar:sifukuhim",
+   "speaker": "",
+   "jp": "HK_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:47b2",
+   "addr": "0x47b2",
+   "ref": "0x47ba",
+   "box": "svar:sifukuhim",
+   "speaker": "",
+   "jp": "HK_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:47cf",
+   "addr": "0x47cf",
+   "ref": "0x47d7",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:47ec",
+   "addr": "0x47ec",
+   "ref": "0x47f4",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4809",
+   "addr": "0x4809",
+   "ref": "0x4811",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4826",
+   "addr": "0x4826",
+   "ref": "0x482e",
+   "box": "svar:sifukubab",
+   "speaker": "",
+   "jp": "bb_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4843",
+   "addr": "0x4843",
+   "ref": "0x484b",
+   "box": "svar:sifukubab",
+   "speaker": "",
+   "jp": "bb_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4860",
+   "addr": "0x4860",
+   "ref": "0x4868",
+   "box": "svar:sifukubab",
+   "speaker": "",
+   "jp": "bb_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:487d",
+   "addr": "0x487d",
+   "ref": "0x4885",
+   "box": "svar:sifukuosa",
+   "speaker": "",
+   "jp": "ob_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:489a",
+   "addr": "0x489a",
+   "ref": "0x48a2",
+   "box": "svar:sifukuosa",
+   "speaker": "",
+   "jp": "ob_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:48b7",
+   "addr": "0x48b7",
+   "ref": "0x48bf",
+   "box": "svar:sifukuosa",
+   "speaker": "",
+   "jp": "ob_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:48d4",
+   "addr": "0x48d4",
+   "ref": "0x48dd",
+   "box": "svar:upsifukuyah",
+   "speaker": "",
+   "jp": "ya_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:48f2",
+   "addr": "0x48f2",
+   "ref": "0x48fb",
+   "box": "svar:upsifukuyah",
+   "speaker": "",
+   "jp": "ya_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4910",
+   "addr": "0x4910",
+   "ref": "0x4919",
+   "box": "svar:upsifukuyah",
+   "speaker": "",
+   "jp": "ya_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:492e",
+   "addr": "0x492e",
+   "ref": "0x4937",
+   "box": "svar:upsifukukir",
+   "speaker": "",
+   "jp": "ki_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:494c",
+   "addr": "0x494c",
+   "ref": "0x4955",
+   "box": "svar:upsifukukir",
+   "speaker": "",
+   "jp": "ki_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:496a",
+   "addr": "0x496a",
+   "ref": "0x4973",
+   "box": "svar:upsifukukir",
+   "speaker": "",
+   "jp": "ki_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4988",
+   "addr": "0x4988",
+   "ref": "0x4991",
+   "box": "svar:upsifukuaki",
+   "speaker": "",
+   "jp": "ak_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:49a6",
+   "addr": "0x49a6",
+   "ref": "0x49af",
+   "box": "svar:upsifukuaki",
+   "speaker": "",
+   "jp": "ak_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:49c4",
+   "addr": "0x49c4",
+   "ref": "0x49cd",
+   "box": "svar:upsifukuaki",
+   "speaker": "",
+   "jp": "ak_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:49e2",
+   "addr": "0x49e2",
+   "ref": "0x49eb",
+   "box": "svar:upsifukuaga",
+   "speaker": "",
+   "jp": "ag_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a00",
+   "addr": "0x4a00",
+   "ref": "0x4a09",
+   "box": "svar:upsifukuaga",
+   "speaker": "",
+   "jp": "ag_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a1e",
+   "addr": "0x4a1e",
+   "ref": "0x4a27",
+   "box": "svar:upsifukuaga",
+   "speaker": "",
+   "jp": "ag_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a3c",
+   "addr": "0x4a3c",
+   "ref": "0x4a45",
+   "box": "svar:upsifukukan",
+   "speaker": "",
+   "jp": "kz_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a5a",
+   "addr": "0x4a5a",
+   "ref": "0x4a63",
+   "box": "svar:upsifukukan",
+   "speaker": "",
+   "jp": "kz_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a78",
+   "addr": "0x4a78",
+   "ref": "0x4a81",
+   "box": "svar:upsifukukan",
+   "speaker": "",
+   "jp": "kz_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4a96",
+   "addr": "0x4a96",
+   "ref": "0x4a9f",
+   "box": "svar:upsifukuyam",
+   "speaker": "",
+   "jp": "ys_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4ab4",
+   "addr": "0x4ab4",
+   "ref": "0x4abd",
+   "box": "svar:upsifukuyam",
+   "speaker": "",
+   "jp": "ys_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4ad2",
+   "addr": "0x4ad2",
+   "ref": "0x4adb",
+   "box": "svar:upsifukuyam",
+   "speaker": "",
+   "jp": "ys_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4af0",
+   "addr": "0x4af0",
+   "ref": "0x4af9",
+   "box": "svar:upsifukuhim",
+   "speaker": "",
+   "jp": "hk_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4b0e",
+   "addr": "0x4b0e",
+   "ref": "0x4b17",
+   "box": "svar:upsifukuhim",
+   "speaker": "",
+   "jp": "hk_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4b2c",
+   "addr": "0x4b2c",
+   "ref": "0x4b35",
+   "box": "svar:upsifukuhim",
+   "speaker": "",
+   "jp": "hk_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4b4a",
+   "addr": "0x4b4a",
+   "ref": "0x4b53",
+   "box": "svar:upsifukuhou",
+   "speaker": "",
+   "jp": "hs_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4b68",
+   "addr": "0x4b68",
+   "ref": "0x4b71",
+   "box": "svar:upsifukuhou",
+   "speaker": "",
+   "jp": "hs_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4b86",
+   "addr": "0x4b86",
+   "ref": "0x4b8f",
+   "box": "svar:upsifukuhou",
+   "speaker": "",
+   "jp": "hs_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_INIT2:4ba4",
+   "addr": "0x4ba4",
+   "ref": "0x4bb4",
+   "box": "svar:sikaku",
+   "speaker": "",
+   "jp": "取得資格無し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4bc9",
+   "addr": "0x4bc9",
+   "ref": "0x4bd5",
+   "box": "svar:sikaku",
+   "speaker": "",
+   "jp": "英検特級",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4bea",
+   "addr": "0x4bea",
+   "ref": "0x4bf8",
+   "box": "svar:sikaku",
+   "speaker": "",
+   "jp": "秘書検特級",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4c0d",
+   "addr": "0x4c0d",
+   "ref": "0x4c1b",
+   "box": "svar:sikaku",
+   "speaker": "",
+   "jp": "ジムキング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4c30",
+   "addr": "0x4c30",
+   "ref": "0x4c42",
+   "box": "svar:sikaku",
+   "speaker": "",
+   "jp": "クッキリお目目",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4c57",
+   "addr": "0x4c57",
+   "ref": "0x4c63",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "矢作　恵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4c78",
+   "addr": "0x4c78",
+   "ref": "0x4c86",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "霧島　佳澄",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4c9b",
+   "addr": "0x4c9b",
+   "ref": "0x4ca9",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "秋月　杏子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4cbe",
+   "addr": "0x4cbe",
+   "ref": "0x4cce",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "阿賀野　奈緒",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4ce3",
+   "addr": "0x4ce3",
+   "ref": "0x4cf1",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "神崎　真菜",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4d06",
+   "addr": "0x4d06",
+   "ref": "0x4d16",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "山下　志津香",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4d2b",
+   "addr": "0x4d2b",
+   "ref": "0x4d39",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "姫川　天音",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4d4e",
+   "addr": "0x4d4e",
+   "ref": "0x4d5e",
+   "box": "svar:v_day",
+   "speaker": "",
+   "jp": "宝生　かおり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4d73",
+   "addr": "0x4d73",
+   "ref": "0x4d79",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4d8e",
+   "addr": "0x4d8e",
+   "ref": "0x4d94",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4da9",
+   "addr": "0x4da9",
+   "ref": "0x4daf",
+   "box": "svar:namikibg",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4dc4",
+   "addr": "0x4dc4",
+   "ref": "0x4dca",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_INIT2:4ddf",
+   "addr": "0x4ddf",
+   "ref": "0x4de5",
+   "box": "svar:moto_bg",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  }
+ ]
+}

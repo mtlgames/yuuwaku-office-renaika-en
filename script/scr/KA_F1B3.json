@@ -1,0 +1,1705 @@
+{
+ "file": "KA_F1B3._SP",
+ "entries": [
+  {
+   "id": "KA_F1B3:0000",
+   "addr": "0x0000",
+   "ref": "0x0009",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0051",
+   "addr": "0x0051",
+   "ref": "0x0059",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:00c4",
+   "addr": "0x00c4",
+   "ref": "0x00c8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日で旅行も３日目だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:00fa",
+   "addr": "0x00fa",
+   "ref": "0x0116",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　真菜さんは、先に食事に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:011e",
+   "addr": "0x011e",
+   "ref": "0x0136",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　行ってるのかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0150",
+   "addr": "0x0150",
+   "ref": "0x0155",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0186",
+   "addr": "0x0186",
+   "ref": "0x018e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:01b7",
+   "addr": "0x01b7",
+   "ref": "0x01bf",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:021e",
+   "addr": "0x021e",
+   "ref": "0x0226",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:022e",
+   "addr": "0x022e",
+   "ref": "0x023b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08516",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0243",
+   "addr": "0x0243",
+   "ref": "0x0265",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "お・は・よ。疲れてたからかな、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:026d",
+   "addr": "0x026d",
+   "ref": "0x0293",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "よく眠ってすっきりしてるじゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:029b",
+   "addr": "0x029b",
+   "ref": "0x02b7",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ところで、今日の予定は？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:02e8",
+   "addr": "0x02e8",
+   "ref": "0x0302",
+   "box": "select",
+   "speaker": "",
+   "jp": "オレはスキーが好きだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:030a",
+   "addr": "0x030a",
+   "ref": "0x0326",
+   "box": "select",
+   "speaker": "",
+   "jp": "誰がなんていおうと温泉！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:043c",
+   "addr": "0x043c",
+   "ref": "0x0440",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0448",
+   "addr": "0x0448",
+   "ref": "0x0464",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレは、スキーが好きだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:047e",
+   "addr": "0x047e",
+   "ref": "0x0483",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04d3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:04db",
+   "addr": "0x04db",
+   "ref": "0x04e8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08550",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:04f0",
+   "addr": "0x04f0",
+   "ref": "0x0510",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、私あんまり運動神経よく",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0518",
+   "addr": "0x0518",
+   "ref": "0x053a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ないんだわ。そのうえ、寒いのも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0542",
+   "addr": "0x0542",
+   "ref": "0x0556",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "苦手なんだよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0570",
+   "addr": "0x0570",
+   "ref": "0x0575",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:05bd",
+   "addr": "0x05bd",
+   "ref": "0x05c1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05e9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……うん、わかった。スキーは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:05f1",
+   "addr": "0x05f1",
+   "ref": "0x0603",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やめておくよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:060b",
+   "addr": "0x060b",
+   "ref": "0x062f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃ、今日も温泉に行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0649",
+   "addr": "0x0649",
+   "ref": "0x064e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0696",
+   "addr": "0x0696",
+   "ref": "0x069e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:06a6",
+   "addr": "0x06a6",
+   "ref": "0x06b3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08563",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:06bb",
+   "addr": "0x06bb",
+   "ref": "0x06e3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、いいんじゃない？　何回入っても",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:06eb",
+   "addr": "0x06eb",
+   "ref": "0x0709",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "気持ちいいしね、温泉って。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0711",
+   "addr": "0x0711",
+   "ref": "0x0733",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "混浴なのがたまに傷だけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:074d",
+   "addr": "0x074d",
+   "ref": "0x0752",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0783",
+   "addr": "0x0783",
+   "ref": "0x078b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0793",
+   "addr": "0x0793",
+   "ref": "0x07a0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08564",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:07a8",
+   "addr": "0x07a8",
+   "ref": "0x07c4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、仕度して。行こっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:07de",
+   "addr": "0x07de",
+   "ref": "0x07e3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0842",
+   "addr": "0x0842",
+   "ref": "0x084a",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0873",
+   "addr": "0x0873",
+   "ref": "0x087b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:08cf",
+   "addr": "0x08cf",
+   "ref": "0x08d9",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07053",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0926",
+   "addr": "0x0926",
+   "ref": "0x092e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0936",
+   "addr": "0x0936",
+   "ref": "0x0943",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08561",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:094b",
+   "addr": "0x094b",
+   "ref": "0x0965",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "これなら大丈夫でしょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:096d",
+   "addr": "0x096d",
+   "ref": "0x0991",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ま、水着で温泉なんて邪道だけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0999",
+   "addr": "0x0999",
+   "ref": "0x09b9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "この状況じゃしかたないよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:09d3",
+   "addr": "0x09d3",
+   "ref": "0x09d8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0a09",
+   "addr": "0x0a09",
+   "ref": "0x0a11",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0a51",
+   "addr": "0x0a51",
+   "ref": "0x0a59",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0a61",
+   "addr": "0x0a61",
+   "ref": "0x0a6e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08565",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0a76",
+   "addr": "0x0a76",
+   "ref": "0x0a92",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、この水着がな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0a9a",
+   "addr": "0x0a9a",
+   "ref": "0x0aba",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "温泉の魅力を半減させてるな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0ac2",
+   "addr": "0x0ac2",
+   "ref": "0x0ad8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "なんか残念、だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0af2",
+   "addr": "0x0af2",
+   "ref": "0x0af7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0b28",
+   "addr": "0x0b28",
+   "ref": "0x0b30",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0b70",
+   "addr": "0x0b70",
+   "ref": "0x0b78",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0b80",
+   "addr": "0x0b80",
+   "ref": "0x0b8d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08556",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0b95",
+   "addr": "0x0b95",
+   "ref": "0x0bb9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……水着を脱ぐのは、もうちょっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0bc1",
+   "addr": "0x0bc1",
+   "ref": "0x0be3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "後の話、かな？　なーんて、ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0bfd",
+   "addr": "0x0bfd",
+   "ref": "0x0c02",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0d08",
+   "addr": "0x0d08",
+   "ref": "0x0d0c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0d14",
+   "addr": "0x0d14",
+   "ref": "0x0d2c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰がなんていおうと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0d34",
+   "addr": "0x0d34",
+   "ref": "0x0d4a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "絶対に温泉に行く！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0d64",
+   "addr": "0x0d64",
+   "ref": "0x0d69",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0db1",
+   "addr": "0x0db1",
+   "ref": "0x0db9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0dc1",
+   "addr": "0x0dc1",
+   "ref": "0x0dce",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08563",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0dd6",
+   "addr": "0x0dd6",
+   "ref": "0x0dfe",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、いいんじゃない？　何回入っても",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0e06",
+   "addr": "0x0e06",
+   "ref": "0x0e24",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "気持ちいいしね、温泉って。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0e2c",
+   "addr": "0x0e2c",
+   "ref": "0x0e4e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "混浴なのがたまに傷だけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0e68",
+   "addr": "0x0e68",
+   "ref": "0x0e6d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0eb5",
+   "addr": "0x0eb5",
+   "ref": "0x0eb9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0ec1",
+   "addr": "0x0ec1",
+   "ref": "0x0edd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "混浴でない温泉もあるって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0ee5",
+   "addr": "0x0ee5",
+   "ref": "0x0f07",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "パンフレットに書いてあったよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0f21",
+   "addr": "0x0f21",
+   "ref": "0x0f26",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0f57",
+   "addr": "0x0f57",
+   "ref": "0x0f5f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0fb6",
+   "addr": "0x0fb6",
+   "ref": "0x0fbe",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:0fc6",
+   "addr": "0x0fc6",
+   "ref": "0x0fd3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08625",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:0fdb",
+   "addr": "0x0fdb",
+   "ref": "0x0feb",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……ふーん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1005",
+   "addr": "0x1005",
+   "ref": "0x100a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:103b",
+   "addr": "0x103b",
+   "ref": "0x1043",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1083",
+   "addr": "0x1083",
+   "ref": "0x108b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1093",
+   "addr": "0x1093",
+   "ref": "0x10a0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08564",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:10a8",
+   "addr": "0x10a8",
+   "ref": "0x10c4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、仕度して。行こっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:10de",
+   "addr": "0x10de",
+   "ref": "0x10e3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1142",
+   "addr": "0x1142",
+   "ref": "0x114a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1164",
+   "addr": "0x1164",
+   "ref": "0x116c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:11cf",
+   "addr": "0x11cf",
+   "ref": "0x11d9",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07053",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1226",
+   "addr": "0x1226",
+   "ref": "0x122e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1236",
+   "addr": "0x1236",
+   "ref": "0x1243",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08818",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:124b",
+   "addr": "0x124b",
+   "ref": "0x1267",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……さーてと、温泉温泉。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1281",
+   "addr": "0x1281",
+   "ref": "0x1286",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:12ce",
+   "addr": "0x12ce",
+   "ref": "0x12d2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:12da",
+   "addr": "0x12da",
+   "ref": "0x12ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……真菜さん？！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1308",
+   "addr": "0x1308",
+   "ref": "0x130d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:133e",
+   "addr": "0x133e",
+   "ref": "0x1346",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:139d",
+   "addr": "0x139d",
+   "ref": "0x13a5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:13ad",
+   "addr": "0x13ad",
+   "ref": "0x13ba",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08820",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:13c2",
+   "addr": "0x13c2",
+   "ref": "0x13e0",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "な、なんでここにいるの？！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:13fa",
+   "addr": "0x13fa",
+   "ref": "0x13ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1447",
+   "addr": "0x1447",
+   "ref": "0x144b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1453",
+   "addr": "0x1453",
+   "ref": "0x1465",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "な、なんでって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:146d",
+   "addr": "0x146d",
+   "ref": "0x1489",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "こっちの露天は混浴だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:14a3",
+   "addr": "0x14a3",
+   "ref": "0x14a8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:14f0",
+   "addr": "0x14f0",
+   "ref": "0x14fa",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kz_sp8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1514",
+   "addr": "0x1514",
+   "ref": "0x151e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_sp8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:158c",
+   "addr": "0x158c",
+   "ref": "0x1594",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:159c",
+   "addr": "0x159c",
+   "ref": "0x15a9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08821",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:15b1",
+   "addr": "0x15b1",
+   "ref": "0x15bf",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "こ、混浴？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:15c7",
+   "addr": "0x15c7",
+   "ref": "0x15e5",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "はっ、ば、バスタオルがぁ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:15ff",
+   "addr": "0x15ff",
+   "ref": "0x1604",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:164c",
+   "addr": "0x164c",
+   "ref": "0x1654",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:167d",
+   "addr": "0x167d",
+   "ref": "0x1685",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:16cd",
+   "addr": "0x16cd",
+   "ref": "0x16d5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:16dd",
+   "addr": "0x16dd",
+   "ref": "0x16ea",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08822",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:16f2",
+   "addr": "0x16f2",
+   "ref": "0x1716",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んー、こんなこともあろうかと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:171e",
+   "addr": "0x171e",
+   "ref": "0x1742",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "思って、下に水着を着ていたのだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:175c",
+   "addr": "0x175c",
+   "ref": "0x1761",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1792",
+   "addr": "0x1792",
+   "ref": "0x179a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:17a2",
+   "addr": "0x17a2",
+   "ref": "0x17af",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08824",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:17b7",
+   "addr": "0x17b7",
+   "ref": "0x17c5",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:17e1",
+   "addr": "0x17e1",
+   "ref": "0x17eb",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:17f6",
+   "addr": "0x17f6",
+   "ref": "0x181c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "だったら、水着着てなくてもよかった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1824",
+   "addr": "0x1824",
+   "ref": "0x1832",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "かな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1852",
+   "addr": "0x1852",
+   "ref": "0x1857",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1888",
+   "addr": "0x1888",
+   "ref": "0x1890",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:18d0",
+   "addr": "0x18d0",
+   "ref": "0x18d8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:18e0",
+   "addr": "0x18e0",
+   "ref": "0x18ed",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08825",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:18f5",
+   "addr": "0x18f5",
+   "ref": "0x1915",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "他の人、来ちゃうとマズイか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1930",
+   "addr": "0x1930",
+   "ref": "0x1940",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンだって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:194b",
+   "addr": "0x194b",
+   "ref": "0x1965",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "見せたくない……よね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1985",
+   "addr": "0x1985",
+   "ref": "0x198a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:19bb",
+   "addr": "0x19bb",
+   "ref": "0x19c3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1a03",
+   "addr": "0x1a03",
+   "ref": "0x1a0b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1a13",
+   "addr": "0x1a13",
+   "ref": "0x1a20",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08567",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1a28",
+   "addr": "0x1a28",
+   "ref": "0x1a42",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んー、なんか今、私",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1a4a",
+   "addr": "0x1a4a",
+   "ref": "0x1a6a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "爆弾発言しちゃったんだろか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1a85",
+   "addr": "0x1a85",
+   "ref": "0x1a99",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、顔赤いよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1abc",
+   "addr": "0x1abc",
+   "ref": "0x1ac1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1b26",
+   "addr": "0x1b26",
+   "ref": "0x1b2e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1b7a",
+   "addr": "0x1b7a",
+   "ref": "0x1b82",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1bca",
+   "addr": "0x1bca",
+   "ref": "0x1bd2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1bda",
+   "addr": "0x1bda",
+   "ref": "0x1be7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08568",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1bef",
+   "addr": "0x1bef",
+   "ref": "0x1c15",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、おもしろかったし楽しかった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1c1d",
+   "addr": "0x1c1d",
+   "ref": "0x1c3f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "旅行でこんなに楽しかったのって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1c47",
+   "addr": "0x1c47",
+   "ref": "0x1c5f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "生まれて初めてかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1c79",
+   "addr": "0x1c79",
+   "ref": "0x1c7e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1caf",
+   "addr": "0x1caf",
+   "ref": "0x1cb7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1cbf",
+   "addr": "0x1cbf",
+   "ref": "0x1ccc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08569",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1cd4",
+   "addr": "0x1cd4",
+   "ref": "0x1cf8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "温泉も入れたし、何よりもずーっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1d13",
+   "addr": "0x1d13",
+   "ref": "0x1d1d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1d28",
+   "addr": "0x1d28",
+   "ref": "0x1d42",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "一緒にいられたし、ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1d62",
+   "addr": "0x1d62",
+   "ref": "0x1d67",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1daf",
+   "addr": "0x1daf",
+   "ref": "0x1db8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1e00",
+   "addr": "0x1e00",
+   "ref": "0x1e08",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1e10",
+   "addr": "0x1e10",
+   "ref": "0x1e1d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08570",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1e25",
+   "addr": "0x1e25",
+   "ref": "0x1e3f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "今、すっごく幸せだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1e47",
+   "addr": "0x1e47",
+   "ref": "0x1e61",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "うん、生まれて初めて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1e69",
+   "addr": "0x1e69",
+   "ref": "0x1e87",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "こんなに幸せだって思うよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1ea1",
+   "addr": "0x1ea1",
+   "ref": "0x1ea6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1eee",
+   "addr": "0x1eee",
+   "ref": "0x1ef6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1efe",
+   "addr": "0x1efe",
+   "ref": "0x1f0b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08774",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1f13",
+   "addr": "0x1f13",
+   "ref": "0x1f23",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……あ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1f3d",
+   "addr": "0x1f3d",
+   "ref": "0x1f42",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1f73",
+   "addr": "0x1f73",
+   "ref": "0x1f7b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1f83",
+   "addr": "0x1f83",
+   "ref": "0x1f90",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08784",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:1f98",
+   "addr": "0x1f98",
+   "ref": "0x1fa8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_F1B3:1fc2",
+   "addr": "0x1fc2",
+   "ref": "0x1fc7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_F1B3:200f",
+   "addr": "0x200f",
+   "ref": "0x2018",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

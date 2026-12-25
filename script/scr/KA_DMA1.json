@@ -1,0 +1,355 @@
+{
+ "file": "KA_DMA1._SP",
+ "entries": [
+  {
+   "id": "KA_DMA1:010e",
+   "addr": "0x010e",
+   "ref": "0x0116",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:01b5",
+   "addr": "0x01b5",
+   "ref": "0x01b9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:01c1",
+   "addr": "0x01c1",
+   "ref": "0x01e5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おや、真菜さん。もう来てたんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:01ed",
+   "addr": "0x01ed",
+   "ref": "0x0205",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん、早いなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:021f",
+   "addr": "0x021f",
+   "ref": "0x0224",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:026c",
+   "addr": "0x026c",
+   "ref": "0x0274",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:027c",
+   "addr": "0x027c",
+   "ref": "0x0289",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08340",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:02a4",
+   "addr": "0x02a4",
+   "ref": "0x02ba",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、誕生日だろ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02eb",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "なるべく早くプレゼントを渡したくて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:02f3",
+   "addr": "0x02f3",
+   "ref": "0x0319",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……ふふ、こんなに早く来ちゃった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0339",
+   "addr": "0x0339",
+   "ref": "0x033e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:0386",
+   "addr": "0x0386",
+   "ref": "0x038a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:0392",
+   "addr": "0x0392",
+   "ref": "0x03b0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ありがとう！　真菜さんから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:03b8",
+   "addr": "0x03b8",
+   "ref": "0x03d8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼントをもらえるなんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:03e0",
+   "addr": "0x03e0",
+   "ref": "0x03f6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "すごくうれしいな！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0410",
+   "addr": "0x0410",
+   "ref": "0x0415",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:045d",
+   "addr": "0x045d",
+   "ref": "0x0465",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:046d",
+   "addr": "0x046d",
+   "ref": "0x047a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08341",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:0482",
+   "addr": "0x0482",
+   "ref": "0x04a4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ふふ、よろこんでもらえたかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:04ac",
+   "addr": "0x04ac",
+   "ref": "0x04d2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "今日は、楽しい日になるよ、きっと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:04da",
+   "addr": "0x04da",
+   "ref": "0x04ee",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0508",
+   "addr": "0x0508",
+   "ref": "0x050d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:05f1",
+   "addr": "0x05f1",
+   "ref": "0x05f9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0601",
+   "addr": "0x0601",
+   "ref": "0x060e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08149",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:0616",
+   "addr": "0x0616",
+   "ref": "0x0620",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:063c",
+   "addr": "0x063c",
+   "ref": "0x064e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンがこんなに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0659",
+   "addr": "0x0659",
+   "ref": "0x0677",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "おもしろい場所に連れて来て",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:067f",
+   "addr": "0x067f",
+   "ref": "0x0699",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "くれるとは、ね。ふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:06d0",
+   "addr": "0x06d0",
+   "ref": "0x06d5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:074a",
+   "addr": "0x074a",
+   "ref": "0x0752",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:075a",
+   "addr": "0x075a",
+   "ref": "0x0767",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08170",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_DMA1:076f",
+   "addr": "0x076f",
+   "ref": "0x0791",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー……ま、一緒ならどんな所も",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0799",
+   "addr": "0x0799",
+   "ref": "0x07bd",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "悪くない。というより、楽しいや。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:07c5",
+   "addr": "0x07c5",
+   "ref": "0x07e9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……照れるね、こんなこと言うと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_DMA1:0803",
+   "addr": "0x0803",
+   "ref": "0x0808",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "file": "AG_TLDA._SP",
+ "entries": [
+  {
+   "id": "AG_TLDA:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0023",
+   "addr": "0x0023",
+   "ref": "0x0041",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明日さ、一緒にでかけない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:005b",
+   "addr": "0x005b",
+   "ref": "0x0060",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:00e0",
+   "addr": "0x00e0",
+   "ref": "0x00ea",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00ff",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06913",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0107",
+   "addr": "0x0107",
+   "ref": "0x012f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "「う、うん、どうしてもって言うなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0137",
+   "addr": "0x0137",
+   "ref": "0x0159",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　付き合ってあげてもいいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0161",
+   "addr": "0x0161",
+   "ref": "0x0181",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　それで？　どこに行くの？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:019b",
+   "addr": "0x019b",
+   "ref": "0x01a5",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_dp",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:01e2",
+   "addr": "0x01e2",
+   "ref": "0x01ec",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:01f4",
+   "addr": "0x01f4",
+   "ref": "0x0201",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06914",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0209",
+   "addr": "0x0209",
+   "ref": "0x0231",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "「う、うん、わかった。一応、楽しみに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0239",
+   "addr": "0x0239",
+   "ref": "0x0261",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　しておいてあげるわ。それじゃあね、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0269",
+   "addr": "0x0269",
+   "ref": "0x027b",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　おやすみっ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0297",
+   "addr": "0x0297",
+   "ref": "0x029d",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:02c0",
+   "addr": "0x02c0",
+   "ref": "0x02c5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:02df",
+   "addr": "0x02df",
+   "ref": "0x02e9",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0336",
+   "addr": "0x0336",
+   "ref": "0x033a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0342",
+   "addr": "0x0342",
+   "ref": "0x0364",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（やった！　明日は奈緒ちゃんと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:036c",
+   "addr": "0x036c",
+   "ref": "0x037e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　デートだ！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0398",
+   "addr": "0x0398",
+   "ref": "0x039d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:03fd",
+   "addr": "0x03fd",
+   "ref": "0x0407",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:040f",
+   "addr": "0x040f",
+   "ref": "0x041c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06915",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0424",
+   "addr": "0x0424",
+   "ref": "0x044a",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "「あっ、明日はその、ちょっとダメ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0452",
+   "addr": "0x0452",
+   "ref": "0x0474",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　……あの……なんでもないっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:047c",
+   "addr": "0x047c",
+   "ref": "0x049c",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "　それじゃあ、おやすみ……」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:04b6",
+   "addr": "0x04b6",
+   "ref": "0x04bb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:04d5",
+   "addr": "0x04d5",
+   "ref": "0x04df",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:052c",
+   "addr": "0x052c",
+   "ref": "0x0530",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_TLDA:0538",
+   "addr": "0x0538",
+   "ref": "0x055c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（用事があるなら、しかたないか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0564",
+   "addr": "0x0564",
+   "ref": "0x0588",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　また今度、奈緒ちゃんをデートに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:0590",
+   "addr": "0x0590",
+   "ref": "0x05a4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　誘ってみよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_TLDA:05be",
+   "addr": "0x05be",
+   "ref": "0x05c3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

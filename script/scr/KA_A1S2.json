@@ -1,0 +1,795 @@
+{
+ "file": "KA_A1S2._SP",
+ "entries": [
+  {
+   "id": "KA_A1S2:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:00fd",
+   "addr": "0x00fd",
+   "ref": "0x0101",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0109",
+   "addr": "0x0109",
+   "ref": "0x012f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日は、テレフォンサービスの音声",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0137",
+   "addr": "0x0137",
+   "ref": "0x015d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　収録だ。真菜さんが先にスタジオに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0165",
+   "addr": "0x0165",
+   "ref": "0x018b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　行ってるはずだ。オレも行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:01a5",
+   "addr": "0x01a5",
+   "ref": "0x01aa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:01db",
+   "addr": "0x01db",
+   "ref": "0x01e3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:020c",
+   "addr": "0x020c",
+   "ref": "0x0214",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "std1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:027f",
+   "addr": "0x027f",
+   "ref": "0x0283",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:028b",
+   "addr": "0x028b",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "え？　その様子は……まさか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:02b3",
+   "addr": "0x02b3",
+   "ref": "0x02d1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "真菜さんが声を入れてたの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:02eb",
+   "addr": "0x02eb",
+   "ref": "0x02f0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0338",
+   "addr": "0x0338",
+   "ref": "0x0340",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0348",
+   "addr": "0x0348",
+   "ref": "0x0355",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08763",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:035d",
+   "addr": "0x035d",
+   "ref": "0x036b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……あれ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0387",
+   "addr": "0x0387",
+   "ref": "0x0391",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:039c",
+   "addr": "0x039c",
+   "ref": "0x03c2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "私が収録するの見るの初めてだっけ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:03ca",
+   "addr": "0x03ca",
+   "ref": "0x03e4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "「カリンちゃん電話」。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0404",
+   "addr": "0x0404",
+   "ref": "0x0409",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:043a",
+   "addr": "0x043a",
+   "ref": "0x0442",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:044a",
+   "addr": "0x044a",
+   "ref": "0x0457",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08764",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:045f",
+   "addr": "0x045f",
+   "ref": "0x0481",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "テレホンサービス、一度くらいは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0489",
+   "addr": "0x0489",
+   "ref": "0x04a3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "聞いたことあるのかい？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:04bd",
+   "addr": "0x04bd",
+   "ref": "0x04c2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:050a",
+   "addr": "0x050a",
+   "ref": "0x050e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0516",
+   "addr": "0x0516",
+   "ref": "0x0532",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、だから……ちょっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:053a",
+   "addr": "0x053a",
+   "ref": "0x055a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "信じられなくて。あまりに声が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0562",
+   "addr": "0x0562",
+   "ref": "0x0572",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "違うからさ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:058c",
+   "addr": "0x058c",
+   "ref": "0x0591",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:05d9",
+   "addr": "0x05d9",
+   "ref": "0x05e1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:05e9",
+   "addr": "0x05e9",
+   "ref": "0x05f6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08765",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:05fe",
+   "addr": "0x05fe",
+   "ref": "0x0610",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ま、見ててよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:062a",
+   "addr": "0x062a",
+   "ref": "0x062f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0677",
+   "addr": "0x0677",
+   "ref": "0x0681",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kz_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:069b",
+   "addr": "0x069b",
+   "ref": "0x06a5",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:06fc",
+   "addr": "0x06fc",
+   "ref": "0x0704",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:070c",
+   "addr": "0x070c",
+   "ref": "0x0719",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08766",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0721",
+   "addr": "0x0721",
+   "ref": "0x0749",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "モシモシ、わたしカリンちゃん。お電話",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0751",
+   "addr": "0x0751",
+   "ref": "0x0775",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "どうもありがとう。今日はわたしの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:077d",
+   "addr": "0x077d",
+   "ref": "0x0799",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "新しい家族を紹介するネ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:07b3",
+   "addr": "0x07b3",
+   "ref": "0x07b8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:07e9",
+   "addr": "0x07e9",
+   "ref": "0x07f1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:07f9",
+   "addr": "0x07f9",
+   "ref": "0x0806",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08767",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:080e",
+   "addr": "0x080e",
+   "ref": "0x0832",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "今度わたしに妹と弟ができたのヨ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:083a",
+   "addr": "0x083a",
+   "ref": "0x085a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "なんとびっくり、４つ子なの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0862",
+   "addr": "0x0862",
+   "ref": "0x0882",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "名前はクミ、キコ、それに……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:089c",
+   "addr": "0x089c",
+   "ref": "0x08a1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:08e9",
+   "addr": "0x08e9",
+   "ref": "0x08ed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:08f5",
+   "addr": "0x08f5",
+   "ref": "0x0915",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……やっぱり普段の真菜さん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:091d",
+   "addr": "0x091d",
+   "ref": "0x0939",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　からは想像できないや。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0941",
+   "addr": "0x0941",
+   "ref": "0x0967",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　目の前で見てても信じられないよ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0981",
+   "addr": "0x0981",
+   "ref": "0x0986",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:09ce",
+   "addr": "0x09ce",
+   "ref": "0x09d6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:09de",
+   "addr": "0x09de",
+   "ref": "0x09eb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08768",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:09f3",
+   "addr": "0x09f3",
+   "ref": "0x0a0f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……じゃあ、今日はこれで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0a17",
+   "addr": "0x0a17",
+   "ref": "0x0a3d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "オ・シ・マ・イ。またお電話してね！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0a45",
+   "addr": "0x0a45",
+   "ref": "0x0a55",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "バイバーイ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0a6f",
+   "addr": "0x0a6f",
+   "ref": "0x0a74",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0abc",
+   "addr": "0x0abc",
+   "ref": "0x0ac4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "std0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0ade",
+   "addr": "0x0ade",
+   "ref": "0x0ae6",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0b3d",
+   "addr": "0x0b3d",
+   "ref": "0x0b45",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0b4d",
+   "addr": "0x0b4d",
+   "ref": "0x0b5a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08769",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0b62",
+   "addr": "0x0b62",
+   "ref": "0x0b82",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……と、いうわけ。どうかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0b9c",
+   "addr": "0x0b9c",
+   "ref": "0x0ba1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0be9",
+   "addr": "0x0be9",
+   "ref": "0x0bed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0bf5",
+   "addr": "0x0bf5",
+   "ref": "0x0c0b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "真菜さん、すごい！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0c13",
+   "addr": "0x0c13",
+   "ref": "0x0c2b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "別人みたいというか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0c33",
+   "addr": "0x0c33",
+   "ref": "0x0c57",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うわぁカリンちゃんだ、って感じ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0c71",
+   "addr": "0x0c71",
+   "ref": "0x0c76",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0cbe",
+   "addr": "0x0cbe",
+   "ref": "0x0cc6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0cce",
+   "addr": "0x0cce",
+   "ref": "0x0cdb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08770",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0ce3",
+   "addr": "0x0ce3",
+   "ref": "0x0cf3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0cfb",
+   "addr": "0x0cfb",
+   "ref": "0x0d21",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、それが最高のほめ言葉、かな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0d3b",
+   "addr": "0x0d3b",
+   "ref": "0x0d40",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0da3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1S2:0dab",
+   "addr": "0x0dab",
+   "ref": "0x0dcb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（真菜さんっていろんな仕事を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0dd3",
+   "addr": "0x0dd3",
+   "ref": "0x0ded",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　しているんだな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0df5",
+   "addr": "0x0df5",
+   "ref": "0x0e19",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　……よーしオレもがんばるぞ！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1S2:0e33",
+   "addr": "0x0e33",
+   "ref": "0x0e38",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

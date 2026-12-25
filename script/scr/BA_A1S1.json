@@ -1,0 +1,805 @@
+{
+ "file": "BA_A1S1._SP",
+ "entries": [
+  {
+   "id": "BA_A1S1:007f",
+   "addr": "0x007f",
+   "ref": "0x0087",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:00c4",
+   "addr": "0x00c4",
+   "ref": "0x00cc",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:013a",
+   "addr": "0x013a",
+   "ref": "0x013e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0146",
+   "addr": "0x0146",
+   "ref": "0x016e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "すみま……あ、なんだ、誰にぶつかった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0176",
+   "addr": "0x0176",
+   "ref": "0x019a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "のかと思ったら、馬場じゃないか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:01a2",
+   "addr": "0x01a2",
+   "ref": "0x01c2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "珍しく元気がないみたいだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:01dc",
+   "addr": "0x01dc",
+   "ref": "0x01e1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0229",
+   "addr": "0x0229",
+   "ref": "0x0231",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0239",
+   "addr": "0x0239",
+   "ref": "0x0246",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16071",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:024e",
+   "addr": "0x024e",
+   "ref": "0x0256",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0272",
+   "addr": "0x0272",
+   "ref": "0x027a",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "か。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0285",
+   "addr": "0x0285",
+   "ref": "0x02a3",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "いいんだ、放っといてくれ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:02ab",
+   "addr": "0x02ab",
+   "ref": "0x02cd",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "負け犬に、情けはいらないのさ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:02ed",
+   "addr": "0x02ed",
+   "ref": "0x02f2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:033a",
+   "addr": "0x033a",
+   "ref": "0x033e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0346",
+   "addr": "0x0346",
+   "ref": "0x0352",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:035a",
+   "addr": "0x035a",
+   "ref": "0x036c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "じゃ、またな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0386",
+   "addr": "0x0386",
+   "ref": "0x038b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:03bc",
+   "addr": "0x03bc",
+   "ref": "0x03c4",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:041b",
+   "addr": "0x041b",
+   "ref": "0x0423",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:042b",
+   "addr": "0x042b",
+   "ref": "0x0438",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16072",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0440",
+   "addr": "0x0440",
+   "ref": "0x045e",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "おい、キサマ、どこへ行く？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0466",
+   "addr": "0x0466",
+   "ref": "0x0488",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "こういう時は普通、なんで負け犬",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0490",
+   "addr": "0x0490",
+   "ref": "0x04b2",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "なのか、聞き返すものだろうっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:04cc",
+   "addr": "0x04cc",
+   "ref": "0x04d1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0519",
+   "addr": "0x0519",
+   "ref": "0x051d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0525",
+   "addr": "0x0525",
+   "ref": "0x0541",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……なんで負け犬なんだ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:055b",
+   "addr": "0x055b",
+   "ref": "0x0560",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:05a8",
+   "addr": "0x05a8",
+   "ref": "0x05b0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:05b8",
+   "addr": "0x05b8",
+   "ref": "0x05c5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16073",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:05cd",
+   "addr": "0x05cd",
+   "ref": "0x05f1",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "そんなことを聞くなんて、キサマに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:05f9",
+   "addr": "0x05f9",
+   "ref": "0x0613",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "情けの心はないのかっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:062d",
+   "addr": "0x062d",
+   "ref": "0x0632",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:067a",
+   "addr": "0x067a",
+   "ref": "0x067e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0686",
+   "addr": "0x0686",
+   "ref": "0x06ac",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……どうせ、また取引先で怒られたん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:06b4",
+   "addr": "0x06b4",
+   "ref": "0x06da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "だろう。ま、がんばって挽回しろよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:06e2",
+   "addr": "0x06e2",
+   "ref": "0x0702",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "じゃ、仕事があるからまたな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:071c",
+   "addr": "0x071c",
+   "ref": "0x0721",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0752",
+   "addr": "0x0752",
+   "ref": "0x075a",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:07b1",
+   "addr": "0x07b1",
+   "ref": "0x07b9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:07c1",
+   "addr": "0x07c1",
+   "ref": "0x07ce",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16074",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:07d6",
+   "addr": "0x07d6",
+   "ref": "0x07fe",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "う。キ、キサマ、なぜそれを知ってる！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0806",
+   "addr": "0x0806",
+   "ref": "0x0828",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "さすが我がライバル！　オレ様の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0830",
+   "addr": "0x0830",
+   "ref": "0x0858",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "ことは、すでに調査済みということか！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0872",
+   "addr": "0x0872",
+   "ref": "0x0877",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:08bf",
+   "addr": "0x08bf",
+   "ref": "0x08c9",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bb_sp0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:08e3",
+   "addr": "0x08e3",
+   "ref": "0x08ed",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_sp0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0944",
+   "addr": "0x0944",
+   "ref": "0x094c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0954",
+   "addr": "0x0954",
+   "ref": "0x0961",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16075",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0969",
+   "addr": "0x0969",
+   "ref": "0x0991",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "はーっはっはっ。ばれちまったらしかた",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0999",
+   "addr": "0x0999",
+   "ref": "0x09bf",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "ない。そうとも、仕事で大きなミスを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:09c7",
+   "addr": "0x09c7",
+   "ref": "0x09eb",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "して、部長に注意されて来たのだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0a05",
+   "addr": "0x0a05",
+   "ref": "0x0a0a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0a3b",
+   "addr": "0x0a3b",
+   "ref": "0x0a43",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0a4b",
+   "addr": "0x0a4b",
+   "ref": "0x0a58",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16076",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0a60",
+   "addr": "0x0a60",
+   "ref": "0x0a86",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "だが、キサマなんかに情けは受けぬ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0a8e",
+   "addr": "0x0a8e",
+   "ref": "0x0ab2",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "よし、さっそくバリバリ仕事して、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0aba",
+   "addr": "0x0aba",
+   "ref": "0x0aca",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "汚名挽回だ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0ae4",
+   "addr": "0x0ae4",
+   "ref": "0x0ae9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0b31",
+   "addr": "0x0b31",
+   "ref": "0x0b35",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0b3d",
+   "addr": "0x0b3d",
+   "ref": "0x0b59",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オマエ……汚名は返上で、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0b61",
+   "addr": "0x0b61",
+   "ref": "0x0b83",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "挽回するのは名誉じゃないのか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0b9d",
+   "addr": "0x0b9d",
+   "ref": "0x0ba2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0bea",
+   "addr": "0x0bea",
+   "ref": "0x0bf2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "bb_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0c1b",
+   "addr": "0x0c1b",
+   "ref": "0x0c23",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0c82",
+   "addr": "0x0c82",
+   "ref": "0x0c8a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0c92",
+   "addr": "0x0c92",
+   "ref": "0x0c9f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16077",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0ca7",
+   "addr": "0x0ca7",
+   "ref": "0x0cc7",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "オレ様の実力を甘く見るなよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0ccf",
+   "addr": "0x0ccf",
+   "ref": "0x0cf1",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "ライバルに情けをかけたことを、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0cf9",
+   "addr": "0x0cf9",
+   "ref": "0x0d13",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "今に後悔させてやるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0d2d",
+   "addr": "0x0d2d",
+   "ref": "0x0d32",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0d7a",
+   "addr": "0x0d7a",
+   "ref": "0x0d82",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0d8a",
+   "addr": "0x0d8a",
+   "ref": "0x0d97",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V16078",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0dc5",
+   "box": "dialogue",
+   "speaker": "馬場",
+   "jp": "はぁーっはっはっはっはっはっ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0ddf",
+   "addr": "0x0ddf",
+   "ref": "0x0de4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0e2c",
+   "addr": "0x0e2c",
+   "ref": "0x0e30",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "BA_A1S1:0e38",
+   "addr": "0x0e38",
+   "ref": "0x0e5a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……立ち直りの早いヤツだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0e62",
+   "addr": "0x0e62",
+   "ref": "0x0e7e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　さて、オレもバリバリと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0e86",
+   "addr": "0x0e86",
+   "ref": "0x0ea0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　仕事してこなくちゃ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "BA_A1S1:0eba",
+   "addr": "0x0eba",
+   "ref": "0x0ebf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

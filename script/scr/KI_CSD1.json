@@ -1,0 +1,835 @@
+{
+ "file": "KI_CSD1._SP",
+ "entries": [
+  {
+   "id": "KI_CSD1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0151",
+   "addr": "0x0151",
+   "ref": "0x0155",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:015d",
+   "addr": "0x015d",
+   "ref": "0x0181",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（あれ？　霧島さん、昼メシ食べに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0189",
+   "addr": "0x0189",
+   "ref": "0x01a3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　出かけるところかな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:01d4",
+   "addr": "0x01d4",
+   "ref": "0x01ee",
+   "box": "select",
+   "speaker": "",
+   "jp": "一緒に昼メシ食べよう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:01f6",
+   "addr": "0x01f6",
+   "ref": "0x0212",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシおごるよ食べない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:021a",
+   "addr": "0x021a",
+   "ref": "0x0234",
+   "box": "select",
+   "speaker": "",
+   "jp": "（……今日は見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0291",
+   "addr": "0x0291",
+   "ref": "0x0295",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:029d",
+   "addr": "0x029d",
+   "ref": "0x02bd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に昼メシ食べに行こうよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:02d7",
+   "addr": "0x02d7",
+   "ref": "0x02dc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0324",
+   "addr": "0x0324",
+   "ref": "0x032c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:036c",
+   "addr": "0x036c",
+   "ref": "0x0374",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:037c",
+   "addr": "0x037c",
+   "ref": "0x0389",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02001",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0391",
+   "addr": "0x0391",
+   "ref": "0x03a9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……私でよかったら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:03b1",
+   "addr": "0x03b1",
+   "ref": "0x03cb",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ご一緒させてください。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:03e5",
+   "addr": "0x03e5",
+   "ref": "0x03ea",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:041b",
+   "addr": "0x041b",
+   "ref": "0x0423",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:046b",
+   "addr": "0x046b",
+   "ref": "0x0473",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:047b",
+   "addr": "0x047b",
+   "ref": "0x0488",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02483",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0490",
+   "addr": "0x0490",
+   "ref": "0x04b2",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……ごちそうさまでした。あの、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:04cd",
+   "addr": "0x04cd",
+   "ref": "0x04e3",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんは、社員旅行で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:04ee",
+   "addr": "0x04ee",
+   "ref": "0x0514",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私の部署と同行するって本当ですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0534",
+   "addr": "0x0534",
+   "ref": "0x0539",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:056a",
+   "addr": "0x056a",
+   "ref": "0x0572",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:057a",
+   "addr": "0x057a",
+   "ref": "0x0587",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02484",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:05a2",
+   "addr": "0x05a2",
+   "ref": "0x05b8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんと旅行に行くん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:05c3",
+   "addr": "0x05c3",
+   "ref": "0x05e9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でしょう？　……ふふっ、おもしろい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:05f1",
+   "addr": "0x05f1",
+   "ref": "0x060b",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "旅行になりそうですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:062b",
+   "addr": "0x062b",
+   "ref": "0x0630",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0661",
+   "addr": "0x0661",
+   "ref": "0x0669",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0671",
+   "addr": "0x0671",
+   "ref": "0x067e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02485",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0686",
+   "addr": "0x0686",
+   "ref": "0x06a8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "じゃあ、私は部署に戻りますね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06c7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0726",
+   "addr": "0x0726",
+   "ref": "0x072a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0732",
+   "addr": "0x0732",
+   "ref": "0x074c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0754",
+   "addr": "0x0754",
+   "ref": "0x0766",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0780",
+   "addr": "0x0780",
+   "ref": "0x0785",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:07d2",
+   "addr": "0x07d2",
+   "ref": "0x07d6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:07de",
+   "addr": "0x07de",
+   "ref": "0x0802",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから昼メシ食べに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:081c",
+   "addr": "0x081c",
+   "ref": "0x0821",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0852",
+   "addr": "0x0852",
+   "ref": "0x085a",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:08b1",
+   "addr": "0x08b1",
+   "ref": "0x08b9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:08c1",
+   "addr": "0x08c1",
+   "ref": "0x08ce",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02005",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:08d6",
+   "addr": "0x08d6",
+   "ref": "0x08fa",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "そんな、おごってもらうなんて……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0902",
+   "addr": "0x0902",
+   "ref": "0x091c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "申しわけないです……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0924",
+   "addr": "0x0924",
+   "ref": "0x0948",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……わかりました。行きましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0962",
+   "addr": "0x0962",
+   "ref": "0x0967",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0998",
+   "addr": "0x0998",
+   "ref": "0x09a0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:09d1",
+   "addr": "0x09d1",
+   "ref": "0x09d9",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0a30",
+   "addr": "0x0a30",
+   "ref": "0x0a38",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0a40",
+   "addr": "0x0a40",
+   "ref": "0x0a4d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02483",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0a55",
+   "addr": "0x0a55",
+   "ref": "0x0a77",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……ごちそうさまでした。あの、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0a92",
+   "addr": "0x0a92",
+   "ref": "0x0aa8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんは、社員旅行で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0ab3",
+   "addr": "0x0ab3",
+   "ref": "0x0ad9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私の部署と同行するって本当ですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0af9",
+   "addr": "0x0af9",
+   "ref": "0x0afe",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0b2f",
+   "addr": "0x0b2f",
+   "ref": "0x0b37",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0b3f",
+   "addr": "0x0b3f",
+   "ref": "0x0b4c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02484",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0b67",
+   "addr": "0x0b67",
+   "ref": "0x0b7d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんも旅行に行くん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0b88",
+   "addr": "0x0b88",
+   "ref": "0x0bae",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でしょう？　……ふふっ、おもしろい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0bb6",
+   "addr": "0x0bb6",
+   "ref": "0x0bd0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "旅行になりそうですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0bf0",
+   "addr": "0x0bf0",
+   "ref": "0x0bf5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0c26",
+   "addr": "0x0c26",
+   "ref": "0x0c2e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0c36",
+   "addr": "0x0c36",
+   "ref": "0x0c43",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02485",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0c4b",
+   "addr": "0x0c4b",
+   "ref": "0x0c6d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "じゃあ、私は部署に戻りますね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0c87",
+   "addr": "0x0c87",
+   "ref": "0x0c8c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0ceb",
+   "addr": "0x0ceb",
+   "ref": "0x0cef",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0cf7",
+   "addr": "0x0cf7",
+   "ref": "0x0d11",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今度の社員旅行、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0d19",
+   "addr": "0x0d19",
+   "ref": "0x0d2b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しみだな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0d45",
+   "addr": "0x0d45",
+   "ref": "0x0d4a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0d97",
+   "addr": "0x0d97",
+   "ref": "0x0d9b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0da3",
+   "addr": "0x0da3",
+   "ref": "0x0dbd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日は見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0dd7",
+   "addr": "0x0dd7",
+   "ref": "0x0ddc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0e24",
+   "addr": "0x0e24",
+   "ref": "0x0e2c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0e34",
+   "addr": "0x0e34",
+   "ref": "0x0e41",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02009",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0e49",
+   "addr": "0x0e49",
+   "ref": "0x0e65",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……食事に行ってきます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0e7f",
+   "addr": "0x0e7f",
+   "ref": "0x0e84",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0ee3",
+   "addr": "0x0ee3",
+   "ref": "0x0eeb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0f33",
+   "addr": "0x0f33",
+   "ref": "0x0f37",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_CSD1:0f3f",
+   "addr": "0x0f3f",
+   "ref": "0x0f55",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0f5d",
+   "addr": "0x0f5d",
+   "ref": "0x0f7b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　なんかひと味……ふた味は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0f83",
+   "addr": "0x0f83",
+   "ref": "0x0fa1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　足りなかった気がするぞ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_CSD1:0fbb",
+   "addr": "0x0fbb",
+   "ref": "0x0fc0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

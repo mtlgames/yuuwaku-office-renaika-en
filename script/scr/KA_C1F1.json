@@ -1,0 +1,645 @@
+{
+ "file": "KA_C1F1._SP",
+ "entries": [
+  {
+   "id": "KA_C1F1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0103",
+   "addr": "0x0103",
+   "ref": "0x0107",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:010f",
+   "addr": "0x010f",
+   "ref": "0x0131",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（神崎さん……怒りを通り越して",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0139",
+   "addr": "0x0139",
+   "ref": "0x0153",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　無表情になってるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:015b",
+   "addr": "0x015b",
+   "ref": "0x0175",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　かえって恐いぞ……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:01a6",
+   "addr": "0x01a6",
+   "ref": "0x01c2",
+   "box": "select",
+   "speaker": "",
+   "jp": "よかったら昼メシに行こう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:01ca",
+   "addr": "0x01ca",
+   "ref": "0x01e6",
+   "box": "select",
+   "speaker": "",
+   "jp": "おごるから昼メシに行こう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:01ee",
+   "addr": "0x01ee",
+   "ref": "0x020a",
+   "box": "select",
+   "speaker": "",
+   "jp": "（……恐いから見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0324",
+   "addr": "0x0324",
+   "ref": "0x0328",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0330",
+   "addr": "0x0330",
+   "ref": "0x0356",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よかったら、一緒に昼メシ行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0370",
+   "addr": "0x0370",
+   "ref": "0x0375",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:03bd",
+   "addr": "0x03bd",
+   "ref": "0x03c5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:03cd",
+   "addr": "0x03cd",
+   "ref": "0x03da",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08128",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:03e2",
+   "addr": "0x03e2",
+   "ref": "0x0400",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "だめだめ。今、忙しいんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0408",
+   "addr": "0x0408",
+   "ref": "0x0412",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:042c",
+   "addr": "0x042c",
+   "ref": "0x0431",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0490",
+   "addr": "0x0490",
+   "ref": "0x0498",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:04e0",
+   "addr": "0x04e0",
+   "ref": "0x04e4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:04ec",
+   "addr": "0x04ec",
+   "ref": "0x04f8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0500",
+   "addr": "0x0500",
+   "ref": "0x0516",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:051e",
+   "addr": "0x051e",
+   "ref": "0x0536",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　最低の味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0550",
+   "addr": "0x0550",
+   "ref": "0x0555",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:05a2",
+   "addr": "0x05a2",
+   "ref": "0x05a6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:05ae",
+   "addr": "0x05ae",
+   "ref": "0x05be",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:05c6",
+   "addr": "0x05c6",
+   "ref": "0x05e6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "一緒に昼メシ食いに行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:05ee",
+   "addr": "0x05ee",
+   "ref": "0x0602",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "話もあるし……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:061c",
+   "addr": "0x061c",
+   "ref": "0x0621",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:074b",
+   "addr": "0x074b",
+   "ref": "0x0753",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:075b",
+   "addr": "0x075b",
+   "ref": "0x0768",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08129",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0770",
+   "addr": "0x0770",
+   "ref": "0x078a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "話ねぇ。聞くだけだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:07a4",
+   "addr": "0x07a4",
+   "ref": "0x07a9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:07da",
+   "addr": "0x07da",
+   "ref": "0x07e2",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:082a",
+   "addr": "0x082a",
+   "ref": "0x0832",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:083a",
+   "addr": "0x083a",
+   "ref": "0x0847",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08130",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:084f",
+   "addr": "0x084f",
+   "ref": "0x086f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……いったい何が伝えたいの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0877",
+   "addr": "0x0877",
+   "ref": "0x089d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "もう少しプレゼンの練習してみたら？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:08a5",
+   "addr": "0x08a5",
+   "ref": "0x08bf",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、仕事があるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:08d9",
+   "addr": "0x08d9",
+   "ref": "0x08de",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:093d",
+   "addr": "0x093d",
+   "ref": "0x0941",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0949",
+   "addr": "0x0949",
+   "ref": "0x0961",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0969",
+   "addr": "0x0969",
+   "ref": "0x098b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ずいぶん残しちゃったよ……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:09a5",
+   "addr": "0x09a5",
+   "ref": "0x09aa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0acb",
+   "addr": "0x0acb",
+   "ref": "0x0ad3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0adb",
+   "addr": "0x0adb",
+   "ref": "0x0ae8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08131",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0af0",
+   "addr": "0x0af0",
+   "ref": "0x0b0a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "今日はダメだよ。じゃ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0b24",
+   "addr": "0x0b24",
+   "ref": "0x0b29",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0b88",
+   "addr": "0x0b88",
+   "ref": "0x0b90",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0bd8",
+   "addr": "0x0bd8",
+   "ref": "0x0bdc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0be4",
+   "addr": "0x0be4",
+   "ref": "0x0bf0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0bf8",
+   "addr": "0x0bf8",
+   "ref": "0x0c0e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0c16",
+   "addr": "0x0c16",
+   "ref": "0x0c2c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　涙の味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0c46",
+   "addr": "0x0c46",
+   "ref": "0x0c4b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0d55",
+   "addr": "0x0d55",
+   "ref": "0x0d59",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0d61",
+   "addr": "0x0d61",
+   "ref": "0x0d87",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……恐いからおとなしく見送ろう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0da1",
+   "addr": "0x0da1",
+   "ref": "0x0da6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0dee",
+   "addr": "0x0dee",
+   "ref": "0x0df6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0dfe",
+   "addr": "0x0dfe",
+   "ref": "0x0e0b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08132",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0e13",
+   "addr": "0x0e13",
+   "ref": "0x0e1d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ふん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0e37",
+   "addr": "0x0e37",
+   "ref": "0x0e3c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0e9b",
+   "addr": "0x0e9b",
+   "ref": "0x0ea3",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0eeb",
+   "addr": "0x0eeb",
+   "ref": "0x0eef",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_C1F1:0ef7",
+   "addr": "0x0ef7",
+   "ref": "0x0f11",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0f19",
+   "addr": "0x0f19",
+   "ref": "0x0f33",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ほろ苦い味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_C1F1:0f4d",
+   "addr": "0x0f4d",
+   "ref": "0x0f52",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "file": "YM_TLVD._SP",
+ "entries": [
+  {
+   "id": "YM_TLVD:0000",
+   "addr": "0x0000",
+   "ref": "0x000a",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07044",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0029",
+   "addr": "0x0029",
+   "ref": "0x0033",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0069",
+   "addr": "0x0069",
+   "ref": "0x006d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0088",
+   "addr": "0x0088",
+   "ref": "0x009a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "と申しますが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:00a5",
+   "addr": "0x00a5",
+   "ref": "0x00c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "山下さんのお宅でしょうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:00df",
+   "addr": "0x00df",
+   "ref": "0x00e4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:012c",
+   "addr": "0x012c",
+   "ref": "0x0134",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:013c",
+   "addr": "0x013c",
+   "ref": "0x0149",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10955",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0151",
+   "addr": "0x0151",
+   "ref": "0x0167",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「はい、山下です。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:016f",
+   "addr": "0x016f",
+   "ref": "0x017b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　あら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0197",
+   "addr": "0x0197",
+   "ref": "0x01a1",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:01ac",
+   "addr": "0x01ac",
+   "ref": "0x01ca",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　こんばんは。どうしたの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:01d2",
+   "addr": "0x01d2",
+   "ref": "0x01ee",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　ずいぶん声が堅いわね」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0210",
+   "addr": "0x0210",
+   "ref": "0x0215",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:025d",
+   "addr": "0x025d",
+   "ref": "0x0261",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0269",
+   "addr": "0x0269",
+   "ref": "0x0289",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "初めてだし、それに他の誰かが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0291",
+   "addr": "0x0291",
+   "ref": "0x02a9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "出たらと思うと……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:02c3",
+   "addr": "0x02c3",
+   "ref": "0x02c8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0310",
+   "addr": "0x0310",
+   "ref": "0x0318",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0320",
+   "addr": "0x0320",
+   "ref": "0x032d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10956",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLVD:0335",
+   "addr": "0x0335",
+   "ref": "0x035b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「大丈夫よ。一人暮らしだから、他に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0363",
+   "addr": "0x0363",
+   "ref": "0x038b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　出るような人はいないわ。ふふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:0393",
+   "addr": "0x0393",
+   "ref": "0x03b9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　ところで、ご用件はなにかしら？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLVD:03d3",
+   "addr": "0x03d3",
+   "ref": "0x03d8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

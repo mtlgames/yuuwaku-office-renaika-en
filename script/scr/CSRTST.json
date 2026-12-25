@@ -1,0 +1,455 @@
+{
+ "file": "CSRTST._SP",
+ "entries": [
+  {
+   "id": "CSRTST:00da",
+   "addr": "0x00da",
+   "ref": "0x00e8",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "色更新実行",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0105",
+   "addr": "0x0105",
+   "ref": "0x0111",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "種類変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:012e",
+   "addr": "0x012e",
+   "ref": "0x013c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｒ＋＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0159",
+   "addr": "0x0159",
+   "ref": "0x0167",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｒ－＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0184",
+   "addr": "0x0184",
+   "ref": "0x0192",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｇ＋＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:01af",
+   "addr": "0x01af",
+   "ref": "0x01bd",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｇ－＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:01da",
+   "addr": "0x01da",
+   "ref": "0x01e8",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｂ＋＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0205",
+   "addr": "0x0205",
+   "ref": "0x0213",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｂ－＝１０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0230",
+   "addr": "0x0230",
+   "ref": "0x023c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "速度＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0259",
+   "addr": "0x0259",
+   "ref": "0x0265",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "速度－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0282",
+   "addr": "0x0282",
+   "ref": "0x0298",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｒ成分色変化フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:02b5",
+   "addr": "0x02b5",
+   "ref": "0x02cb",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｇ成分色変化フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:02e8",
+   "addr": "0x02e8",
+   "ref": "0x02fe",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "Ｂ成分色変化フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0311",
+   "addr": "0x0311",
+   "ref": "0x0319",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:03d0",
+   "addr": "0x03d0",
+   "ref": "0x03da",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:03f4",
+   "addr": "0x03f4",
+   "ref": "0x03fe",
+   "box": "textout",
+   "speaker": "",
+   "jp": "種類：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:042a",
+   "addr": "0x042a",
+   "ref": "0x0434",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:044e",
+   "addr": "0x044e",
+   "ref": "0x0458",
+   "box": "textout",
+   "speaker": "",
+   "jp": "　Ｒ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0484",
+   "addr": "0x0484",
+   "ref": "0x048e",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:04a8",
+   "addr": "0x04a8",
+   "ref": "0x04b2",
+   "box": "textout",
+   "speaker": "",
+   "jp": "　Ｇ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:04de",
+   "addr": "0x04de",
+   "ref": "0x04e8",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0502",
+   "addr": "0x0502",
+   "ref": "0x050c",
+   "box": "textout",
+   "speaker": "",
+   "jp": "　Ｂ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0538",
+   "addr": "0x0538",
+   "ref": "0x0542",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:055c",
+   "addr": "0x055c",
+   "ref": "0x0566",
+   "box": "textout",
+   "speaker": "",
+   "jp": "速度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0592",
+   "addr": "0x0592",
+   "ref": "0x059c",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:05b6",
+   "addr": "0x05b6",
+   "ref": "0x05c0",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｒフ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:05ec",
+   "addr": "0x05ec",
+   "ref": "0x05f6",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0610",
+   "addr": "0x0610",
+   "ref": "0x061a",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｇフ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0646",
+   "addr": "0x0646",
+   "ref": "0x0650",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:066a",
+   "addr": "0x066a",
+   "ref": "0x0674",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｂフ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:06a0",
+   "addr": "0x06a0",
+   "ref": "0x06aa",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0706",
+   "addr": "0x0706",
+   "ref": "0x0710",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:076b",
+   "addr": "0x076b",
+   "ref": "0x0775",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:07d0",
+   "addr": "0x07d0",
+   "ref": "0x07da",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0835",
+   "addr": "0x0835",
+   "ref": "0x083f",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:089b",
+   "addr": "0x089b",
+   "ref": "0x08a5",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0901",
+   "addr": "0x0901",
+   "ref": "0x090b",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0967",
+   "addr": "0x0967",
+   "ref": "0x0971",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p16,9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:09cd",
+   "addr": "0x09cd",
+   "ref": "0x09d7",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p1,12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:09f1",
+   "addr": "0x09f1",
+   "ref": "0x0a1b",
+   "box": "textout",
+   "speaker": "",
+   "jp": "基本色設定後は色更新実行をしてください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "CSRTST:0a96",
+   "addr": "0x0a96",
+   "ref": "0x0a9e",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0b2f",
+   "addr": "0x0b2f",
+   "ref": "0x0b37",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0e55",
+   "addr": "0x0e55",
+   "ref": "0x0e5d",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0ee3",
+   "addr": "0x0ee3",
+   "ref": "0x0eeb",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "CSRTST:0f71",
+   "addr": "0x0f71",
+   "ref": "0x0f79",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

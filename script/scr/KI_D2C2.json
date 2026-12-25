@@ -1,0 +1,945 @@
+{
+ "file": "KI_D2C2._SP",
+ "entries": [
+  {
+   "id": "KI_D2C2:0000",
+   "addr": "0x0000",
+   "ref": "0x0008",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kit4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:00be",
+   "addr": "0x00be",
+   "ref": "0x00c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:00ce",
+   "addr": "0x00ce",
+   "ref": "0x00db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02215",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:00e3",
+   "addr": "0x00e3",
+   "ref": "0x00f9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "あの……もう少し、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0101",
+   "addr": "0x0101",
+   "ref": "0x0127",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "一緒に歩いていてもいいですか……？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0141",
+   "addr": "0x0141",
+   "ref": "0x0146",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0177",
+   "addr": "0x0177",
+   "ref": "0x017f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:01c7",
+   "addr": "0x01c7",
+   "ref": "0x01cf",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:01d7",
+   "addr": "0x01d7",
+   "ref": "0x01e4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02216",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:01ec",
+   "addr": "0x01ec",
+   "ref": "0x0212",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "えっと……勇気を出して、聞きます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:021a",
+   "addr": "0x021a",
+   "ref": "0x022a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……あの……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0246",
+   "addr": "0x0246",
+   "ref": "0x0252",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:025d",
+   "addr": "0x025d",
+   "ref": "0x0285",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私のこと……どう、思ってますか……？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:02bc",
+   "addr": "0x02bc",
+   "ref": "0x02d6",
+   "box": "select",
+   "speaker": "",
+   "jp": "佳澄ちゃん、大好きだよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:02de",
+   "addr": "0x02de",
+   "ref": "0x02f4",
+   "box": "select",
+   "speaker": "",
+   "jp": "妹みたいに大事だよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:02fc",
+   "addr": "0x02fc",
+   "ref": "0x0316",
+   "box": "select",
+   "speaker": "",
+   "jp": "友だちだと思ってるけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:03ee",
+   "addr": "0x03ee",
+   "ref": "0x03f2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:03fa",
+   "addr": "0x03fa",
+   "ref": "0x0420",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……佳澄ちゃんのこと、大好きだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:043a",
+   "addr": "0x043a",
+   "ref": "0x043f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0487",
+   "addr": "0x0487",
+   "ref": "0x048f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0497",
+   "addr": "0x0497",
+   "ref": "0x04a4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02217",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:04ac",
+   "addr": "0x04ac",
+   "ref": "0x04d2",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "え……あ、あの、うれしいです……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:04da",
+   "addr": "0x04da",
+   "ref": "0x0500",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私、私も、あなたのことが好きです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0508",
+   "addr": "0x0508",
+   "ref": "0x051c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "大好きです……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:054d",
+   "addr": "0x054d",
+   "ref": "0x0552",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0583",
+   "addr": "0x0583",
+   "ref": "0x058b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0593",
+   "addr": "0x0593",
+   "ref": "0x05a0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02218",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:05a8",
+   "addr": "0x05a8",
+   "ref": "0x05ce",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私、自分に全然自信がなかった……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:05d6",
+   "addr": "0x05d6",
+   "ref": "0x05e0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:05fc",
+   "addr": "0x05fc",
+   "ref": "0x0614",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんと一緒にいると、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:061f",
+   "addr": "0x061f",
+   "ref": "0x0647",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "すごく自信と勇気がわいてくるんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0667",
+   "addr": "0x0667",
+   "ref": "0x066c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:069d",
+   "addr": "0x069d",
+   "ref": "0x06a5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:06ad",
+   "addr": "0x06ad",
+   "ref": "0x06ba",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02219",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06e8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "これからも、一緒にいてくださいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:06f0",
+   "addr": "0x06f0",
+   "ref": "0x0718",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……今日は、そろそろ帰りましょうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0720",
+   "addr": "0x0720",
+   "ref": "0x0746",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "また……誘って、くれますよ……ね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0760",
+   "addr": "0x0760",
+   "ref": "0x0765",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:07c4",
+   "addr": "0x07c4",
+   "ref": "0x07cc",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0881",
+   "addr": "0x0881",
+   "ref": "0x0885",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:088d",
+   "addr": "0x088d",
+   "ref": "0x08b1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "妹みたいにかわいくて、大事だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:08cb",
+   "addr": "0x08cb",
+   "ref": "0x08d0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0918",
+   "addr": "0x0918",
+   "ref": "0x0920",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0928",
+   "addr": "0x0928",
+   "ref": "0x0935",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02220",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:093d",
+   "addr": "0x093d",
+   "ref": "0x0951",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "そう……ですか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0959",
+   "addr": "0x0959",
+   "ref": "0x0981",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でも、うれしいです……。妹みたいでも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0989",
+   "addr": "0x0989",
+   "ref": "0x09ab",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "大事に思ってもらえるなら……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:09c5",
+   "addr": "0x09c5",
+   "ref": "0x09ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:09fb",
+   "addr": "0x09fb",
+   "ref": "0x0a03",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0a0b",
+   "addr": "0x0a0b",
+   "ref": "0x0a18",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02221",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0a20",
+   "addr": "0x0a20",
+   "ref": "0x0a44",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私、自分に全然自信がなくて、でも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0a5f",
+   "addr": "0x0a5f",
+   "ref": "0x0a79",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんが見守ってくれれば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0a84",
+   "addr": "0x0a84",
+   "ref": "0x0aaa",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私もがんばれそうな気がするんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0aca",
+   "addr": "0x0aca",
+   "ref": "0x0acf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0b00",
+   "addr": "0x0b00",
+   "ref": "0x0b08",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0b10",
+   "addr": "0x0b10",
+   "ref": "0x0b1d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02222",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0b25",
+   "addr": "0x0b25",
+   "ref": "0x0b2d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0b49",
+   "addr": "0x0b49",
+   "ref": "0x0b59",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0b64",
+   "addr": "0x0b64",
+   "ref": "0x0b86",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "大好きです……。いつか、妹から",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0b8e",
+   "addr": "0x0b8e",
+   "ref": "0x0bb2",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "恋人に昇格できたらいいのに……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0bd2",
+   "addr": "0x0bd2",
+   "ref": "0x0bd7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0c08",
+   "addr": "0x0c08",
+   "ref": "0x0c10",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0c18",
+   "addr": "0x0c18",
+   "ref": "0x0c25",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02223",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0c2d",
+   "addr": "0x0c2d",
+   "ref": "0x0c55",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "これからも、一緒にいてください……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0c5d",
+   "addr": "0x0c5d",
+   "ref": "0x0c81",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……今日はもう、帰りましょうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0c89",
+   "addr": "0x0c89",
+   "ref": "0x0ca9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "また、誘ってください……ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0cc3",
+   "addr": "0x0cc3",
+   "ref": "0x0cc8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0d27",
+   "addr": "0x0d27",
+   "ref": "0x0d2f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0de4",
+   "addr": "0x0de4",
+   "ref": "0x0de8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0df0",
+   "addr": "0x0df0",
+   "ref": "0x0e16",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "別に、いい友だちだと思ってるけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0e30",
+   "addr": "0x0e30",
+   "ref": "0x0e35",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0ec8",
+   "addr": "0x0ec8",
+   "ref": "0x0ed0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0ed8",
+   "addr": "0x0ed8",
+   "ref": "0x0ee5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02224",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0eed",
+   "addr": "0x0eed",
+   "ref": "0x0f01",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "そう……ですか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0f1b",
+   "addr": "0x0f1b",
+   "ref": "0x0f20",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0f9c",
+   "addr": "0x0f9c",
+   "ref": "0x0fa4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0fac",
+   "addr": "0x0fac",
+   "ref": "0x0fb9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02225",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:0fc1",
+   "addr": "0x0fc1",
+   "ref": "0x0fd1",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でも……私、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:0fed",
+   "addr": "0x0fed",
+   "ref": "0x0ff7",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1002",
+   "addr": "0x1002",
+   "ref": "0x1020",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "勇気をもらってるから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1028",
+   "addr": "0x1028",
+   "ref": "0x1050",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "臆病な私の自信のもとなんですよ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1070",
+   "addr": "0x1070",
+   "ref": "0x1075",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:10f1",
+   "addr": "0x10f1",
+   "ref": "0x10f9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1101",
+   "addr": "0x1101",
+   "ref": "0x110e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02226",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:1116",
+   "addr": "0x1116",
+   "ref": "0x113c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ほんとうは、友だちじゃなくて……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1144",
+   "addr": "0x1144",
+   "ref": "0x116a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……あ、いいえ、なんでもないです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1184",
+   "addr": "0x1184",
+   "ref": "0x1189",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:1205",
+   "addr": "0x1205",
+   "ref": "0x120d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1215",
+   "addr": "0x1215",
+   "ref": "0x1222",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02227",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:122a",
+   "addr": "0x122a",
+   "ref": "0x1244",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "そろそろ帰りましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:124c",
+   "addr": "0x124c",
+   "ref": "0x126e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "今日はありがとうございました。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:1276",
+   "addr": "0x1276",
+   "ref": "0x1298",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "またきっと、誘ってくださいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_D2C2:12b2",
+   "addr": "0x12b2",
+   "ref": "0x12b7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_D2C2:1316",
+   "addr": "0x1316",
+   "ref": "0x131e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

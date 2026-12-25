@@ -1,0 +1,505 @@
+{
+ "file": "YM_PWB3._SP",
+ "entries": [
+  {
+   "id": "YM_PWB3:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syac",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0198",
+   "addr": "0x0198",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日はホワイトデーだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:01be",
+   "addr": "0x01be",
+   "ref": "0x01dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、帰りに志津香さんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:01e4",
+   "addr": "0x01e4",
+   "ref": "0x0200",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　プレゼントを渡そう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:021a",
+   "addr": "0x021a",
+   "ref": "0x021f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0250",
+   "addr": "0x0250",
+   "ref": "0x0258",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:02a0",
+   "addr": "0x02a0",
+   "ref": "0x02a4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:02ac",
+   "addr": "0x02ac",
+   "ref": "0x02d2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電子メールで志津香さんに連絡して",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:02da",
+   "addr": "0x02da",
+   "ref": "0x0300",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　おいたけど……来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:031a",
+   "addr": "0x031a",
+   "ref": "0x031f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:035c",
+   "addr": "0x035c",
+   "ref": "0x0364",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:03bb",
+   "addr": "0x03bb",
+   "ref": "0x03c3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:03cb",
+   "addr": "0x03cb",
+   "ref": "0x03d8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10346",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:03e0",
+   "addr": "0x03e0",
+   "ref": "0x0402",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "遅くなっちゃってごめんなさい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:040a",
+   "addr": "0x040a",
+   "ref": "0x0426",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "え……と、今日はなぁに？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0440",
+   "addr": "0x0440",
+   "ref": "0x0445",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:048d",
+   "addr": "0x048d",
+   "ref": "0x0491",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0499",
+   "addr": "0x0499",
+   "ref": "0x04bd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、今日はホワイトデーだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04df",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼントがあるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:04e7",
+   "addr": "0x04e7",
+   "ref": "0x0505",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、これ、受け取ってよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:051f",
+   "addr": "0x051f",
+   "ref": "0x0524",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:056c",
+   "addr": "0x056c",
+   "ref": "0x0574",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:057c",
+   "addr": "0x057c",
+   "ref": "0x0589",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10349",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0591",
+   "addr": "0x0591",
+   "ref": "0x05b5",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どうもありがとう。……あははっ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:05bd",
+   "addr": "0x05bd",
+   "ref": "0x05c9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なんだか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:05e5",
+   "addr": "0x05e5",
+   "ref": "0x05f3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンらしい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:05fe",
+   "addr": "0x05fe",
+   "ref": "0x061e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "プレゼントね。大切にするわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0655",
+   "addr": "0x0655",
+   "ref": "0x065a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:06a2",
+   "addr": "0x06a2",
+   "ref": "0x06a6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:06ae",
+   "addr": "0x06ae",
+   "ref": "0x06ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃあ、食事して帰ろう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:06e8",
+   "addr": "0x06e8",
+   "ref": "0x06ed",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0735",
+   "addr": "0x0735",
+   "ref": "0x073d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0745",
+   "addr": "0x0745",
+   "ref": "0x0752",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10350",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:075a",
+   "addr": "0x075a",
+   "ref": "0x077c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そうね。いいわ。行きましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0796",
+   "addr": "0x0796",
+   "ref": "0x079b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:07cc",
+   "addr": "0x07cc",
+   "ref": "0x07d4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0805",
+   "addr": "0x0805",
+   "ref": "0x080d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0864",
+   "addr": "0x0864",
+   "ref": "0x086c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0874",
+   "addr": "0x0874",
+   "ref": "0x0881",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10351",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0889",
+   "addr": "0x0889",
+   "ref": "0x08a9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ごちそうさま。楽しかったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:08b1",
+   "addr": "0x08b1",
+   "ref": "0x08d9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なんだか気をつかわせちゃったみたい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:08e1",
+   "addr": "0x08e1",
+   "ref": "0x08f7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どうもありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0911",
+   "addr": "0x0911",
+   "ref": "0x0916",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0947",
+   "addr": "0x0947",
+   "ref": "0x094f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0980",
+   "addr": "0x0980",
+   "ref": "0x0988",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:09df",
+   "addr": "0x09df",
+   "ref": "0x09e7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:09ef",
+   "addr": "0x09ef",
+   "ref": "0x09fc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10352",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_PWB3:0a04",
+   "addr": "0x0a04",
+   "ref": "0x0a24",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それじゃあ、おやすみなさい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_PWB3:0a3e",
+   "addr": "0x0a3e",
+   "ref": "0x0a43",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

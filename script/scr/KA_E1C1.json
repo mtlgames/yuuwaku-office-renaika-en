@@ -1,0 +1,925 @@
+{
+ "file": "KA_E1C1._SP",
+ "entries": [
+  {
+   "id": "KA_E1C1:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08189",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:026f",
+   "addr": "0x026f",
+   "ref": "0x0291",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……１度白無垢を着てみたいって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0299",
+   "addr": "0x0299",
+   "ref": "0x02c1",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "思ってたけど、想像したよりチャンスが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:02c9",
+   "addr": "0x02c9",
+   "ref": "0x02d9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "早かったな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:02f3",
+   "addr": "0x02f3",
+   "ref": "0x02f8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0329",
+   "addr": "0x0329",
+   "ref": "0x0331",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0371",
+   "addr": "0x0371",
+   "ref": "0x0379",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0381",
+   "addr": "0x0381",
+   "ref": "0x038e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08190",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:03a9",
+   "addr": "0x03a9",
+   "ref": "0x03c3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンから連絡もらって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:03ce",
+   "addr": "0x03ce",
+   "ref": "0x03f2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あれはさすがにびっくりするよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:03fa",
+   "addr": "0x03fa",
+   "ref": "0x041a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "何を言ってるのかと思ったよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:043a",
+   "addr": "0x043a",
+   "ref": "0x043f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0470",
+   "addr": "0x0470",
+   "ref": "0x0478",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:04a9",
+   "addr": "0x04a9",
+   "ref": "0x04b1",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0508",
+   "addr": "0x0508",
+   "ref": "0x0510",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0518",
+   "addr": "0x0518",
+   "ref": "0x0525",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08191",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:052d",
+   "addr": "0x052d",
+   "ref": "0x0553",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "とんだハプニングでこうなったけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:055b",
+   "addr": "0x055b",
+   "ref": "0x0581",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "プロジェクトは絶対成功させないと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0589",
+   "addr": "0x0589",
+   "ref": "0x05ab",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "私は、まして広報部員なんだし。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:05c5",
+   "addr": "0x05c5",
+   "ref": "0x05ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0612",
+   "addr": "0x0612",
+   "ref": "0x061b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_n3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0644",
+   "addr": "0x0644",
+   "ref": "0x064c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:06ab",
+   "addr": "0x06ab",
+   "ref": "0x06b3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:06bb",
+   "addr": "0x06bb",
+   "ref": "0x06c8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08192",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:06d0",
+   "addr": "0x06d0",
+   "ref": "0x06ee",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "さて、イベントも山場だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:06f6",
+   "addr": "0x06f6",
+   "ref": "0x0718",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "笑って笑って、笑顔を絶やしちゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0720",
+   "addr": "0x0720",
+   "ref": "0x0732",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "だめだからね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:074c",
+   "addr": "0x074c",
+   "ref": "0x0751",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:07b0",
+   "addr": "0x07b0",
+   "ref": "0x07b9",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0801",
+   "addr": "0x0801",
+   "ref": "0x0805",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:080d",
+   "addr": "0x080d",
+   "ref": "0x0819",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0821",
+   "addr": "0x0821",
+   "ref": "0x0841",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:085b",
+   "addr": "0x085b",
+   "ref": "0x0860",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0891",
+   "addr": "0x0891",
+   "ref": "0x0899",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:091b",
+   "addr": "0x091b",
+   "ref": "0x0923",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:092b",
+   "addr": "0x092b",
+   "ref": "0x0938",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08193",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0940",
+   "addr": "0x0940",
+   "ref": "0x0954",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "へー、懐かしい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0970",
+   "addr": "0x0970",
+   "ref": "0x097a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0985",
+   "addr": "0x0985",
+   "ref": "0x09ad",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "勤めてたプロジェクト推進部じゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:09cb",
+   "addr": "0x09cb",
+   "ref": "0x09d0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0a01",
+   "addr": "0x0a01",
+   "ref": "0x0a09",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0a11",
+   "addr": "0x0a11",
+   "ref": "0x0a1e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08195",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0a26",
+   "addr": "0x0a26",
+   "ref": "0x0a4e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "３年前、ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0a56",
+   "addr": "0x0a56",
+   "ref": "0x0a68",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "成功して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0a82",
+   "addr": "0x0a82",
+   "ref": "0x0a87",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0ab8",
+   "addr": "0x0ab8",
+   "ref": "0x0ac0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0ac8",
+   "addr": "0x0ac8",
+   "ref": "0x0ad5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08199",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0af0",
+   "addr": "0x0af0",
+   "ref": "0x0afc",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0b07",
+   "addr": "0x0b07",
+   "ref": "0x0b25",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "今は出世して主任昇格だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0b43",
+   "addr": "0x0b43",
+   "ref": "0x0b48",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0b79",
+   "addr": "0x0b79",
+   "ref": "0x0b81",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0b89",
+   "addr": "0x0b89",
+   "ref": "0x0b96",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08204",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0b9e",
+   "addr": "0x0b9e",
+   "ref": "0x0bc4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "私たち、いい友だちだったけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0bde",
+   "addr": "0x0bde",
+   "ref": "0x0be3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0c14",
+   "addr": "0x0c14",
+   "ref": "0x0c1c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0c24",
+   "addr": "0x0c24",
+   "ref": "0x0c31",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08210",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0c39",
+   "addr": "0x0c39",
+   "ref": "0x0c49",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "これからは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0c51",
+   "addr": "0x0c51",
+   "ref": "0x0c6b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "上司と部下なんだよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0c85",
+   "addr": "0x0c85",
+   "ref": "0x0c8a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0cbb",
+   "addr": "0x0cbb",
+   "ref": "0x0cc3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0ccb",
+   "addr": "0x0ccb",
+   "ref": "0x0cd8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08230",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0cf3",
+   "addr": "0x0cf3",
+   "ref": "0x0d0d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンのユニークな考えが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0d18",
+   "addr": "0x0d18",
+   "ref": "0x0d3e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "絶対この仕事に有利だと思ってたけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0d46",
+   "addr": "0x0d46",
+   "ref": "0x0d62",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "やっぱりここまで来たか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0d82",
+   "addr": "0x0d82",
+   "ref": "0x0d87",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0db8",
+   "addr": "0x0db8",
+   "ref": "0x0dc0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0dc8",
+   "addr": "0x0dc8",
+   "ref": "0x0dd5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08231",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0ddd",
+   "addr": "0x0ddd",
+   "ref": "0x0dff",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "仕事は仕事、年齢も関係ないし、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0e07",
+   "addr": "0x0e07",
+   "ref": "0x0e2f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "きちんと上司として立てますよ。はい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0e49",
+   "addr": "0x0e49",
+   "ref": "0x0e4e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0e7f",
+   "addr": "0x0e7f",
+   "ref": "0x0e87",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0e8f",
+   "addr": "0x0e8f",
+   "ref": "0x0e9c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08232",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0ea4",
+   "addr": "0x0ea4",
+   "ref": "0x0ec8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "私も負けてられないからな、たぶん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0ed0",
+   "addr": "0x0ed0",
+   "ref": "0x0eea",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "もうちょっとがんばれば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0ef2",
+   "addr": "0x0ef2",
+   "ref": "0x0f0e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "昇格はできそうだし……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0f28",
+   "addr": "0x0f28",
+   "ref": "0x0f2d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0f5e",
+   "addr": "0x0f5e",
+   "ref": "0x0f66",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0f6e",
+   "addr": "0x0f6e",
+   "ref": "0x0f7b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08233",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:0f83",
+   "addr": "0x0f83",
+   "ref": "0x0fab",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "仕事もプライベートも、わりと理想的な",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0fb3",
+   "addr": "0x0fb3",
+   "ref": "0x0fc9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "関係じゃないかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:0fd1",
+   "addr": "0x0fd1",
+   "ref": "0x0ff5",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、いろいろお互いがんばろっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_E1C1:100f",
+   "addr": "0x100f",
+   "ref": "0x1014",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_E1C1:105c",
+   "addr": "0x105c",
+   "ref": "0x1065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

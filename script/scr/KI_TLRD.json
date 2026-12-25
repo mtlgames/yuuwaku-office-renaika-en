@@ -1,0 +1,105 @@
+{
+ "file": "KI_TLRD._SP",
+ "entries": [
+  {
+   "id": "KI_TLRD:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLRD:0023",
+   "addr": "0x0023",
+   "ref": "0x0043",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度、休みに旅行に行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLRD:005d",
+   "addr": "0x005d",
+   "ref": "0x0062",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLRD:00aa",
+   "addr": "0x00aa",
+   "ref": "0x00b2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLRD:00ba",
+   "addr": "0x00ba",
+   "ref": "0x00c7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02845",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLRD:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00f3",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "「すいません、もう予定がつまって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLRD:00fb",
+   "addr": "0x00fb",
+   "ref": "0x011b",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　いるので……。じゃあ、失礼",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLRD:0123",
+   "addr": "0x0123",
+   "ref": "0x0141",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　します。おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLRD:015b",
+   "addr": "0x015b",
+   "ref": "0x0160",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLRD:017a",
+   "addr": "0x017a",
+   "ref": "0x0184",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

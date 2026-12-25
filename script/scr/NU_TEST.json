@@ -1,0 +1,2285 @@
+{
+ "file": "NU_TEST._SP",
+ "entries": [
+  {
+   "id": "NU_TEST:003e",
+   "addr": "0x003e",
+   "ref": "0x0046",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:006c",
+   "addr": "0x006c",
+   "ref": "0x0074",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0089",
+   "addr": "0x0089",
+   "ref": "0x0091",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:00a6",
+   "addr": "0x00a6",
+   "ref": "0x00ae",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "HS_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:00c3",
+   "addr": "0x00c3",
+   "ref": "0x00cc",
+   "box": "svar:upsifukuhou",
+   "speaker": "",
+   "jp": "hs_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:00e1",
+   "addr": "0x00e1",
+   "ref": "0x00ea",
+   "box": "svar:upsifukuhou",
+   "speaker": "",
+   "jp": "hs_n1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:00ff",
+   "addr": "0x00ff",
+   "ref": "0x0108",
+   "box": "svar:sifukuhou",
+   "speaker": "",
+   "jp": "hs_n2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:018b",
+   "addr": "0x018b",
+   "ref": "0x0195",
+   "box": "svar:nickname",
+   "speaker": "",
+   "jp": "がっぷ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0255",
+   "addr": "0x0255",
+   "ref": "0x025d",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "自宅",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:02c2",
+   "addr": "0x02c2",
+   "ref": "0x02c6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:02ce",
+   "addr": "0x02ce",
+   "ref": "0x02f0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "まず、朝の自宅。これからデート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:030a",
+   "addr": "0x030a",
+   "ref": "0x030f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0340",
+   "addr": "0x0340",
+   "ref": "0x0348",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0385",
+   "addr": "0x0385",
+   "ref": "0x039c",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "デートの[n]待合せ場所",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0418",
+   "addr": "0x0418",
+   "ref": "0x0432",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "待ち合わせ場所に行って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:046f",
+   "addr": "0x046f",
+   "ref": "0x047d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "かぶとがに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0485",
+   "addr": "0x0485",
+   "ref": "0x049b",
+   "box": "dialogue",
+   "speaker": "かぶとがに",
+   "jp": "わたしがほーしょー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:04a3",
+   "addr": "0x04a3",
+   "ref": "0x04b9",
+   "box": "dialogue",
+   "speaker": "かぶとがに",
+   "jp": "なんかもんくある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:04d3",
+   "addr": "0x04d3",
+   "ref": "0x04dd",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "kouka1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:04f7",
+   "addr": "0x04f7",
+   "ref": "0x04fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:052d",
+   "addr": "0x052d",
+   "ref": "0x0535",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sea1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:055b",
+   "addr": "0x055b",
+   "ref": "0x056e",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "デート先[n]その１",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:05cf",
+   "addr": "0x05cf",
+   "ref": "0x05e5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "デート場所に行って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:05ff",
+   "addr": "0x05ff",
+   "ref": "0x0604",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:064c",
+   "addr": "0x064c",
+   "ref": "0x0654",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sea2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:067a",
+   "addr": "0x067a",
+   "ref": "0x068d",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "デート先[n]その２",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0720",
+   "addr": "0x0720",
+   "ref": "0x0734",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "次の場所に移って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:074e",
+   "addr": "0x074e",
+   "ref": "0x0753",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:07f3",
+   "addr": "0x07f3",
+   "ref": "0x07fb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kou1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0894",
+   "addr": "0x0894",
+   "ref": "0x089c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:08a4",
+   "addr": "0x08a4",
+   "ref": "0x08b1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14167",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:08b9",
+   "addr": "0x08b9",
+   "ref": "0x08d7",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今日はゆっくりしたいわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:08df",
+   "addr": "0x08df",
+   "ref": "0x08eb",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私のこと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0907",
+   "addr": "0x0907",
+   "ref": "0x0913",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:091e",
+   "addr": "0x091e",
+   "ref": "0x0940",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もっともっと知ってほしいのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:09f2",
+   "addr": "0x09f2",
+   "ref": "0x09fa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0a02",
+   "addr": "0x0a02",
+   "ref": "0x0a0f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14742",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0a2a",
+   "addr": "0x0a2a",
+   "ref": "0x0a38",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンには、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0a43",
+   "addr": "0x0a43",
+   "ref": "0x0a61",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "なにか苦手なモノってある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0b68",
+   "addr": "0x0b68",
+   "ref": "0x0b70",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0b78",
+   "addr": "0x0b78",
+   "ref": "0x0b85",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14743",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0b8d",
+   "addr": "0x0b8d",
+   "ref": "0x0b9f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうね、例えば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0ba7",
+   "addr": "0x0ba7",
+   "ref": "0x0bc3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ホラー映画とかって好き？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0cba",
+   "addr": "0x0cba",
+   "ref": "0x0cc2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0cca",
+   "addr": "0x0cca",
+   "ref": "0x0cd7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14744",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0cdf",
+   "addr": "0x0cdf",
+   "ref": "0x0cef",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうなんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0cf7",
+   "addr": "0x0cf7",
+   "ref": "0x0d0b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私も好きだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0d13",
+   "addr": "0x0d13",
+   "ref": "0x0d3b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ホラーだけじゃなくてなんでも好きね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0d55",
+   "addr": "0x0d55",
+   "ref": "0x0d5a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0dd4",
+   "addr": "0x0dd4",
+   "ref": "0x0ddc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0de4",
+   "addr": "0x0de4",
+   "ref": "0x0df1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14745",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0df9",
+   "addr": "0x0df9",
+   "ref": "0x0e0b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "音楽の好みは？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0e13",
+   "addr": "0x0e13",
+   "ref": "0x0e39",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そう……私は最近ジャズに凝ってるの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0e41",
+   "addr": "0x0e41",
+   "ref": "0x0e69",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ジャズっていいわよね。あなたはどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0f8b",
+   "addr": "0x0f8b",
+   "ref": "0x0f93",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0f9b",
+   "addr": "0x0f9b",
+   "ref": "0x0fa8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14746",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:0fb0",
+   "addr": "0x0fb0",
+   "ref": "0x0fca",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "よかった。最近ジャズを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0fd2",
+   "addr": "0x0fd2",
+   "ref": "0x0ff0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "聞く人って少ないみたいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:0ff8",
+   "addr": "0x0ff8",
+   "ref": "0x1020",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "スクールは？どこかに通ったことある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:113a",
+   "addr": "0x113a",
+   "ref": "0x1142",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:114a",
+   "addr": "0x114a",
+   "ref": "0x1157",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14747",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:115f",
+   "addr": "0x115f",
+   "ref": "0x1179",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "なにをやってたのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1181",
+   "addr": "0x1181",
+   "ref": "0x11a3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "英会話かなんかやってたりして。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:129a",
+   "addr": "0x129a",
+   "ref": "0x12a2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:12aa",
+   "addr": "0x12aa",
+   "ref": "0x12b7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14748",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:12bf",
+   "addr": "0x12bf",
+   "ref": "0x12d3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ほんと？ふふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:12db",
+   "addr": "0x12db",
+   "ref": "0x12f7",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ちょっと似合わないかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:12ff",
+   "addr": "0x12ff",
+   "ref": "0x131b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私はずっと通ってたのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1335",
+   "addr": "0x1335",
+   "ref": "0x133a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1400",
+   "addr": "0x1400",
+   "ref": "0x1408",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1410",
+   "addr": "0x1410",
+   "ref": "0x141d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14749",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1425",
+   "addr": "0x1425",
+   "ref": "0x144d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "学校で教わる英語って役立たずだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1455",
+   "addr": "0x1455",
+   "ref": "0x1471",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "スクールは実践教育だから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1479",
+   "addr": "0x1479",
+   "ref": "0x14a1",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "実際に海外に行って、役に立つわよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:14bb",
+   "addr": "0x14bb",
+   "ref": "0x14c0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:153a",
+   "addr": "0x153a",
+   "ref": "0x1542",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:154a",
+   "addr": "0x154a",
+   "ref": "0x1557",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14750",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:155f",
+   "addr": "0x155f",
+   "ref": "0x157b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今度、海外出張があったら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1583",
+   "addr": "0x1583",
+   "ref": "0x15a3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "一緒に行ってもらおうかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:15ab",
+   "addr": "0x15ab",
+   "ref": "0x15c1",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ふふふ、楽しみね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:15db",
+   "addr": "0x15db",
+   "ref": "0x15e0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1628",
+   "addr": "0x1628",
+   "ref": "0x1644",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "らぶらぶでやっちゃう状態",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:16f4",
+   "addr": "0x16f4",
+   "ref": "0x16ff",
+   "box": "resource:chain",
+   "speaker": "",
+   "jp": "ho_d3a2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:171e",
+   "addr": "0x171e",
+   "ref": "0x1729",
+   "box": "resource:chain",
+   "speaker": "",
+   "jp": "ho_d3a3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1748",
+   "addr": "0x1748",
+   "ref": "0x1753",
+   "box": "resource:chain",
+   "speaker": "",
+   "jp": "ho_d3a1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:17c0",
+   "addr": "0x17c0",
+   "ref": "0x17c8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:17d0",
+   "addr": "0x17d0",
+   "ref": "0x17dd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14751",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:17e5",
+   "addr": "0x17e5",
+   "ref": "0x17ff",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "苦手なモノがないなんて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1807",
+   "addr": "0x1807",
+   "ref": "0x181b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "うらやましいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1823",
+   "addr": "0x1823",
+   "ref": "0x183d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私はいろいろあるわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1857",
+   "addr": "0x1857",
+   "ref": "0x185c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:18f9",
+   "addr": "0x18f9",
+   "ref": "0x1901",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1909",
+   "addr": "0x1909",
+   "ref": "0x1916",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14752",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:191e",
+   "addr": "0x191e",
+   "ref": "0x1934",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "特に、仕事のことで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:193c",
+   "addr": "0x193c",
+   "ref": "0x1960",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "頑固なオヤジなんてとっても苦手。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1968",
+   "addr": "0x1968",
+   "ref": "0x198c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あ、でもこれって誰でもかな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:19a6",
+   "addr": "0x19a6",
+   "ref": "0x19ab",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1a4b",
+   "addr": "0x1a4b",
+   "ref": "0x1a53",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1a5b",
+   "addr": "0x1a5b",
+   "ref": "0x1a68",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14753",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1a70",
+   "addr": "0x1a70",
+   "ref": "0x1a84",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "映画なんか見る？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1b7b",
+   "addr": "0x1b7b",
+   "ref": "0x1b83",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1b8b",
+   "addr": "0x1b8b",
+   "ref": "0x1b98",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14754",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1ba0",
+   "addr": "0x1ba0",
+   "ref": "0x1bb6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そう、どんな映画？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1bbe",
+   "addr": "0x1bbe",
+   "ref": "0x1bd6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "アクションものかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1ccd",
+   "addr": "0x1ccd",
+   "ref": "0x1cd5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1cdd",
+   "addr": "0x1cdd",
+   "ref": "0x1cea",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14755",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1cf2",
+   "addr": "0x1cf2",
+   "ref": "0x1d14",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私もアクション映画って大好き。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1d2e",
+   "addr": "0x1d2e",
+   "ref": "0x1d33",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1dd8",
+   "addr": "0x1dd8",
+   "ref": "0x1de0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1de8",
+   "addr": "0x1de8",
+   "ref": "0x1df5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14756",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1e10",
+   "addr": "0x1e10",
+   "ref": "0x1e2c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンはタイプが違うかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1e37",
+   "addr": "0x1e37",
+   "ref": "0x1e59",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……じゃ、音楽の好みを教えて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1e61",
+   "addr": "0x1e61",
+   "ref": "0x1e77",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ロックなんか好き？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1f97",
+   "addr": "0x1f97",
+   "ref": "0x1f9f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1fa7",
+   "addr": "0x1fa7",
+   "ref": "0x1fb4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14757",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:1fbc",
+   "addr": "0x1fbc",
+   "ref": "0x1fda",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私も割とよく聞くわ。でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:1fe2",
+   "addr": "0x1fe2",
+   "ref": "0x2006",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "最近ちょっとジャズに凝ってるの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:200e",
+   "addr": "0x200e",
+   "ref": "0x2030",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ジャズって、とってもすてきよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:204a",
+   "addr": "0x204a",
+   "ref": "0x204f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:20c9",
+   "addr": "0x20c9",
+   "ref": "0x20d1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:20d9",
+   "addr": "0x20d9",
+   "ref": "0x20e6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14758",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2101",
+   "addr": "0x2101",
+   "ref": "0x2111",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンはどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:211c",
+   "addr": "0x211c",
+   "ref": "0x2130",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "聞いたことある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2230",
+   "addr": "0x2230",
+   "ref": "0x2238",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2240",
+   "addr": "0x2240",
+   "ref": "0x224d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14759",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2255",
+   "addr": "0x2255",
+   "ref": "0x226f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "わあ、うらやましいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2277",
+   "addr": "0x2277",
+   "ref": "0x229b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私なんて、苦手なものばっかりよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:22a3",
+   "addr": "0x22a3",
+   "ref": "0x22c5",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……ねえ、ホラー映画って好き？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:23e4",
+   "addr": "0x23e4",
+   "ref": "0x23ec",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:23f4",
+   "addr": "0x23f4",
+   "ref": "0x2401",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14760",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2409",
+   "addr": "0x2409",
+   "ref": "0x241f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "わからないか……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2427",
+   "addr": "0x2427",
+   "ref": "0x243f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私は割と好きなのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2447",
+   "addr": "0x2447",
+   "ref": "0x245b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "よく見に行くわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2475",
+   "addr": "0x2475",
+   "ref": "0x247a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2517",
+   "addr": "0x2517",
+   "ref": "0x251f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2527",
+   "addr": "0x2527",
+   "ref": "0x2534",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14761",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:253c",
+   "addr": "0x253c",
+   "ref": "0x255a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、音楽の好みを聞くわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2562",
+   "addr": "0x2562",
+   "ref": "0x2588",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私、最近ジャズに凝ってるんだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:25a3",
+   "addr": "0x25a3",
+   "ref": "0x25b3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンはどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:26b8",
+   "addr": "0x26b8",
+   "ref": "0x26c0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:26c8",
+   "addr": "0x26c8",
+   "ref": "0x26d5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14762",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:26dd",
+   "addr": "0x26dd",
+   "ref": "0x26ef",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あら、残念ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2709",
+   "addr": "0x2709",
+   "ref": "0x270e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:27ab",
+   "addr": "0x27ab",
+   "ref": "0x27b3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:27bb",
+   "addr": "0x27bb",
+   "ref": "0x27c8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14763",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:27d0",
+   "addr": "0x27d0",
+   "ref": "0x27ee",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、音楽の好みを聞くわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:27f6",
+   "addr": "0x27f6",
+   "ref": "0x281c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私、最近ジャズに凝ってるんだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2837",
+   "addr": "0x2837",
+   "ref": "0x2847",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンはどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2947",
+   "addr": "0x2947",
+   "ref": "0x294f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2957",
+   "addr": "0x2957",
+   "ref": "0x2964",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14764",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:296c",
+   "addr": "0x296c",
+   "ref": "0x298a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……それじゃ、ロックかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2a81",
+   "addr": "0x2a81",
+   "ref": "0x2a89",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2a91",
+   "addr": "0x2a91",
+   "ref": "0x2a9e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14765",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2aa6",
+   "addr": "0x2aa6",
+   "ref": "0x2ab0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "へえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2ab8",
+   "addr": "0x2ab8",
+   "ref": "0x2adc",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私はロックはあまり聞かないわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2ae4",
+   "addr": "0x2ae4",
+   "ref": "0x2b0c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "スクールは？どこかに通ったことある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2c03",
+   "addr": "0x2c03",
+   "ref": "0x2c0b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2c13",
+   "addr": "0x2c13",
+   "ref": "0x2c20",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14766",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2c28",
+   "addr": "0x2c28",
+   "ref": "0x2c46",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "出世しろとは言わないけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2c4e",
+   "addr": "0x2c4e",
+   "ref": "0x2c72",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "何か他の人より優れていることって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2c7a",
+   "addr": "0x2c7a",
+   "ref": "0x2c9c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "身につけておいた方がいいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2cb6",
+   "addr": "0x2cb6",
+   "ref": "0x2cbb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2d3a",
+   "addr": "0x2d3a",
+   "ref": "0x2d42",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2d4a",
+   "addr": "0x2d4a",
+   "ref": "0x2d57",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14767",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2d5f",
+   "addr": "0x2d5f",
+   "ref": "0x2d7d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "会社では、そういう才能が、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2d85",
+   "addr": "0x2d85",
+   "ref": "0x2da9",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "けっこう幅を利かす時があるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2dc4",
+   "addr": "0x2dc4",
+   "ref": "0x2de0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンなら可能性があるわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2e03",
+   "addr": "0x2e03",
+   "ref": "0x2e08",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2eaa",
+   "addr": "0x2eaa",
+   "ref": "0x2eb2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2eba",
+   "addr": "0x2eba",
+   "ref": "0x2ec7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14768",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2ecf",
+   "addr": "0x2ecf",
+   "ref": "0x2ef1",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ウチの社でも海外出張がけっこう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2ef9",
+   "addr": "0x2ef9",
+   "ref": "0x2f1d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あるわ。英会話くらいできたほうが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2f25",
+   "addr": "0x2f25",
+   "ref": "0x2f39",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "いいんじゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:2f53",
+   "addr": "0x2f53",
+   "ref": "0x2f58",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:2ff5",
+   "addr": "0x2ff5",
+   "ref": "0x2ffd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3005",
+   "addr": "0x3005",
+   "ref": "0x3012",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14769",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:301a",
+   "addr": "0x301a",
+   "ref": "0x3042",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "学校で教わる英語って役立たずだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:304a",
+   "addr": "0x304a",
+   "ref": "0x3066",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "スクールは実践教育だから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:306e",
+   "addr": "0x306e",
+   "ref": "0x3096",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "実際に海外に行って、役に立つわよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:30b0",
+   "addr": "0x30b0",
+   "ref": "0x30b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3134",
+   "addr": "0x3134",
+   "ref": "0x313c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3144",
+   "addr": "0x3144",
+   "ref": "0x3151",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14770",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3159",
+   "addr": "0x3159",
+   "ref": "0x3179",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ちゃんと話せるようになったら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3181",
+   "addr": "0x3181",
+   "ref": "0x31a5",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "一緒に海外出張させてあげるわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:31bf",
+   "addr": "0x31bf",
+   "ref": "0x31c4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3261",
+   "addr": "0x3261",
+   "ref": "0x3269",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3271",
+   "addr": "0x3271",
+   "ref": "0x327e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14771",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3286",
+   "addr": "0x3286",
+   "ref": "0x32ae",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、もしかしてクラシックを聞くの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:33a5",
+   "addr": "0x33a5",
+   "ref": "0x33ad",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:33b5",
+   "addr": "0x33b5",
+   "ref": "0x33c2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14772",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:33ca",
+   "addr": "0x33ca",
+   "ref": "0x33d4",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "へえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:33dc",
+   "addr": "0x33dc",
+   "ref": "0x33fa",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……そうは見えないけどな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3402",
+   "addr": "0x3402",
+   "ref": "0x3428",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私は、最近ジャズが気に入ってるの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3442",
+   "addr": "0x3442",
+   "ref": "0x3447",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:34c1",
+   "addr": "0x34c1",
+   "ref": "0x34c9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:34d1",
+   "addr": "0x34d1",
+   "ref": "0x34de",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14773",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:34f9",
+   "addr": "0x34f9",
+   "ref": "0x3509",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンはどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3514",
+   "addr": "0x3514",
+   "ref": "0x3528",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "聞いたことある？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3628",
+   "addr": "0x3628",
+   "ref": "0x3630",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3638",
+   "addr": "0x3638",
+   "ref": "0x3645",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14774",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:364d",
+   "addr": "0x364d",
+   "ref": "0x3661",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうか、残念ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3669",
+   "addr": "0x3669",
+   "ref": "0x368f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、ほかの趣味のことを聞くわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3697",
+   "addr": "0x3697",
+   "ref": "0x36bf",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "どこか、スクールとかに通ったことは？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:37d9",
+   "addr": "0x37d9",
+   "ref": "0x37e1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:37e9",
+   "addr": "0x37e9",
+   "ref": "0x37f6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14775",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:37fe",
+   "addr": "0x37fe",
+   "ref": "0x381e",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、アクション映画はどう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3915",
+   "addr": "0x3915",
+   "ref": "0x391d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3925",
+   "addr": "0x3925",
+   "ref": "0x3932",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14776",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:393a",
+   "addr": "0x393a",
+   "ref": "0x3962",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私はアクション映画って、大好きなの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:396a",
+   "addr": "0x396a",
+   "ref": "0x398a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "アメリカ映画の派手なのって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3992",
+   "addr": "0x3992",
+   "ref": "0x39b0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "文句無しに楽しめるわよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:39ca",
+   "addr": "0x39ca",
+   "ref": "0x39cf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3a6f",
+   "addr": "0x3a6f",
+   "ref": "0x3a77",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3a7f",
+   "addr": "0x3a7f",
+   "ref": "0x3a8c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14777",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3a94",
+   "addr": "0x3a94",
+   "ref": "0x3ab6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……じゃ、音楽の好みを教えて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3abe",
+   "addr": "0x3abe",
+   "ref": "0x3ad4",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ロックなんか好き？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3cc6",
+   "addr": "0x3cc6",
+   "ref": "0x3cce",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3d67",
+   "addr": "0x3d67",
+   "ref": "0x3d6f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3d77",
+   "addr": "0x3d77",
+   "ref": "0x3d84",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14164",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3d8c",
+   "addr": "0x3d8c",
+   "ref": "0x3db2",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……もう帰る時間だわ。いつも誘って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3dba",
+   "addr": "0x3dba",
+   "ref": "0x3de0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "くれて、ありがとう。もっとゆっくり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3de8",
+   "addr": "0x3de8",
+   "ref": "0x3e04",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "会えるといいんだけど…。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3e1e",
+   "addr": "0x3e1e",
+   "ref": "0x3e23",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3eac",
+   "addr": "0x3eac",
+   "ref": "0x3eb4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "NU_TEST:3f1b",
+   "addr": "0x3f1b",
+   "ref": "0x3f23",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "自宅",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3f5a",
+   "addr": "0x3f5a",
+   "ref": "0x3f70",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "とりあえず自宅の夜",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3f8a",
+   "addr": "0x3f8a",
+   "ref": "0x3f94",
+   "box": "select",
+   "speaker": "",
+   "jp": "続ける",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "NU_TEST:3f9c",
+   "addr": "0x3f9c",
+   "ref": "0x3fa6",
+   "box": "select",
+   "speaker": "",
+   "jp": "終わる",
+   "en": "",
+   "status": ""
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "file": "AK_E1C3._SP",
+ "entries": [
+  {
+   "id": "AK_E1C3:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04226",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:026f",
+   "addr": "0x026f",
+   "ref": "0x028b",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "うひゃー、びっくりだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0293",
+   "addr": "0x0293",
+   "ref": "0x02b7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私、ほんとにウェディング・ドレス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:02bf",
+   "addr": "0x02bf",
+   "ref": "0x02d3",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "着てるんだ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:02ed",
+   "addr": "0x02ed",
+   "ref": "0x02f2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0323",
+   "addr": "0x0323",
+   "ref": "0x032b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:036b",
+   "addr": "0x036b",
+   "ref": "0x0373",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:037b",
+   "addr": "0x037b",
+   "ref": "0x0388",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04228",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0390",
+   "addr": "0x0390",
+   "ref": "0x03ae",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あの電話連絡は驚いたなっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:03b6",
+   "addr": "0x03b6",
+   "ref": "0x03d8",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……急にプロポーズするみたいな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:03e0",
+   "addr": "0x03e0",
+   "ref": "0x0400",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "言い方して、紛らわしいぞっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:041a",
+   "addr": "0x041a",
+   "ref": "0x041f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0450",
+   "addr": "0x0450",
+   "ref": "0x0458",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:04a0",
+   "addr": "0x04a0",
+   "ref": "0x04a8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:04b0",
+   "addr": "0x04b0",
+   "ref": "0x04bd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04229",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04e5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "このプロジェクト、どうしても",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:04ed",
+   "addr": "0x04ed",
+   "ref": "0x0509",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "成功させなくちゃだしね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0523",
+   "addr": "0x0523",
+   "ref": "0x0528",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0570",
+   "addr": "0x0570",
+   "ref": "0x0579",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_n3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:05a2",
+   "addr": "0x05a2",
+   "ref": "0x05aa",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0609",
+   "addr": "0x0609",
+   "ref": "0x0611",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0619",
+   "addr": "0x0619",
+   "ref": "0x0626",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04230",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:062e",
+   "addr": "0x062e",
+   "ref": "0x0654",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あなたはプロジェクト推進部だもん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:065c",
+   "addr": "0x065c",
+   "ref": "0x066c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "当然だよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0674",
+   "addr": "0x0674",
+   "ref": "0x0692",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私もがんばって協力するよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:06ac",
+   "addr": "0x06ac",
+   "ref": "0x06b1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:06e2",
+   "addr": "0x06e2",
+   "ref": "0x06ea",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:06f2",
+   "addr": "0x06f2",
+   "ref": "0x06ff",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04227",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0707",
+   "addr": "0x0707",
+   "ref": "0x0729",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "さーて、そろそろクライマックス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0731",
+   "addr": "0x0731",
+   "ref": "0x0751",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "かなっ。もうひとがんばりっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:076b",
+   "addr": "0x076b",
+   "ref": "0x0770",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:07cf",
+   "addr": "0x07cf",
+   "ref": "0x07d8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0820",
+   "addr": "0x0820",
+   "ref": "0x0824",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:082c",
+   "addr": "0x082c",
+   "ref": "0x0838",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0840",
+   "addr": "0x0840",
+   "ref": "0x0860",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:087a",
+   "addr": "0x087a",
+   "ref": "0x087f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:08b0",
+   "addr": "0x08b0",
+   "ref": "0x08b8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:093a",
+   "addr": "0x093a",
+   "ref": "0x0942",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:094a",
+   "addr": "0x094a",
+   "ref": "0x0957",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04231",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:095f",
+   "addr": "0x095f",
+   "ref": "0x0975",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あ、そうか。ここが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0991",
+   "addr": "0x0991",
+   "ref": "0x0997",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:09a2",
+   "addr": "0x09a2",
+   "ref": "0x09c4",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "最初に配属されたところだっけ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:09cc",
+   "addr": "0x09cc",
+   "ref": "0x09e4",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "プロジェクト推進部。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0a04",
+   "addr": "0x0a04",
+   "ref": "0x0a09",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0a3a",
+   "addr": "0x0a3a",
+   "ref": "0x0a42",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0a4a",
+   "addr": "0x0a4a",
+   "ref": "0x0a57",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04235",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0a5f",
+   "addr": "0x0a5f",
+   "ref": "0x0a87",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "３年前、ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0a8f",
+   "addr": "0x0a8f",
+   "ref": "0x0aa1",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "失敗して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0abb",
+   "addr": "0x0abb",
+   "ref": "0x0ac0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0af1",
+   "addr": "0x0af1",
+   "ref": "0x0af9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0b01",
+   "addr": "0x0b01",
+   "ref": "0x0b0e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04240",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0b29",
+   "addr": "0x0b29",
+   "ref": "0x0b3d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "は、今はきままな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0b48",
+   "addr": "0x0b48",
+   "ref": "0x0b5c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "フリーターだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0b7a",
+   "addr": "0x0b7a",
+   "ref": "0x0b7f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0bb0",
+   "addr": "0x0bb0",
+   "ref": "0x0bb8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0bc0",
+   "addr": "0x0bc0",
+   "ref": "0x0bcd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04243",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0bd5",
+   "addr": "0x0bd5",
+   "ref": "0x0bf9",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私たち、いい仲間だったけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0c13",
+   "addr": "0x0c13",
+   "ref": "0x0c18",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0c49",
+   "addr": "0x0c49",
+   "ref": "0x0c51",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0c59",
+   "addr": "0x0c59",
+   "ref": "0x0c66",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04251",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0c6e",
+   "addr": "0x0c6e",
+   "ref": "0x0c96",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "これからは、もっと努力が必要だよっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0cb0",
+   "addr": "0x0cb0",
+   "ref": "0x0cb5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0ce6",
+   "addr": "0x0ce6",
+   "ref": "0x0cee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0cf6",
+   "addr": "0x0cf6",
+   "ref": "0x0d03",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04276",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0d0b",
+   "addr": "0x0d0b",
+   "ref": "0x0d2b",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あのウェディング・イベント！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0d33",
+   "addr": "0x0d33",
+   "ref": "0x0d53",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "あんなに大々的にやったのに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0d5b",
+   "addr": "0x0d5b",
+   "ref": "0x0d77",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "失敗しちゃうなんてねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0d91",
+   "addr": "0x0d91",
+   "ref": "0x0d96",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0dc7",
+   "addr": "0x0dc7",
+   "ref": "0x0dcf",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0dd7",
+   "addr": "0x0dd7",
+   "ref": "0x0de4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04277",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0dec",
+   "addr": "0x0dec",
+   "ref": "0x0e0c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "昔みたいに一緒に仕事したり、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0e14",
+   "addr": "0x0e14",
+   "ref": "0x0e38",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "社員旅行に行けたりしたら、きっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0e40",
+   "addr": "0x0e40",
+   "ref": "0x0e52",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "楽しいよねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0e6c",
+   "addr": "0x0e6c",
+   "ref": "0x0e71",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0ea2",
+   "addr": "0x0ea2",
+   "ref": "0x0eaa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0eb2",
+   "addr": "0x0eb2",
+   "ref": "0x0ebf",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04278",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0ec7",
+   "addr": "0x0ec7",
+   "ref": "0x0eef",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "でも、きっとほかにいい仕事もあるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0ef7",
+   "addr": "0x0ef7",
+   "ref": "0x0f17",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "とにかく、がんばるんだよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0f1f",
+   "addr": "0x0f1f",
+   "ref": "0x0f31",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "じゃっ、また。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_E1C3:0f4b",
+   "addr": "0x0f4b",
+   "ref": "0x0f50",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_E1C3:0f98",
+   "addr": "0x0f98",
+   "ref": "0x0fa1",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

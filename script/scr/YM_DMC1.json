@@ -1,0 +1,425 @@
+{
+ "file": "YM_DMC1._SP",
+ "entries": [
+  {
+   "id": "YM_DMC1:010e",
+   "addr": "0x010e",
+   "ref": "0x0116",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0181",
+   "addr": "0x0181",
+   "ref": "0x0185",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:018d",
+   "addr": "0x018d",
+   "ref": "0x019f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あ、山下さん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:01a7",
+   "addr": "0x01a7",
+   "ref": "0x01c7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすが、時間ぴったりですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:01e1",
+   "addr": "0x01e1",
+   "ref": "0x01e6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0262",
+   "addr": "0x0262",
+   "ref": "0x026a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0272",
+   "addr": "0x0272",
+   "ref": "0x027f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10322",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0287",
+   "addr": "0x0287",
+   "ref": "0x0299",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ごめんなさい、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:02b5",
+   "addr": "0x02b5",
+   "ref": "0x02bf",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:02ca",
+   "addr": "0x02ca",
+   "ref": "0x02e6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "待った？　そうだ、今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:02ee",
+   "addr": "0x02ee",
+   "ref": "0x0312",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "誕生日でしょ。これ、プレゼント。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:031a",
+   "addr": "0x031a",
+   "ref": "0x0332",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "お誕生日おめでとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0354",
+   "addr": "0x0354",
+   "ref": "0x0359",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:03a1",
+   "addr": "0x03a1",
+   "ref": "0x03a5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:03ad",
+   "addr": "0x03ad",
+   "ref": "0x03cf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ありがとう！　山下さんに祝って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:03d7",
+   "addr": "0x03d7",
+   "ref": "0x03f7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "もらえて、今年はいい誕生日に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:03ff",
+   "addr": "0x03ff",
+   "ref": "0x0411",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なりましたよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:042b",
+   "addr": "0x042b",
+   "ref": "0x0430",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0478",
+   "addr": "0x0478",
+   "ref": "0x0480",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0488",
+   "addr": "0x0488",
+   "ref": "0x0495",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10323",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:049d",
+   "addr": "0x049d",
+   "ref": "0x04b9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "喜んでもらえて嬉しいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:04c1",
+   "addr": "0x04c1",
+   "ref": "0x04dd",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "せっかくの誕生日ですもの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:04e5",
+   "addr": "0x04e5",
+   "ref": "0x0501",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今日は楽しみましょうね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:051b",
+   "addr": "0x051b",
+   "ref": "0x0520",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0604",
+   "addr": "0x0604",
+   "ref": "0x060c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0614",
+   "addr": "0x0614",
+   "ref": "0x0621",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10073",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0629",
+   "addr": "0x0629",
+   "ref": "0x064d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ふーん。なかなか趣味の良い場所を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0655",
+   "addr": "0x0655",
+   "ref": "0x066b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "知ってるじゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0673",
+   "addr": "0x0673",
+   "ref": "0x0695",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今度、私も使ってみようかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:06c6",
+   "addr": "0x06c6",
+   "ref": "0x06cb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:06fc",
+   "addr": "0x06fc",
+   "ref": "0x0704",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:070c",
+   "addr": "0x070c",
+   "ref": "0x0719",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10074",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:0721",
+   "addr": "0x0721",
+   "ref": "0x0747",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ふふっ、私だって、いろいろデートの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:074f",
+   "addr": "0x074f",
+   "ref": "0x0775",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "相手ぐらいいるんですから、そんなに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:077d",
+   "addr": "0x077d",
+   "ref": "0x07a5",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "意外そうな顔しなくてもいいじゃない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:07bf",
+   "addr": "0x07bf",
+   "ref": "0x07c4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:07f5",
+   "addr": "0x07f5",
+   "ref": "0x07fd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0805",
+   "addr": "0x0805",
+   "ref": "0x0812",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10075",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_DMC1:081a",
+   "addr": "0x081a",
+   "ref": "0x0836",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "っていうのは冗談だけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:083e",
+   "addr": "0x083e",
+   "ref": "0x0866",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "素敵なところに連れてきてもらったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:086e",
+   "addr": "0x086e",
+   "ref": "0x087e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_DMC1:0898",
+   "addr": "0x0898",
+   "ref": "0x089d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

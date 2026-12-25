@@ -1,0 +1,875 @@
+{
+ "file": "KA_K1A1._SP",
+ "entries": [
+  {
+   "id": "KA_K1A1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:011a",
+   "addr": "0x011a",
+   "ref": "0x0122",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:012a",
+   "addr": "0x012a",
+   "ref": "0x0137",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08607",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:013f",
+   "addr": "0x013f",
+   "ref": "0x0147",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0163",
+   "addr": "0x0163",
+   "ref": "0x016d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0178",
+   "addr": "0x0178",
+   "ref": "0x0198",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "実は、待ってたりしたんだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:01a0",
+   "addr": "0x01a0",
+   "ref": "0x01bc",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "途中まで一緒に帰ろうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:01f3",
+   "addr": "0x01f3",
+   "ref": "0x0209",
+   "box": "select",
+   "speaker": "",
+   "jp": "うん、一緒に帰ろう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0211",
+   "addr": "0x0211",
+   "ref": "0x022b",
+   "box": "select",
+   "speaker": "",
+   "jp": "晩メシも食べて行こうよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0233",
+   "addr": "0x0233",
+   "ref": "0x024b",
+   "box": "select",
+   "speaker": "",
+   "jp": "寄るところがあるんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:02bf",
+   "addr": "0x02bf",
+   "ref": "0x02c3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:02cb",
+   "addr": "0x02cb",
+   "ref": "0x02e1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、オレも一緒に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:02e9",
+   "addr": "0x02e9",
+   "ref": "0x0307",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "帰りたいって思ってたんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0321",
+   "addr": "0x0321",
+   "ref": "0x0326",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:049b",
+   "addr": "0x049b",
+   "ref": "0x04a3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:04ab",
+   "addr": "0x04ab",
+   "ref": "0x04b8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08608",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:04c0",
+   "addr": "0x04c0",
+   "ref": "0x04d6",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "そっか。よかった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:04de",
+   "addr": "0x04de",
+   "ref": "0x04fa",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、のんびり歩こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0514",
+   "addr": "0x0514",
+   "ref": "0x0519",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0595",
+   "addr": "0x0595",
+   "ref": "0x059d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:05e5",
+   "addr": "0x05e5",
+   "ref": "0x05ed",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:05f5",
+   "addr": "0x05f5",
+   "ref": "0x0602",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08609",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:060a",
+   "addr": "0x060a",
+   "ref": "0x0630",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "私、背が小さいだろ？　だから歩幅が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0638",
+   "addr": "0x0638",
+   "ref": "0x064c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "小さいんだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0668",
+   "addr": "0x0668",
+   "ref": "0x0672",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:067d",
+   "addr": "0x067d",
+   "ref": "0x06a1",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "合わせてくれてるね。わかるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:06c1",
+   "addr": "0x06c1",
+   "ref": "0x06c6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:06f7",
+   "addr": "0x06f7",
+   "ref": "0x06ff",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0707",
+   "addr": "0x0707",
+   "ref": "0x0714",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08610",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:071c",
+   "addr": "0x071c",
+   "ref": "0x073a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "どんなにゆっくり歩いても、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0742",
+   "addr": "0x0742",
+   "ref": "0x075c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "目的地に着くものだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0764",
+   "addr": "0x0764",
+   "ref": "0x0784",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、この辺で。お疲れさん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:079e",
+   "addr": "0x079e",
+   "ref": "0x07a3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:08d1",
+   "addr": "0x08d1",
+   "ref": "0x08d9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:08e1",
+   "addr": "0x08e1",
+   "ref": "0x08ee",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08611",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:08f6",
+   "addr": "0x08f6",
+   "ref": "0x091a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……私としたことが、ほかの約束を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0922",
+   "addr": "0x0922",
+   "ref": "0x093a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "忘れるところだった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0942",
+   "addr": "0x0942",
+   "ref": "0x0966",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "声かけたのにごめん。じゃ、お先。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0980",
+   "addr": "0x0980",
+   "ref": "0x0985",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:09e4",
+   "addr": "0x09e4",
+   "ref": "0x09e8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:09f0",
+   "addr": "0x09f0",
+   "ref": "0x0a14",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……なんだか肩透かしを食らった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0a1c",
+   "addr": "0x0a1c",
+   "ref": "0x0a38",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ような感じだ。この次は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0a40",
+   "addr": "0x0a40",
+   "ref": "0x0a5a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　一緒に帰れるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0a74",
+   "addr": "0x0a74",
+   "ref": "0x0a79",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0ac6",
+   "addr": "0x0ac6",
+   "ref": "0x0aca",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0ad2",
+   "addr": "0x0ad2",
+   "ref": "0x0ade",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0ae6",
+   "addr": "0x0ae6",
+   "ref": "0x0b0a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ついでに晩メシも食べて行こうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0b24",
+   "addr": "0x0b24",
+   "ref": "0x0b29",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0c53",
+   "addr": "0x0c53",
+   "ref": "0x0c5b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0c63",
+   "addr": "0x0c63",
+   "ref": "0x0c70",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08612",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0c78",
+   "addr": "0x0c78",
+   "ref": "0x0c98",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ゆっくり歩いて、食事をすれば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0ca0",
+   "addr": "0x0ca0",
+   "ref": "0x0cc2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "だいぶ長く一緒にいられるかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0cdc",
+   "addr": "0x0cdc",
+   "ref": "0x0ce1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0d5d",
+   "addr": "0x0d5d",
+   "ref": "0x0d65",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0dad",
+   "addr": "0x0dad",
+   "ref": "0x0db5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0dbd",
+   "addr": "0x0dbd",
+   "ref": "0x0dca",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08613",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0de5",
+   "addr": "0x0de5",
+   "ref": "0x0e01",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンは、いろいろな方面に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0e0c",
+   "addr": "0x0e0c",
+   "ref": "0x0e2e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "詳しいよね。尊敬するよ。うん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0e36",
+   "addr": "0x0e36",
+   "ref": "0x0e5c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あんまり私の周りにいないタイプだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0e7c",
+   "addr": "0x0e7c",
+   "ref": "0x0e81",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0eb2",
+   "addr": "0x0eb2",
+   "ref": "0x0eba",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0f02",
+   "addr": "0x0f02",
+   "ref": "0x0f0a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0f12",
+   "addr": "0x0f12",
+   "ref": "0x0f1f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08614",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:0f27",
+   "addr": "0x0f27",
+   "ref": "0x0f4d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……ああ、もうそろそろ帰らなくちゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0f55",
+   "addr": "0x0f55",
+   "ref": "0x0f7b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "いけないね。話はつきないのになぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0f83",
+   "addr": "0x0f83",
+   "ref": "0x0fa5",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、ここで。……お疲れさん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:0fbf",
+   "addr": "0x0fbf",
+   "ref": "0x0fc4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:10f2",
+   "addr": "0x10f2",
+   "ref": "0x10fa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:1102",
+   "addr": "0x1102",
+   "ref": "0x110f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08615",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:1117",
+   "addr": "0x1117",
+   "ref": "0x1137",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あ……すまない、大事な約束が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:113f",
+   "addr": "0x113f",
+   "ref": "0x1165",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あったんだ。声かけたのに、ごめん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:116d",
+   "addr": "0x116d",
+   "ref": "0x1181",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……じゃ、また。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:119b",
+   "addr": "0x119b",
+   "ref": "0x11a0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:11ff",
+   "addr": "0x11ff",
+   "ref": "0x1203",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:120b",
+   "addr": "0x120b",
+   "ref": "0x1229",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（うーん、真菜さんと一緒に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:1231",
+   "addr": "0x1231",
+   "ref": "0x124b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　帰れなくて、残念！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:1265",
+   "addr": "0x1265",
+   "ref": "0x126a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:1374",
+   "addr": "0x1374",
+   "ref": "0x1378",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:1380",
+   "addr": "0x1380",
+   "ref": "0x138c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごめん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:1394",
+   "addr": "0x1394",
+   "ref": "0x13ba",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は一人で寄るところがあるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:13d4",
+   "addr": "0x13d4",
+   "ref": "0x13d9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:146c",
+   "addr": "0x146c",
+   "ref": "0x1474",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:147c",
+   "addr": "0x147c",
+   "ref": "0x1489",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08616",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_K1A1:1491",
+   "addr": "0x1491",
+   "ref": "0x14af",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あ、そっか。しかたないね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:14b7",
+   "addr": "0x14b7",
+   "ref": "0x14d7",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……次は一緒に帰りたい、な。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:14df",
+   "addr": "0x14df",
+   "ref": "0x14ef",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、お先。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_K1A1:1509",
+   "addr": "0x1509",
+   "ref": "0x150e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

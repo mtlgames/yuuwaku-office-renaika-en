@@ -1,0 +1,705 @@
+{
+ "file": "FD_MAIN._SP",
+ "entries": [
+  {
+   "id": "FD_MAIN:0000",
+   "addr": "0x0000",
+   "ref": "0x000c",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "fd_start",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:00e4",
+   "addr": "0x00e4",
+   "ref": "0x00ec",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "自宅",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:01b7",
+   "addr": "0x01b7",
+   "ref": "0x01d9",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "さぁ、今日から社会人１年生だ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:01e1",
+   "addr": "0x01e1",
+   "ref": "0x01f3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "がんばるぞ！！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:01fb",
+   "addr": "0x01fb",
+   "ref": "0x0200",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:03b6",
+   "addr": "0x03b6",
+   "ref": "0x03c1",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "comrun1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:042d",
+   "addr": "0x042d",
+   "ref": "0x0438",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "comrun2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:05a7",
+   "addr": "0x05a7",
+   "ref": "0x05c3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "しまった、体調を崩した！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:080f",
+   "addr": "0x080f",
+   "ref": "0x0814",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0a04",
+   "addr": "0x0a04",
+   "ref": "0x0a0e",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "kyuuyo",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0ad5",
+   "addr": "0x0ad5",
+   "ref": "0x0aef",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "やっと体調が回復した。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0af7",
+   "addr": "0x0af7",
+   "ref": "0x0b1f",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "社会人は健康管理に気をつけなきゃな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0cdb",
+   "addr": "0x0cdb",
+   "ref": "0x0cdf",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0ce7",
+   "addr": "0x0ce7",
+   "ref": "0x0d07",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明日から旅行に行くんだった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0d0f",
+   "addr": "0x0d0f",
+   "ref": "0x0d2f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は早く寝ることにしよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0d37",
+   "addr": "0x0d37",
+   "ref": "0x0d3c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0df8",
+   "addr": "0x0df8",
+   "ref": "0x0dfc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0e04",
+   "addr": "0x0e04",
+   "ref": "0x0e28",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "８月６日から９日の間に夏の旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0e30",
+   "addr": "0x0e30",
+   "ref": "0x0e52",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いけるんだけど、誰か誘おうかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0e5a",
+   "addr": "0x0e5a",
+   "ref": "0x0e5f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0f16",
+   "addr": "0x0f16",
+   "ref": "0x0f1a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:0f22",
+   "addr": "0x0f22",
+   "ref": "0x0f4a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１月１３日から１６日の間に冬の旅行に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0f52",
+   "addr": "0x0f52",
+   "ref": "0x0f74",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いけるんだけど、誰か誘おうかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:0f7c",
+   "addr": "0x0f7c",
+   "ref": "0x0f81",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:109c",
+   "addr": "0x109c",
+   "ref": "0x10b2",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "なにをしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:11f3",
+   "addr": "0x11f3",
+   "ref": "0x11ff",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "gal_prof",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:13ea",
+   "addr": "0x13ea",
+   "ref": "0x13ef",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:154d",
+   "addr": "0x154d",
+   "ref": "0x1559",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "showpara",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:15c4",
+   "addr": "0x15c4",
+   "ref": "0x15ce",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "config",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:16cd",
+   "addr": "0x16cd",
+   "ref": "0x16d8",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "p_debug",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:16fe",
+   "addr": "0x16fe",
+   "ref": "0x1709",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "look_it",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:174b",
+   "addr": "0x174b",
+   "ref": "0x176b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日の予定はどうしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1868",
+   "addr": "0x1868",
+   "ref": "0x1888",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日は散歩にでも出かけよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1890",
+   "addr": "0x1890",
+   "ref": "0x1895",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1909",
+   "addr": "0x1909",
+   "ref": "0x190d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1915",
+   "addr": "0x1915",
+   "ref": "0x1939",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "まてよ、お金がないんだっけ・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1941",
+   "addr": "0x1941",
+   "ref": "0x1946",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:198f",
+   "addr": "0x198f",
+   "ref": "0x199b",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_mark",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1a24",
+   "addr": "0x1a24",
+   "ref": "0x1a28",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1a30",
+   "addr": "0x1a30",
+   "ref": "0x1a54",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "まてよ、お金がないんだっけ・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1a5c",
+   "addr": "0x1a5c",
+   "ref": "0x1a61",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1aaa",
+   "addr": "0x1aaa",
+   "ref": "0x1ab6",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_scho",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1b5c",
+   "addr": "0x1b5c",
+   "ref": "0x1b74",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日は体操をしよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1b7c",
+   "addr": "0x1b7c",
+   "ref": "0x1b81",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1bed",
+   "addr": "0x1bed",
+   "ref": "0x1c0b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日はＴＶを見てすごそう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1c13",
+   "addr": "0x1c13",
+   "ref": "0x1c18",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1c84",
+   "addr": "0x1c84",
+   "ref": "0x1ca6",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日は身だしなみにつとめよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1cae",
+   "addr": "0x1cae",
+   "ref": "0x1cb3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1d1f",
+   "addr": "0x1d1f",
+   "ref": "0x1d39",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "明日はゆっくり休もう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1d41",
+   "addr": "0x1d41",
+   "ref": "0x1d46",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1e27",
+   "addr": "0x1e27",
+   "ref": "0x1e2b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1e33",
+   "addr": "0x1e33",
+   "ref": "0x1e4b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰に電話しようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:1fd9",
+   "addr": "0x1fd9",
+   "ref": "0x1fdd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:1fe5",
+   "addr": "0x1fe5",
+   "ref": "0x2009",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あ、そういえば電話番号知らないや",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:2011",
+   "addr": "0x2011",
+   "ref": "0x2016",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:2073",
+   "addr": "0x2073",
+   "ref": "0x2077",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:207f",
+   "addr": "0x207f",
+   "ref": "0x2095",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "時間も遅いし・・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:209d",
+   "addr": "0x209d",
+   "ref": "0x20bf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はもう電話はやめておこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:20c7",
+   "addr": "0x20c7",
+   "ref": "0x20cc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:2135",
+   "addr": "0x2135",
+   "ref": "0x2139",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:2141",
+   "addr": "0x2141",
+   "ref": "0x215f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "彼女にはさっき電話したな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:2167",
+   "addr": "0x2167",
+   "ref": "0x2179",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やめておこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:2181",
+   "addr": "0x2181",
+   "ref": "0x2186",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:2205",
+   "addr": "0x2205",
+   "ref": "0x2210",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_teltk",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:2241",
+   "addr": "0x2241",
+   "ref": "0x224c",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "tel_gal",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:22d1",
+   "addr": "0x22d1",
+   "ref": "0x22d5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:22dd",
+   "addr": "0x22dd",
+   "ref": "0x22f9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明日のデート楽しみだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:2301",
+   "addr": "0x2301",
+   "ref": "0x2311",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "早く寝よう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_MAIN:2319",
+   "addr": "0x2319",
+   "ref": "0x231e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_MAIN:23ea",
+   "addr": "0x23ea",
+   "ref": "0x23f4",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "dayend",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

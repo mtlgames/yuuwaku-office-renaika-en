@@ -1,0 +1,525 @@
+{
+ "file": "KA_A1C1._SP",
+ "entries": [
+  {
+   "id": "KA_A1C1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:016b",
+   "addr": "0x016b",
+   "ref": "0x0173",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:017b",
+   "addr": "0x017b",
+   "ref": "0x0188",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08252",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0190",
+   "addr": "0x0190",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、この質問はピントはずれかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:01be",
+   "addr": "0x01be",
+   "ref": "0x01de",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "聞き方がむずかしいなあ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:01f8",
+   "addr": "0x01f8",
+   "ref": "0x01fd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0245",
+   "addr": "0x0245",
+   "ref": "0x0249",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0251",
+   "addr": "0x0251",
+   "ref": "0x0273",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……神崎さん、何か悩んでます？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:028d",
+   "addr": "0x028d",
+   "ref": "0x0292",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:02da",
+   "addr": "0x02da",
+   "ref": "0x02e2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:02ea",
+   "addr": "0x02ea",
+   "ref": "0x02f7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08253",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:02ff",
+   "addr": "0x02ff",
+   "ref": "0x0323",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んー、マーケティングのために",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:032b",
+   "addr": "0x032b",
+   "ref": "0x0353",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "アンケートをとろうってことになって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:035b",
+   "addr": "0x035b",
+   "ref": "0x0379",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "でも質問項目が難しいんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0393",
+   "addr": "0x0393",
+   "ref": "0x0398",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:03c9",
+   "addr": "0x03c9",
+   "ref": "0x03d1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:03d9",
+   "addr": "0x03d9",
+   "ref": "0x03e6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08254",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:03ee",
+   "addr": "0x03ee",
+   "ref": "0x03fa",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "あのさ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0416",
+   "addr": "0x0416",
+   "ref": "0x0420",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:042b",
+   "addr": "0x042b",
+   "ref": "0x044f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "こういう質問はわかりづらいかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0457",
+   "addr": "0x0457",
+   "ref": "0x0477",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……ちょっと見てほしいなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0497",
+   "addr": "0x0497",
+   "ref": "0x049c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:04cd",
+   "addr": "0x04cd",
+   "ref": "0x04d5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0568",
+   "addr": "0x0568",
+   "ref": "0x0570",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0578",
+   "addr": "0x0578",
+   "ref": "0x0585",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08255",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:058d",
+   "addr": "0x058d",
+   "ref": "0x05af",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……んー、なるほど。それはいい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:05b7",
+   "addr": "0x05b7",
+   "ref": "0x05dd",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "質問かもね。こっちのほしいデータも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:05e5",
+   "addr": "0x05e5",
+   "ref": "0x05ff",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "うまく手に入るな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0619",
+   "addr": "0x0619",
+   "ref": "0x061e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:064f",
+   "addr": "0x064f",
+   "ref": "0x0657",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:065f",
+   "addr": "0x065f",
+   "ref": "0x066c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08256",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0687",
+   "addr": "0x0687",
+   "ref": "0x0691",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:069c",
+   "addr": "0x069c",
+   "ref": "0x06c0",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "意外とやるじゃん。ぜひこれからも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:06c8",
+   "addr": "0x06c8",
+   "ref": "0x06e2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "協力してもらいたいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0702",
+   "addr": "0x0702",
+   "ref": "0x0707",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0738",
+   "addr": "0x0738",
+   "ref": "0x0740",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0748",
+   "addr": "0x0748",
+   "ref": "0x0755",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08257",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:075d",
+   "addr": "0x075d",
+   "ref": "0x0783",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "公私ともに、いろいろな話ができたら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:078b",
+   "addr": "0x078b",
+   "ref": "0x07ab",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "おもしろいな……よかったら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:07b3",
+   "addr": "0x07b3",
+   "ref": "0x07c9",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "連絡くれないかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:07e3",
+   "addr": "0x07e3",
+   "ref": "0x07e8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:0819",
+   "addr": "0x0819",
+   "ref": "0x0821",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0829",
+   "addr": "0x0829",
+   "ref": "0x0836",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08258",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:083e",
+   "addr": "0x083e",
+   "ref": "0x0854",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……電話番号はね、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:085c",
+   "addr": "0x085c",
+   "ref": "0x087e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "■▲●－●◆●－▲▲●▼だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0898",
+   "addr": "0x0898",
+   "ref": "0x089d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:08ce",
+   "addr": "0x08ce",
+   "ref": "0x08d6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:08de",
+   "addr": "0x08de",
+   "ref": "0x08eb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08259",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_A1C1:08f3",
+   "addr": "0x08f3",
+   "ref": "0x091b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、ちょっとこのアンケートについて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0923",
+   "addr": "0x0923",
+   "ref": "0x0945",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "部内のみんなと相談するからさ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:094d",
+   "addr": "0x094d",
+   "ref": "0x095b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "サンキュ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_A1C1:0975",
+   "addr": "0x0975",
+   "ref": "0x097a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

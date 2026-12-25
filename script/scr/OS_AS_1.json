@@ -1,0 +1,585 @@
+{
+ "file": "OS_AS_1._SP",
+ "entries": [
+  {
+   "id": "OS_AS_1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:00a1",
+   "addr": "0x00a1",
+   "ref": "0x00a9",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0117",
+   "addr": "0x0117",
+   "ref": "0x011f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0127",
+   "addr": "0x0127",
+   "ref": "0x0134",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18064",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:013c",
+   "addr": "0x013c",
+   "ref": "0x0160",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "よし、全員そろったな。これより、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0168",
+   "addr": "0x0168",
+   "ref": "0x0190",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "プロジェクト推進部の定例会議を行う。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0198",
+   "addr": "0x0198",
+   "ref": "0x01c0",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "私が責任者で部長の長部だ。よろしく。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:01da",
+   "addr": "0x01da",
+   "ref": "0x01df",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0210",
+   "addr": "0x0210",
+   "ref": "0x0218",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0220",
+   "addr": "0x0220",
+   "ref": "0x022d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18065",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0235",
+   "addr": "0x0235",
+   "ref": "0x0259",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "新設部署なので、とまどってる者も",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0261",
+   "addr": "0x0261",
+   "ref": "0x0285",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "いるだろう。まずは、ウチの部署の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:028d",
+   "addr": "0x028d",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "仕事内容を説明しておこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:030b",
+   "addr": "0x030b",
+   "ref": "0x0318",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18066",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0320",
+   "addr": "0x0320",
+   "ref": "0x0348",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "キミたちには、まず、社内のいくつかの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0350",
+   "addr": "0x0350",
+   "ref": "0x0374",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "部署のサポート、つまり、手伝いを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:037c",
+   "addr": "0x037c",
+   "ref": "0x0396",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "週単位で行ってもらう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:03b0",
+   "addr": "0x03b0",
+   "ref": "0x03b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:03e6",
+   "addr": "0x03e6",
+   "ref": "0x03ee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:03f6",
+   "addr": "0x03f6",
+   "ref": "0x0403",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18067",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:040b",
+   "addr": "0x040b",
+   "ref": "0x042f",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "それぞれの部署の仕事に慣れたら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0437",
+   "addr": "0x0437",
+   "ref": "0x045d",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "各部署で行われる、プロジェクトにも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0465",
+   "addr": "0x0465",
+   "ref": "0x048d",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "参加してもらう。こちらは、月単位だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:04a7",
+   "addr": "0x04a7",
+   "ref": "0x04ac",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:04dd",
+   "addr": "0x04dd",
+   "ref": "0x04e5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:04ed",
+   "addr": "0x04ed",
+   "ref": "0x04fa",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18068",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0502",
+   "addr": "0x0502",
+   "ref": "0x0528",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "プロジェクトは、これまでの各部署の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0530",
+   "addr": "0x0530",
+   "ref": "0x0558",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "ラインとは別に、複数の部署で共同し、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0560",
+   "addr": "0x0560",
+   "ref": "0x0584",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "新商品の企画から販売までを行う。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:059e",
+   "addr": "0x059e",
+   "ref": "0x05a3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:05d4",
+   "addr": "0x05d4",
+   "ref": "0x05dc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:05e4",
+   "addr": "0x05e4",
+   "ref": "0x05f1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18069",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:05f9",
+   "addr": "0x05f9",
+   "ref": "0x061b",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "このシステムは、社内の有機的な",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0623",
+   "addr": "0x0623",
+   "ref": "0x064b",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "つながりから、新商品の創造を試みよう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0653",
+   "addr": "0x0653",
+   "ref": "0x0675",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "という、社長のアイデアによる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:068f",
+   "addr": "0x068f",
+   "ref": "0x0694",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:06c5",
+   "addr": "0x06c5",
+   "ref": "0x06cd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:06d5",
+   "addr": "0x06d5",
+   "ref": "0x06e2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18070",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:06ea",
+   "addr": "0x06ea",
+   "ref": "0x070c",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "当然、実験的な意味あいが強い。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0714",
+   "addr": "0x0714",
+   "ref": "0x073c",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "プロジェクトの成否は、管理も担当する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0744",
+   "addr": "0x0744",
+   "ref": "0x0768",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "プロジェクト推進部の責任となる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0782",
+   "addr": "0x0782",
+   "ref": "0x0787",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:07b8",
+   "addr": "0x07b8",
+   "ref": "0x07c0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0800",
+   "addr": "0x0800",
+   "ref": "0x0808",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0810",
+   "addr": "0x0810",
+   "ref": "0x081d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18071",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0825",
+   "addr": "0x0825",
+   "ref": "0x084d",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "つまり、ウチの部署だな。今後２年間の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0855",
+   "addr": "0x0855",
+   "ref": "0x0879",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "業績次第で、ウチの存廃が決まる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0881",
+   "addr": "0x0881",
+   "ref": "0x08a5",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "キミたちの活躍に期待しているぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:08bf",
+   "addr": "0x08bf",
+   "ref": "0x08c4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:090c",
+   "addr": "0x090c",
+   "ref": "0x0914",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0954",
+   "addr": "0x0954",
+   "ref": "0x095c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:0964",
+   "addr": "0x0964",
+   "ref": "0x0971",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18074",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_AS_1:0979",
+   "addr": "0x0979",
+   "ref": "0x099b",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "では、午後からさっそく各部署に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:09a3",
+   "addr": "0x09a3",
+   "ref": "0x09c1",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "出向き、仕事に取りかかって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:09c9",
+   "addr": "0x09c9",
+   "ref": "0x09e5",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "くれたまえ。以上、解散！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_AS_1:09ff",
+   "addr": "0x09ff",
+   "ref": "0x0a04",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

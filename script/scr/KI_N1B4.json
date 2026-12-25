@@ -1,0 +1,675 @@
+{
+ "file": "KI_N1B4._SP",
+ "entries": [
+  {
+   "id": "KI_N1B4:0000",
+   "addr": "0x0000",
+   "ref": "0x0009",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:008b",
+   "addr": "0x008b",
+   "ref": "0x0093",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:009b",
+   "addr": "0x009b",
+   "ref": "0x00a8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02603",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:00c3",
+   "addr": "0x00c3",
+   "ref": "0x00db",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さん、もう朝ですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:00e6",
+   "addr": "0x00e6",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "そろそろ起きたほうがいい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:010a",
+   "addr": "0x010a",
+   "ref": "0x011e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "時間ですよ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:013e",
+   "addr": "0x013e",
+   "ref": "0x0143",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0174",
+   "addr": "0x0174",
+   "ref": "0x017c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:01a5",
+   "addr": "0x01a5",
+   "ref": "0x01ad",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rna4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:01f5",
+   "addr": "0x01f5",
+   "ref": "0x01fd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0205",
+   "addr": "0x0205",
+   "ref": "0x0212",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02604",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:021a",
+   "addr": "0x021a",
+   "ref": "0x0236",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……おはようございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:023e",
+   "addr": "0x023e",
+   "ref": "0x025c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "よく眠ってたみたいですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0276",
+   "addr": "0x0276",
+   "ref": "0x027b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:02ac",
+   "addr": "0x02ac",
+   "ref": "0x02b4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:02bc",
+   "addr": "0x02bc",
+   "ref": "0x02c9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02605",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:02d1",
+   "addr": "0x02d1",
+   "ref": "0x02f5",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "チェックアウトの時間があるから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:02fd",
+   "addr": "0x02fd",
+   "ref": "0x031d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "かわいそうだけど起こさないと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0325",
+   "addr": "0x0325",
+   "ref": "0x033f",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "いけないと思って……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0359",
+   "addr": "0x0359",
+   "ref": "0x035e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:038f",
+   "addr": "0x038f",
+   "ref": "0x0397",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:03d7",
+   "addr": "0x03d7",
+   "ref": "0x03df",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:03e7",
+   "addr": "0x03e7",
+   "ref": "0x03f4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02606",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:03fc",
+   "addr": "0x03fc",
+   "ref": "0x0422",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……私は、先にシャワー浴びて仕度を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:042a",
+   "addr": "0x042a",
+   "ref": "0x0438",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "しますね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0440",
+   "addr": "0x0440",
+   "ref": "0x045c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "じゃあ、行ってますから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0476",
+   "addr": "0x0476",
+   "ref": "0x047b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:04c3",
+   "addr": "0x04c3",
+   "ref": "0x04cd",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07036",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0503",
+   "addr": "0x0503",
+   "ref": "0x0507",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:050f",
+   "addr": "0x050f",
+   "ref": "0x0535",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（佳澄ちゃん、うれしそうだったな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:053d",
+   "addr": "0x053d",
+   "ref": "0x0563",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　楽しい思い出ができて、よかった）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:057d",
+   "addr": "0x057d",
+   "ref": "0x0582",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:05b3",
+   "addr": "0x05b3",
+   "ref": "0x05bb",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:05e4",
+   "addr": "0x05e4",
+   "ref": "0x05ec",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:064b",
+   "addr": "0x064b",
+   "ref": "0x0653",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:065b",
+   "addr": "0x065b",
+   "ref": "0x0668",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02607",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0670",
+   "addr": "0x0670",
+   "ref": "0x068c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……もう、帰る日になって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0694",
+   "addr": "0x0694",
+   "ref": "0x06b6",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "しまいましたね。時間が経つのが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:06be",
+   "addr": "0x06be",
+   "ref": "0x06de",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "早くてびっくりしてます……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:06f8",
+   "addr": "0x06f8",
+   "ref": "0x06fd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:072e",
+   "addr": "0x072e",
+   "ref": "0x0736",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:073e",
+   "addr": "0x073e",
+   "ref": "0x074b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02608",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0753",
+   "addr": "0x0753",
+   "ref": "0x0771",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "また、ふたりで旅行できたら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0779",
+   "addr": "0x0779",
+   "ref": "0x0799",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "いいなって思ってるんですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:07a1",
+   "addr": "0x07a1",
+   "ref": "0x07c9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……じゃあ、そろそろ行きましょうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:07e3",
+   "addr": "0x07e3",
+   "ref": "0x07e8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0830",
+   "addr": "0x0830",
+   "ref": "0x083a",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07055",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0859",
+   "addr": "0x0859",
+   "ref": "0x0861",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "air3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:08b5",
+   "addr": "0x08b5",
+   "ref": "0x08bf",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07058",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:090c",
+   "addr": "0x090c",
+   "ref": "0x0914",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:091c",
+   "addr": "0x091c",
+   "ref": "0x0929",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02609",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0931",
+   "addr": "0x0931",
+   "ref": "0x094f",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……今度はいつ会えますか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0957",
+   "addr": "0x0957",
+   "ref": "0x097f",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "なるべく早く、会えたらいいのに……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0999",
+   "addr": "0x0999",
+   "ref": "0x099e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:09cf",
+   "addr": "0x09cf",
+   "ref": "0x09d7",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0a17",
+   "addr": "0x0a17",
+   "ref": "0x0a1f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0a27",
+   "addr": "0x0a27",
+   "ref": "0x0a34",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02610",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0a4f",
+   "addr": "0x0a4f",
+   "ref": "0x0a69",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さん、疲れたでしょう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0a74",
+   "addr": "0x0a74",
+   "ref": "0x0a9a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "今日はゆっくり休んで、疲れをとって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0aa2",
+   "addr": "0x0aa2",
+   "ref": "0x0ac8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ください。じゃあ、おやすみなさい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0ae8",
+   "addr": "0x0ae8",
+   "ref": "0x0aed",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0b4c",
+   "addr": "0x0b4c",
+   "ref": "0x0b50",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0b58",
+   "addr": "0x0b58",
+   "ref": "0x0b7c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……移動するのに、けっこう体力",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0b84",
+   "addr": "0x0b84",
+   "ref": "0x0ba8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　使うな。佳澄ちゃんのいう通り、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0bb0",
+   "addr": "0x0bb0",
+   "ref": "0x0bd2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　今日は早く家に戻って休もう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_N1B4:0bec",
+   "addr": "0x0bec",
+   "ref": "0x0bf1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_N1B4:0c22",
+   "addr": "0x0c22",
+   "ref": "0x0c2a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "file": "PROFILE._SP",
+ "entries": [
+  {
+   "id": "PROFILE:00df",
+   "addr": "0x00df",
+   "ref": "0x00f3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "プロフィール表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0110",
+   "addr": "0x0110",
+   "ref": "0x0122",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "女の子番号＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:013f",
+   "addr": "0x013f",
+   "ref": "0x0151",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "女の子番号－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:016e",
+   "addr": "0x016e",
+   "ref": "0x0180",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "フラグ番号＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:019d",
+   "addr": "0x019d",
+   "ref": "0x01af",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "フラグ番号－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:01cc",
+   "addr": "0x01cc",
+   "ref": "0x01e8",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "フラグＯＮ／ＯＦＦ切替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0205",
+   "addr": "0x0205",
+   "ref": "0x0215",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "全フラグＯＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0232",
+   "addr": "0x0232",
+   "ref": "0x0244",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "全フラグＯＦＦ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0257",
+   "addr": "0x0257",
+   "ref": "0x025f",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:053d",
+   "addr": "0x053d",
+   "ref": "0x0546",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p0,0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:05a1",
+   "addr": "0x05a1",
+   "ref": "0x05ac",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p14,10",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0607",
+   "addr": "0x0607",
+   "ref": "0x0612",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p15,10",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:063d",
+   "addr": "0x063d",
+   "ref": "0x0647",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0678",
+   "addr": "0x0678",
+   "ref": "0x0682",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:06b3",
+   "addr": "0x06b3",
+   "ref": "0x06bd",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:06ee",
+   "addr": "0x06ee",
+   "ref": "0x06fa",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:072b",
+   "addr": "0x072b",
+   "ref": "0x0735",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0766",
+   "addr": "0x0766",
+   "ref": "0x0770",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:07a1",
+   "addr": "0x07a1",
+   "ref": "0x07ab",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:07dc",
+   "addr": "0x07dc",
+   "ref": "0x07e6",
+   "box": "textout",
+   "speaker": "",
+   "jp": "：宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:085f",
+   "addr": "0x085f",
+   "ref": "0x086a",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p12,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0884",
+   "addr": "0x0884",
+   "ref": "0x088e",
+   "box": "textout",
+   "speaker": "",
+   "jp": "フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:08ba",
+   "addr": "0x08ba",
+   "ref": "0x08c5",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p15,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:090e",
+   "addr": "0x090e",
+   "ref": "0x0914",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "＝",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0963",
+   "addr": "0x0963",
+   "ref": "0x096e",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p12,12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0988",
+   "addr": "0x0988",
+   "ref": "0x0992",
+   "box": "textout",
+   "speaker": "",
+   "jp": "フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:09be",
+   "addr": "0x09be",
+   "ref": "0x09c9",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p15,12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0a1b",
+   "addr": "0x0a1b",
+   "ref": "0x0a21",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "＝",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "PROFILE:0ae4",
+   "addr": "0x0ae4",
+   "ref": "0x0aef",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profyah",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0af7",
+   "addr": "0x0af7",
+   "ref": "0x0b00",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_YAH",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0b38",
+   "addr": "0x0b38",
+   "ref": "0x0b43",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profkir",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0b4b",
+   "addr": "0x0b4b",
+   "ref": "0x0b54",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_KIR",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0b8c",
+   "addr": "0x0b8c",
+   "ref": "0x0b97",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profaki",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0b9f",
+   "addr": "0x0b9f",
+   "ref": "0x0ba8",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_AKI",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0be0",
+   "addr": "0x0be0",
+   "ref": "0x0beb",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profaga",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0bf3",
+   "addr": "0x0bf3",
+   "ref": "0x0bfc",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_AGA",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0c34",
+   "addr": "0x0c34",
+   "ref": "0x0c3f",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profkan",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0c47",
+   "addr": "0x0c47",
+   "ref": "0x0c50",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_KAN",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0c88",
+   "addr": "0x0c88",
+   "ref": "0x0c93",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profyam",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0c9b",
+   "addr": "0x0c9b",
+   "ref": "0x0ca4",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_YAM",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0cdc",
+   "addr": "0x0cdc",
+   "ref": "0x0ce7",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profhim",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0cef",
+   "addr": "0x0cef",
+   "ref": "0x0cf8",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_HIM",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0d30",
+   "addr": "0x0d30",
+   "ref": "0x0d3b",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "profhou",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0d43",
+   "addr": "0x0d43",
+   "ref": "0x0d4c",
+   "box": "resource:profopen",
+   "speaker": "",
+   "jp": "P_HOU",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "PROFILE:0e1c",
+   "addr": "0x0e1c",
+   "ref": "0x0e24",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

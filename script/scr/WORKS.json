@@ -1,0 +1,225 @@
+{
+ "file": "WORKS._SP",
+ "entries": [
+  {
+   "id": "WORKS:00c8",
+   "addr": "0x00c8",
+   "ref": "0x00e2",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "取得賞／取得資格　表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:00ff",
+   "addr": "0x00ff",
+   "ref": "0x0113",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "賞フラグ番号＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0130",
+   "addr": "0x0130",
+   "ref": "0x0144",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "賞フラグ番号－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0161",
+   "addr": "0x0161",
+   "ref": "0x017f",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "賞フラグＯＮ／ＯＦＦ切替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:019c",
+   "addr": "0x019c",
+   "ref": "0x01b0",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "賞フラグ全部ＯＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:01cd",
+   "addr": "0x01cd",
+   "ref": "0x01e3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "賞フラグ全部ＯＦＦ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0200",
+   "addr": "0x0200",
+   "ref": "0x0216",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "資格フラグ番号＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0233",
+   "addr": "0x0233",
+   "ref": "0x0249",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "資格フラグ番号－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0266",
+   "addr": "0x0266",
+   "ref": "0x0286",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "資格フラグＯＮ／ＯＦＦ切替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:02a3",
+   "addr": "0x02a3",
+   "ref": "0x02b9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "資格フラグ全部ＯＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:02d6",
+   "addr": "0x02d6",
+   "ref": "0x02ee",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "資格フラグ全部ＯＦＦ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0301",
+   "addr": "0x0301",
+   "ref": "0x0309",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:0384",
+   "addr": "0x0384",
+   "ref": "0x038d",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p0,0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:03e8",
+   "addr": "0x03e8",
+   "ref": "0x03f3",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p14,10",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:040d",
+   "addr": "0x040d",
+   "ref": "0x0419",
+   "box": "textout",
+   "speaker": "",
+   "jp": "賞フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:0445",
+   "addr": "0x0445",
+   "ref": "0x0450",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p13,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:046a",
+   "addr": "0x046a",
+   "ref": "0x0478",
+   "box": "textout",
+   "speaker": "",
+   "jp": "資格フラグ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:04a4",
+   "addr": "0x04a4",
+   "ref": "0x04af",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p18,10",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:04f8",
+   "addr": "0x04f8",
+   "ref": "0x04fe",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "＝",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:054d",
+   "addr": "0x054d",
+   "ref": "0x0558",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p18,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "WORKS:05a1",
+   "addr": "0x05a1",
+   "ref": "0x05a7",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "＝",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "WORKS:06c4",
+   "addr": "0x06c4",
+   "ref": "0x06cc",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

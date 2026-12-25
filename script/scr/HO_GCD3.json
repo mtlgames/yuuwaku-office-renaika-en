@@ -1,0 +1,345 @@
+{
+ "file": "HO_GCD3._SP",
+ "entries": [
+  {
+   "id": "HO_GCD3:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0198",
+   "addr": "0x0198",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日は社長の誕生日だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:01be",
+   "addr": "0x01be",
+   "ref": "0x01e6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、プレゼントを渡しに行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0200",
+   "addr": "0x0200",
+   "ref": "0x0205",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0236",
+   "addr": "0x0236",
+   "ref": "0x023e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "prj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0286",
+   "addr": "0x0286",
+   "ref": "0x028a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0292",
+   "addr": "0x0292",
+   "ref": "0x02b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電話で社長を強引に呼び出した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:02bc",
+   "addr": "0x02bc",
+   "ref": "0x02dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　けど……来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:02f6",
+   "addr": "0x02f6",
+   "ref": "0x02fb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0338",
+   "addr": "0x0338",
+   "ref": "0x0340",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0397",
+   "addr": "0x0397",
+   "ref": "0x039f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:03a7",
+   "addr": "0x03a7",
+   "ref": "0x03b4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14390",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:03bc",
+   "addr": "0x03bc",
+   "ref": "0x03ca",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "おはよう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:03e6",
+   "addr": "0x03e6",
+   "ref": "0x03f0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:03fb",
+   "addr": "0x03fb",
+   "ref": "0x0415",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "急ぎの用って、なあに？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0433",
+   "addr": "0x0433",
+   "ref": "0x0438",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0480",
+   "addr": "0x0480",
+   "ref": "0x0484",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:048c",
+   "addr": "0x048c",
+   "ref": "0x04b2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、今日は社長の誕生日でしたね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:04ba",
+   "addr": "0x04ba",
+   "ref": "0x04dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おめでとうございます！　これ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:04e4",
+   "addr": "0x04e4",
+   "ref": "0x0508",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼント、受け取ってください！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0522",
+   "addr": "0x0522",
+   "ref": "0x0527",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:0558",
+   "addr": "0x0558",
+   "ref": "0x0560",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:05b7",
+   "addr": "0x05b7",
+   "ref": "0x05bf",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:05c7",
+   "addr": "0x05c7",
+   "ref": "0x05d4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14393",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:05dc",
+   "addr": "0x05dc",
+   "ref": "0x05ec",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:05f4",
+   "addr": "0x05f4",
+   "ref": "0x0618",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "プレゼントはいまひとつだけど……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0620",
+   "addr": "0x0620",
+   "ref": "0x0638",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "気持ちはうれしいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0669",
+   "addr": "0x0669",
+   "ref": "0x066e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:069f",
+   "addr": "0x069f",
+   "ref": "0x06a7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:06af",
+   "addr": "0x06af",
+   "ref": "0x06bc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14396",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_GCD3:06c4",
+   "addr": "0x06c4",
+   "ref": "0x06ea",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "それじゃあ、今日は用事があるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:06f2",
+   "addr": "0x06f2",
+   "ref": "0x0708",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "またね……今度ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_GCD3:0722",
+   "addr": "0x0722",
+   "ref": "0x0727",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

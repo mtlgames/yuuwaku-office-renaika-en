@@ -1,0 +1,115 @@
+{
+ "file": "HI_TLSB._SP",
+ "entries": [
+  {
+   "id": "HI_TLSB:0000",
+   "addr": "0x0000",
+   "ref": "0x000a",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07044",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLSB:0029",
+   "addr": "0x0029",
+   "ref": "0x0033",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLSB:0069",
+   "addr": "0x0069",
+   "ref": "0x006d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLSB:0075",
+   "addr": "0x0075",
+   "ref": "0x008d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今、話しても大丈夫？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLSB:00a7",
+   "addr": "0x00a7",
+   "ref": "0x00ac",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLSB:00f4",
+   "addr": "0x00f4",
+   "ref": "0x00fc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLSB:0104",
+   "addr": "0x0104",
+   "ref": "0x0111",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13309",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLSB:0119",
+   "addr": "0x0119",
+   "ref": "0x0141",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「全然大丈夫。ひょっとしたら先輩から",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLSB:0149",
+   "addr": "0x0149",
+   "ref": "0x016f",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　電話があると思って、電話は全部、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLSB:0177",
+   "addr": "0x0177",
+   "ref": "0x0197",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　部屋で受けてたの。うふっ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLSB:01b1",
+   "addr": "0x01b1",
+   "ref": "0x01b6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

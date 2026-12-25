@@ -1,0 +1,355 @@
+{
+ "file": "KI_GCD1._SP",
+ "entries": [
+  {
+   "id": "KI_GCD1:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:0198",
+   "addr": "0x0198",
+   "ref": "0x01b2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日は霧島さんの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:01ba",
+   "addr": "0x01ba",
+   "ref": "0x01d0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　誕生日だったな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:01d8",
+   "addr": "0x01d8",
+   "ref": "0x0200",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、プレゼントを渡しに行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:021a",
+   "addr": "0x021a",
+   "ref": "0x021f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:0250",
+   "addr": "0x0250",
+   "ref": "0x0258",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "prj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:02a0",
+   "addr": "0x02a0",
+   "ref": "0x02a4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:02ac",
+   "addr": "0x02ac",
+   "ref": "0x02d2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電話で強引に霧島さんを呼び出した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:02da",
+   "addr": "0x02da",
+   "ref": "0x02fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　けど……来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0314",
+   "addr": "0x0314",
+   "ref": "0x0319",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:0356",
+   "addr": "0x0356",
+   "ref": "0x035e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:03b5",
+   "addr": "0x03b5",
+   "ref": "0x03bd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03d2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02355",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:03ed",
+   "addr": "0x03ed",
+   "ref": "0x03f7",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0402",
+   "addr": "0x0402",
+   "ref": "0x041a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "おはようございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0422",
+   "addr": "0x0422",
+   "ref": "0x0446",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ところで、急ぎの用って何ですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0466",
+   "addr": "0x0466",
+   "ref": "0x046b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:04b3",
+   "addr": "0x04b3",
+   "ref": "0x04b7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:04bf",
+   "addr": "0x04bf",
+   "ref": "0x04d9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、今日は霧島さんの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:04e1",
+   "addr": "0x04e1",
+   "ref": "0x0503",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誕生日だったよね。おめでとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:050b",
+   "addr": "0x050b",
+   "ref": "0x0525",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これ、プレゼントだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:053f",
+   "addr": "0x053f",
+   "ref": "0x0544",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:058c",
+   "addr": "0x058c",
+   "ref": "0x0594",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:05d4",
+   "addr": "0x05d4",
+   "ref": "0x05dc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:05e4",
+   "addr": "0x05e4",
+   "ref": "0x05f1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02356",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:05f9",
+   "addr": "0x05f9",
+   "ref": "0x0613",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ありがとうございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:061b",
+   "addr": "0x061b",
+   "ref": "0x0641",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "わぁ……すてきなプレゼントですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0649",
+   "addr": "0x0649",
+   "ref": "0x0669",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "きっと大事にしますから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:069a",
+   "addr": "0x069a",
+   "ref": "0x069f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:06d0",
+   "addr": "0x06d0",
+   "ref": "0x06d8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:06e0",
+   "addr": "0x06e0",
+   "ref": "0x06ed",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02359",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCD1:06f5",
+   "addr": "0x06f5",
+   "ref": "0x0719",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "じゃあ、今日は用がありますので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0721",
+   "addr": "0x0721",
+   "ref": "0x0739",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ここで失礼しますね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCD1:0753",
+   "addr": "0x0753",
+   "ref": "0x0758",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

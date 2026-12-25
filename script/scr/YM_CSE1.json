@@ -1,0 +1,695 @@
+{
+ "file": "YM_CSE1._SP",
+ "entries": [
+  {
+   "id": "YM_CSE1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0151",
+   "addr": "0x0151",
+   "ref": "0x0155",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:015d",
+   "addr": "0x015d",
+   "ref": "0x0185",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（山下さん、怒ってるみたいだな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:01b6",
+   "addr": "0x01b6",
+   "ref": "0x01ce",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼食に行きませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:01d6",
+   "addr": "0x01d6",
+   "ref": "0x01e6",
+   "box": "select",
+   "speaker": "",
+   "jp": "ご馳走します",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:01ee",
+   "addr": "0x01ee",
+   "ref": "0x0204",
+   "box": "select",
+   "speaker": "",
+   "jp": "（……黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:024a",
+   "addr": "0x024a",
+   "ref": "0x024e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0256",
+   "addr": "0x0256",
+   "ref": "0x0274",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あの、昼食に行きませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:028e",
+   "addr": "0x028e",
+   "ref": "0x0293",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:02db",
+   "addr": "0x02db",
+   "ref": "0x02e3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:02eb",
+   "addr": "0x02eb",
+   "ref": "0x02f8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10042",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0300",
+   "addr": "0x0300",
+   "ref": "0x0314",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なにかしら……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:031c",
+   "addr": "0x031c",
+   "ref": "0x0330",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "お話があるなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0338",
+   "addr": "0x0338",
+   "ref": "0x0354",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "聞いてあげてもいいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:036e",
+   "addr": "0x036e",
+   "ref": "0x0373",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:03a4",
+   "addr": "0x03a4",
+   "ref": "0x03ac",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:03dd",
+   "addr": "0x03dd",
+   "ref": "0x03e5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:03ed",
+   "addr": "0x03ed",
+   "ref": "0x03fa",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10647",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0415",
+   "addr": "0x0415",
+   "ref": "0x041f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:042a",
+   "addr": "0x042a",
+   "ref": "0x0444",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "社員旅行はウチの部署に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:044c",
+   "addr": "0x044c",
+   "ref": "0x0460",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "同行するのよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0480",
+   "addr": "0x0480",
+   "ref": "0x0485",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:049f",
+   "addr": "0x049f",
+   "ref": "0x04a7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:04af",
+   "addr": "0x04af",
+   "ref": "0x04bc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10648",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:04c4",
+   "addr": "0x04c4",
+   "ref": "0x04e4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あんまり羽目を外さないでね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:04ec",
+   "addr": "0x04ec",
+   "ref": "0x0510",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それじゃあ、私は仕事に戻るから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:052a",
+   "addr": "0x052a",
+   "ref": "0x052f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:058e",
+   "addr": "0x058e",
+   "ref": "0x0592",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:059a",
+   "addr": "0x059a",
+   "ref": "0x05b0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……社員旅行では",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:05b8",
+   "addr": "0x05b8",
+   "ref": "0x05d8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　慎重に行動しないとな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:05f2",
+   "addr": "0x05f2",
+   "ref": "0x05f7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0644",
+   "addr": "0x0644",
+   "ref": "0x0648",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0650",
+   "addr": "0x0650",
+   "ref": "0x0662",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ご馳走します。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:066a",
+   "addr": "0x066a",
+   "ref": "0x0684",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "昼食つきあって下さい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:069e",
+   "addr": "0x069e",
+   "ref": "0x06a3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:06d4",
+   "addr": "0x06d4",
+   "ref": "0x06dc",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0733",
+   "addr": "0x0733",
+   "ref": "0x073b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0743",
+   "addr": "0x0743",
+   "ref": "0x0750",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0758",
+   "addr": "0x0758",
+   "ref": "0x0772",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そう？　……いいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:077a",
+   "addr": "0x077a",
+   "ref": "0x079e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "お話があるなら、聞いてあげるわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:07b8",
+   "addr": "0x07b8",
+   "ref": "0x07bd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:07ee",
+   "addr": "0x07ee",
+   "ref": "0x07f6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0827",
+   "addr": "0x0827",
+   "ref": "0x082f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0837",
+   "addr": "0x0837",
+   "ref": "0x0844",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10647",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:085f",
+   "addr": "0x085f",
+   "ref": "0x0869",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0874",
+   "addr": "0x0874",
+   "ref": "0x088e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "社員旅行はウチの部署に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0896",
+   "addr": "0x0896",
+   "ref": "0x08aa",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "同行するのよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:08ca",
+   "addr": "0x08ca",
+   "ref": "0x08cf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:08e9",
+   "addr": "0x08e9",
+   "ref": "0x08f1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:08f9",
+   "addr": "0x08f9",
+   "ref": "0x0906",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10648",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:090e",
+   "addr": "0x090e",
+   "ref": "0x092e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あんまり羽目を外さないでね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0936",
+   "addr": "0x0936",
+   "ref": "0x095a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それじゃあ、私は仕事に戻るから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0974",
+   "addr": "0x0974",
+   "ref": "0x0979",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:09d8",
+   "addr": "0x09d8",
+   "ref": "0x09dc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:09e4",
+   "addr": "0x09e4",
+   "ref": "0x09fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……社員旅行では",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0a02",
+   "addr": "0x0a02",
+   "ref": "0x0a22",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　慎重に行動しないとな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0a3c",
+   "addr": "0x0a3c",
+   "ref": "0x0a41",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0a8e",
+   "addr": "0x0a8e",
+   "ref": "0x0a92",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0a9a",
+   "addr": "0x0a9a",
+   "ref": "0x0aba",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……こわいから黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0ad4",
+   "addr": "0x0ad4",
+   "ref": "0x0ad9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0b21",
+   "addr": "0x0b21",
+   "ref": "0x0b29",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0b31",
+   "addr": "0x0b31",
+   "ref": "0x0b3b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0b55",
+   "addr": "0x0b55",
+   "ref": "0x0b5a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0bb9",
+   "addr": "0x0bb9",
+   "ref": "0x0bc1",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0c09",
+   "addr": "0x0c09",
+   "ref": "0x0c0d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_CSE1:0c15",
+   "addr": "0x0c15",
+   "ref": "0x0c2d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0c35",
+   "addr": "0x0c35",
+   "ref": "0x0c4d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　孤独の味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_CSE1:0c67",
+   "addr": "0x0c67",
+   "ref": "0x0c6c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

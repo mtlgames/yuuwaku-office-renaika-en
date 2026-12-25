@@ -1,0 +1,625 @@
+{
+ "file": "AG_E1D1._SP",
+ "entries": [
+  {
+   "id": "AG_E1D1:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14177",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:026f",
+   "addr": "0x026f",
+   "ref": "0x0295",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "新郎の役は馬場クンが担当することに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:029d",
+   "addr": "0x029d",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "なったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:030b",
+   "addr": "0x030b",
+   "ref": "0x0318",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14180",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0333",
+   "addr": "0x0333",
+   "ref": "0x034d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンがもっと頑張れば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0358",
+   "addr": "0x0358",
+   "ref": "0x0372",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "よかったのにね。でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:037a",
+   "addr": "0x037a",
+   "ref": "0x03a2",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "お陰でイベントはうまくいきそうだわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:03c2",
+   "addr": "0x03c2",
+   "ref": "0x03c7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0426",
+   "addr": "0x0426",
+   "ref": "0x042f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0477",
+   "addr": "0x0477",
+   "ref": "0x047b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0483",
+   "addr": "0x0483",
+   "ref": "0x048f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0497",
+   "addr": "0x0497",
+   "ref": "0x04b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:04d1",
+   "addr": "0x04d1",
+   "ref": "0x04d6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0507",
+   "addr": "0x0507",
+   "ref": "0x050f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0591",
+   "addr": "0x0591",
+   "ref": "0x059b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:05a3",
+   "addr": "0x05a3",
+   "ref": "0x05b0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06125",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:05b8",
+   "addr": "0x05b8",
+   "ref": "0x05cc",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ふーん、ここが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:05e8",
+   "addr": "0x05e8",
+   "ref": "0x05f4",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "が最初に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:05ff",
+   "addr": "0x05ff",
+   "ref": "0x0621",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "配属された、プロジェクト推進部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0629",
+   "addr": "0x0629",
+   "ref": "0x0643",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "があったオフィスかぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0663",
+   "addr": "0x0663",
+   "ref": "0x0668",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0682",
+   "addr": "0x0682",
+   "ref": "0x068c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0694",
+   "addr": "0x0694",
+   "ref": "0x06a1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06130",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:06a9",
+   "addr": "0x06a9",
+   "ref": "0x06d1",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "３年前、ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:06d9",
+   "addr": "0x06d9",
+   "ref": "0x06eb",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "成功して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0705",
+   "addr": "0x0705",
+   "ref": "0x070a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0724",
+   "addr": "0x0724",
+   "ref": "0x072e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0736",
+   "addr": "0x0736",
+   "ref": "0x0743",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06131",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:075e",
+   "addr": "0x075e",
+   "ref": "0x0772",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "は、今は出世して",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:077d",
+   "addr": "0x077d",
+   "ref": "0x078f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "主任昇格だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:07ad",
+   "addr": "0x07ad",
+   "ref": "0x07b2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:07cc",
+   "addr": "0x07cc",
+   "ref": "0x07d6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:07de",
+   "addr": "0x07de",
+   "ref": "0x07eb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06140",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:07f3",
+   "addr": "0x07f3",
+   "ref": "0x0811",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "あたしたち、ただの知り合い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0819",
+   "addr": "0x0819",
+   "ref": "0x0829",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "だけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0843",
+   "addr": "0x0843",
+   "ref": "0x0848",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0862",
+   "addr": "0x0862",
+   "ref": "0x086c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0874",
+   "addr": "0x0874",
+   "ref": "0x0881",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06143",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0889",
+   "addr": "0x0889",
+   "ref": "0x08af",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "これからもう会うこともないわよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:08c9",
+   "addr": "0x08c9",
+   "ref": "0x08ce",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:08e8",
+   "addr": "0x08e8",
+   "ref": "0x08f2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:08fa",
+   "addr": "0x08fa",
+   "ref": "0x0907",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06163",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:090f",
+   "addr": "0x090f",
+   "ref": "0x0931",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "あ、あたしも大学卒業したのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0939",
+   "addr": "0x0939",
+   "ref": "0x0953",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "一応、報告しておくね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:095b",
+   "addr": "0x095b",
+   "ref": "0x097f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "で、海外に行くことになったんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0999",
+   "addr": "0x0999",
+   "ref": "0x099e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:09b8",
+   "addr": "0x09b8",
+   "ref": "0x09c2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:09ca",
+   "addr": "0x09ca",
+   "ref": "0x09d7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06164",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:09df",
+   "addr": "0x09df",
+   "ref": "0x09f9",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "そんじゃあ。さよなら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_E1D1:0a13",
+   "addr": "0x0a13",
+   "ref": "0x0a18",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_E1D1:0a8e",
+   "addr": "0x0a8e",
+   "ref": "0x0a97",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

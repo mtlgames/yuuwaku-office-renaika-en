@@ -1,0 +1,425 @@
+{
+ "file": "KI_K1F1._SP",
+ "entries": [
+  {
+   "id": "KI_K1F1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0103",
+   "addr": "0x0103",
+   "ref": "0x0107",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:010f",
+   "addr": "0x010f",
+   "ref": "0x012f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（霧島さん、もう帰るのかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0137",
+   "addr": "0x0137",
+   "ref": "0x015b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　……なんか冷たい感じがするぞ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:018c",
+   "addr": "0x018c",
+   "ref": "0x01a4",
+   "box": "select",
+   "speaker": "",
+   "jp": "ちょっと話があるんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:01ac",
+   "addr": "0x01ac",
+   "ref": "0x01c8",
+   "box": "select",
+   "speaker": "",
+   "jp": "（声をかけないでおこう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0225",
+   "addr": "0x0225",
+   "ref": "0x0229",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0231",
+   "addr": "0x0231",
+   "ref": "0x0257",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "話があるから、一緒に帰りたいんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0271",
+   "addr": "0x0271",
+   "ref": "0x0276",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:02f2",
+   "addr": "0x02f2",
+   "ref": "0x02fa",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0359",
+   "addr": "0x0359",
+   "ref": "0x0361",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0369",
+   "addr": "0x0369",
+   "ref": "0x0376",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02657",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:037e",
+   "addr": "0x037e",
+   "ref": "0x039e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……お話って、何でしょうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:03cf",
+   "addr": "0x03cf",
+   "ref": "0x03e7",
+   "box": "select",
+   "speaker": "",
+   "jp": "傷つけて……ごめんね",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:03ef",
+   "addr": "0x03ef",
+   "ref": "0x03fb",
+   "box": "select",
+   "speaker": "",
+   "jp": "…………",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:052c",
+   "addr": "0x052c",
+   "ref": "0x0530",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0538",
+   "addr": "0x0538",
+   "ref": "0x055c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "霧島さんを傷つけて……ごめんね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0576",
+   "addr": "0x0576",
+   "ref": "0x057b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:05c3",
+   "addr": "0x05c3",
+   "ref": "0x05cb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:05d3",
+   "addr": "0x05d3",
+   "ref": "0x05e0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02658",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:05e8",
+   "addr": "0x05e8",
+   "ref": "0x0610",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……あんなにずっとひどいそぶりをして",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0618",
+   "addr": "0x0618",
+   "ref": "0x063e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "いたくせに、今さら謝られても……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0646",
+   "addr": "0x0646",
+   "ref": "0x066e",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "もっと誠意を見せてください。じゃあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0688",
+   "addr": "0x0688",
+   "ref": "0x068d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:07c5",
+   "addr": "0x07c5",
+   "ref": "0x07c9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:07d1",
+   "addr": "0x07d1",
+   "ref": "0x07df",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "…………。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:07f9",
+   "addr": "0x07f9",
+   "ref": "0x07fe",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0846",
+   "addr": "0x0846",
+   "ref": "0x084e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0856",
+   "addr": "0x0856",
+   "ref": "0x0860",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:087a",
+   "addr": "0x087a",
+   "ref": "0x087f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:08c7",
+   "addr": "0x08c7",
+   "ref": "0x08cb",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:08d3",
+   "addr": "0x08d3",
+   "ref": "0x08dd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:08f7",
+   "addr": "0x08f7",
+   "ref": "0x08fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:098f",
+   "addr": "0x098f",
+   "ref": "0x0997",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:099f",
+   "addr": "0x099f",
+   "ref": "0x09a9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:09c3",
+   "addr": "0x09c3",
+   "ref": "0x09c8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0b1d",
+   "addr": "0x0b1d",
+   "ref": "0x0b21",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0b29",
+   "addr": "0x0b29",
+   "ref": "0x0b4f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……声をかけるのはやめておこう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0b69",
+   "addr": "0x0b69",
+   "ref": "0x0b6e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_K1F1:0bb6",
+   "addr": "0x0bb6",
+   "ref": "0x0bbe",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0bc6",
+   "addr": "0x0bc6",
+   "ref": "0x0bd0",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_K1F1:0bea",
+   "addr": "0x0bea",
+   "ref": "0x0bef",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

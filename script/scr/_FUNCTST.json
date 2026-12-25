@@ -1,0 +1,3465 @@
+{
+ "file": "_FUNCTST._SP",
+ "entries": [
+  {
+   "id": "_FUNCTST:0028",
+   "addr": "0x0028",
+   "ref": "0x003e",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "場所ウィンドウ表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:005c",
+   "addr": "0x005c",
+   "ref": "0x0072",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "時間ウィンドウ表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0090",
+   "addr": "0x0090",
+   "ref": "0x009c",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ＹＮ選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:00ba",
+   "addr": "0x00ba",
+   "ref": "0x00cc",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ニュアンス選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:00ea",
+   "addr": "0x00ea",
+   "ref": "0x0100",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "日付ウィンドウ表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:011e",
+   "addr": "0x011e",
+   "ref": "0x0136",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "休日スケジュール選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0154",
+   "addr": "0x0154",
+   "ref": "0x0162",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "外出先選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0180",
+   "addr": "0x0180",
+   "ref": "0x0190",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "買い物先選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:01ae",
+   "addr": "0x01ae",
+   "ref": "0x01c2",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "休日スクール選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:01e0",
+   "addr": "0x01e0",
+   "ref": "0x01f2",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ミニステータス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0210",
+   "addr": "0x0210",
+   "ref": "0x0222",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "モードアイコン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0240",
+   "addr": "0x0240",
+   "ref": "0x0254",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "コマンドアイコン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0272",
+   "addr": "0x0272",
+   "ref": "0x0282",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "コマンド選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:02a0",
+   "addr": "0x02a0",
+   "ref": "0x02b4",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "平日コマンド選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:02d2",
+   "addr": "0x02d2",
+   "ref": "0x02e6",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "サポート内容選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0304",
+   "addr": "0x0304",
+   "ref": "0x031a",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "表示ステータス選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0338",
+   "addr": "0x0338",
+   "ref": "0x0350",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ステータスウィンドウ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:036e",
+   "addr": "0x036e",
+   "ref": "0x0384",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "女の子アイコン選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:03a2",
+   "addr": "0x03a2",
+   "ref": "0x03b2",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "電話内容選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:03d0",
+   "addr": "0x03d0",
+   "ref": "0x03ea",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ＰＲＥＳＳ　ＳＴＡＲＴ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0408",
+   "addr": "0x0408",
+   "ref": "0x041c",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "タイトルメニュー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:043a",
+   "addr": "0x043a",
+   "ref": "0x0454",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "女の子プロフィール画面",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0472",
+   "addr": "0x0472",
+   "ref": "0x0484",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "セーブ情報取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:04a2",
+   "addr": "0x04a2",
+   "ref": "0x04b6",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "セーブデータ作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:04d4",
+   "addr": "0x04d4",
+   "ref": "0x04f2",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "メモリーカードフォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0510",
+   "addr": "0x0510",
+   "ref": "0x0520",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "ファイル検索",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:053e",
+   "addr": "0x053e",
+   "ref": "0x054e",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "データセーブ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:056c",
+   "addr": "0x056c",
+   "ref": "0x057c",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "データロード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:059a",
+   "addr": "0x059a",
+   "ref": "0x05ae",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "取得賞／取得資格",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:05cc",
+   "addr": "0x05cc",
+   "ref": "0x05dc",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "テキスト表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:05fa",
+   "addr": "0x05fa",
+   "ref": "0x060c",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "誕生日入力画面",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:062a",
+   "addr": "0x062a",
+   "ref": "0x063c",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "カーソル輪郭色",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:064f",
+   "addr": "0x064f",
+   "ref": "0x065b",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "FSelItem",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:08b2",
+   "addr": "0x08b2",
+   "ref": "0x08bd",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "profile",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:096c",
+   "addr": "0x096c",
+   "ref": "0x0975",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "works",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:09cd",
+   "addr": "0x09cd",
+   "ref": "0x09d6",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "birth",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:0a18",
+   "addr": "0x0a18",
+   "ref": "0x0a22",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "csrtst",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:0b88",
+   "addr": "0x0b88",
+   "ref": "0x0ba0",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "場所ウィンドウを開く",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0bbe",
+   "addr": "0x0bbe",
+   "ref": "0x0bd8",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "場所ウィンドウを閉じる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0bed",
+   "addr": "0x0bed",
+   "ref": "0x0bfd",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "台東区浅草橋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0c10",
+   "addr": "0x0c10",
+   "ref": "0x0c1c",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "FSelItem",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:0d23",
+   "addr": "0x0d23",
+   "ref": "0x0d3b",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "時間ウィンドウを開く",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0d59",
+   "addr": "0x0d59",
+   "ref": "0x0d73",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "時間ウィンドウを閉じる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0d91",
+   "addr": "0x0d91",
+   "ref": "0x0d9d",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "時間＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0dbb",
+   "addr": "0x0dbb",
+   "ref": "0x0dc7",
+   "box": "svar:FSelItem",
+   "speaker": "",
+   "jp": "時間－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:0ded",
+   "addr": "0x0ded",
+   "ref": "0x0df9",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "FSelItem",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:0ff4",
+   "addr": "0x0ff4",
+   "ref": "0x1006",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ＹＮ選択（Ｙ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1023",
+   "addr": "0x1023",
+   "ref": "0x1035",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ＹＮ選択（Ｎ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1048",
+   "addr": "0x1048",
+   "ref": "0x1050",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:11a1",
+   "addr": "0x11a1",
+   "ref": "0x11ab",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｙｅｓ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:11ca",
+   "addr": "0x11ca",
+   "ref": "0x11d2",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｎｏ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:123c",
+   "addr": "0x123c",
+   "ref": "0x124e",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ニュアンス選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1261",
+   "addr": "0x1261",
+   "ref": "0x1269",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:137c",
+   "addr": "0x137c",
+   "ref": "0x1386",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｙｅｓ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:13bf",
+   "addr": "0x13bf",
+   "ref": "0x13c7",
+   "box": "textout",
+   "speaker": "",
+   "jp": "Ｎｏ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:13e6",
+   "addr": "0x13e6",
+   "ref": "0x13ec",
+   "box": "textout",
+   "speaker": "",
+   "jp": "？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1456",
+   "addr": "0x1456",
+   "ref": "0x1462",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "日付表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:147f",
+   "addr": "0x147f",
+   "ref": "0x148b",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "日付消去",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:14a8",
+   "addr": "0x14a8",
+   "ref": "0x14b2",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "日＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:14cf",
+   "addr": "0x14cf",
+   "ref": "0x14d9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "月＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:14f6",
+   "addr": "0x14f6",
+   "ref": "0x1500",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "年＋＋",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:151d",
+   "addr": "0x151d",
+   "ref": "0x1527",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "日－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1544",
+   "addr": "0x1544",
+   "ref": "0x154e",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "月－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:156b",
+   "addr": "0x156b",
+   "ref": "0x1575",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "年－－",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1588",
+   "addr": "0x1588",
+   "ref": "0x1590",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:15cd",
+   "addr": "0x15cd",
+   "ref": "0x15d7",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p0,5;",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1621",
+   "addr": "0x1621",
+   "ref": "0x1627",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "年",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1665",
+   "addr": "0x1665",
+   "ref": "0x166b",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:16a9",
+   "addr": "0x16a9",
+   "ref": "0x16af",
+   "box": "textout",
+   "speaker": "",
+   "jp": "日",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:186f",
+   "addr": "0x186f",
+   "ref": "0x1887",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "休日スケジュール選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:189a",
+   "addr": "0x189a",
+   "ref": "0x18a2",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:1a45",
+   "addr": "0x1a45",
+   "ref": "0x1a53",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "外出先選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1a66",
+   "addr": "0x1a66",
+   "ref": "0x1a6e",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:1c11",
+   "addr": "0x1c11",
+   "ref": "0x1c21",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "買い物先選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1c34",
+   "addr": "0x1c34",
+   "ref": "0x1c3c",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:1ddf",
+   "addr": "0x1ddf",
+   "ref": "0x1df3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "休日スクール選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1e06",
+   "addr": "0x1e06",
+   "ref": "0x1e0e",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:1fb1",
+   "addr": "0x1fb1",
+   "ref": "0x1fc7",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ミニステータス表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:1fe4",
+   "addr": "0x1fe4",
+   "ref": "0x1ffa",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ミニステータス消去",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2017",
+   "addr": "0x2017",
+   "ref": "0x2023",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "状態変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2040",
+   "addr": "0x2040",
+   "ref": "0x204c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ＨＰ変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2069",
+   "addr": "0x2069",
+   "ref": "0x2079",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ストレス変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2096",
+   "addr": "0x2096",
+   "ref": "0x20a6",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "こづかい変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:20b9",
+   "addr": "0x20b9",
+   "ref": "0x20c1",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:20fe",
+   "addr": "0x20fe",
+   "ref": "0x212b",
+   "box": "textout",
+   "speaker": "",
+   "jp": "スランプ／不調／ＨＰ／ストレス／こづかい[n]",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2175",
+   "addr": "0x2175",
+   "ref": "0x217b",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:21b9",
+   "addr": "0x21b9",
+   "ref": "0x21bf",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:21fd",
+   "addr": "0x21fd",
+   "ref": "0x2203",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2241",
+   "addr": "0x2241",
+   "ref": "0x2247",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2536",
+   "addr": "0x2536",
+   "ref": "0x254c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "モードアイコン表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2569",
+   "addr": "0x2569",
+   "ref": "0x257f",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "モードアイコン消去",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:259c",
+   "addr": "0x259c",
+   "ref": "0x25a9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "75:買い物",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:25c6",
+   "addr": "0x25c6",
+   "ref": "0x25d5",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "76:スクール",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:25f2",
+   "addr": "0x25f2",
+   "ref": "0x25fd",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "77:散歩",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:261a",
+   "addr": "0x261a",
+   "ref": "0x2629",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "79:デパート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2646",
+   "addr": "0x2646",
+   "ref": "0x2658",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "117:身だしなみ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2675",
+   "addr": "0x2675",
+   "ref": "0x2681",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "118:休息",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:269e",
+   "addr": "0x269e",
+   "ref": "0x26aa",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "119:外出",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:26c7",
+   "addr": "0x26c7",
+   "ref": "0x26d3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "120:体操",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:26f0",
+   "addr": "0x26f0",
+   "ref": "0x2702",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "121:ＴＶを見る",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:271f",
+   "addr": "0x271f",
+   "ref": "0x272d",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "125:英会話",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:274a",
+   "addr": "0x274a",
+   "ref": "0x275a",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "126:ビジネス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2777",
+   "addr": "0x2777",
+   "ref": "0x278b",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "127:メンズエステ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:27a8",
+   "addr": "0x27a8",
+   "ref": "0x27bc",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "128:スポーツジム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:27d9",
+   "addr": "0x27d9",
+   "ref": "0x27f3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "129:ショッピングセンタ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2810",
+   "addr": "0x2810",
+   "ref": "0x2822",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "132:旅行に誘う",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:283f",
+   "addr": "0x283f",
+   "ref": "0x2853",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "133:デートに誘う",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2870",
+   "addr": "0x2870",
+   "ref": "0x2880",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "134:コンビニ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:289d",
+   "addr": "0x289d",
+   "ref": "0x28ad",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "267:おはなし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:28d8",
+   "addr": "0x28d8",
+   "ref": "0x28e0",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:2a87",
+   "addr": "0x2a87",
+   "ref": "0x2a9f",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "コマンドアイコン表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2abc",
+   "addr": "0x2abc",
+   "ref": "0x2ad4",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "コマンドアイコン消去",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2af1",
+   "addr": "0x2af1",
+   "ref": "0x2b00",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "71:システム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2b1d",
+   "addr": "0x2b1d",
+   "ref": "0x2b2c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "73:アイテム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2b49",
+   "addr": "0x2b49",
+   "ref": "0x2b5c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "74:スケジュール",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2b79",
+   "addr": "0x2b79",
+   "ref": "0x2b8a",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "78:ステータス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2ba7",
+   "addr": "0x2ba7",
+   "ref": "0x2bb4",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "80:ＴＥＬ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2bd1",
+   "addr": "0x2bd1",
+   "ref": "0x2bdc",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "81:寝る",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2bf9",
+   "addr": "0x2bf9",
+   "ref": "0x2c09",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "122:サポート",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2c26",
+   "addr": "0x2c26",
+   "ref": "0x2c3a",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "123:プロジェクト",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2c65",
+   "addr": "0x2c65",
+   "ref": "0x2c6d",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:2e14",
+   "addr": "0x2e14",
+   "ref": "0x2e24",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "コマンド選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2e37",
+   "addr": "0x2e37",
+   "ref": "0x2e3f",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:2fc7",
+   "addr": "0x2fc7",
+   "ref": "0x2fd1",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（日）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:2fe5",
+   "addr": "0x2fe5",
+   "ref": "0x2fef",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（月）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3003",
+   "addr": "0x3003",
+   "ref": "0x300d",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（火）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3021",
+   "addr": "0x3021",
+   "ref": "0x302b",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（水）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:303f",
+   "addr": "0x303f",
+   "ref": "0x3049",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（木）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:305d",
+   "addr": "0x305d",
+   "ref": "0x3067",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（金）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:307b",
+   "addr": "0x307b",
+   "ref": "0x3085",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "（土）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:30b4",
+   "addr": "0x30b4",
+   "ref": "0x30c8",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "平日コマンド選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:30e5",
+   "addr": "0x30e5",
+   "ref": "0x310d",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "平日コマンド選択（プロジェクトなし）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:312a",
+   "addr": "0x312a",
+   "ref": "0x3134",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "次の日",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:318c",
+   "addr": "0x318c",
+   "ref": "0x3194",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:31f5",
+   "addr": "0x31f5",
+   "ref": "0x31fb",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3239",
+   "addr": "0x3239",
+   "ref": "0x323f",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3290",
+   "addr": "0x3290",
+   "ref": "0x3295",
+   "box": "textout",
+   "speaker": "",
+   "jp": "[n]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:349a",
+   "addr": "0x349a",
+   "ref": "0x34ae",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "サポート内容選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:34c1",
+   "addr": "0x34c1",
+   "ref": "0x34c9",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:366c",
+   "addr": "0x366c",
+   "ref": "0x3682",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "表示ステータス選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3695",
+   "addr": "0x3695",
+   "ref": "0x369d",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:3840",
+   "addr": "0x3840",
+   "ref": "0x3852",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ステータス表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:386f",
+   "addr": "0x386f",
+   "ref": "0x3881",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ステータス消去",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:389e",
+   "addr": "0x389e",
+   "ref": "0x38aa",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "状態変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:38c7",
+   "addr": "0x38c7",
+   "ref": "0x38d3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ＨＰ変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:38f0",
+   "addr": "0x38f0",
+   "ref": "0x3900",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ストレス変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:391d",
+   "addr": "0x391d",
+   "ref": "0x392d",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "こづかい変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3940",
+   "addr": "0x3940",
+   "ref": "0x3948",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:3985",
+   "addr": "0x3985",
+   "ref": "0x39b2",
+   "box": "textout",
+   "speaker": "",
+   "jp": "スランプ／不調／ＨＰ／ストレス／こづかい[n]",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:39fc",
+   "addr": "0x39fc",
+   "ref": "0x3a02",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3a40",
+   "addr": "0x3a40",
+   "ref": "0x3a46",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3a84",
+   "addr": "0x3a84",
+   "ref": "0x3a8a",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3ac8",
+   "addr": "0x3ac8",
+   "ref": "0x3ace",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "／",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3dbd",
+   "addr": "0x3dbd",
+   "ref": "0x3dd3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "女の子アイコン選択",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3de6",
+   "addr": "0x3de6",
+   "ref": "0x3dee",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:3fa4",
+   "addr": "0x3fa4",
+   "ref": "0x3fac",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3fc9",
+   "addr": "0x3fc9",
+   "ref": "0x3fd1",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:3fee",
+   "addr": "0x3fee",
+   "ref": "0x3ff6",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4013",
+   "addr": "0x4013",
+   "ref": "0x401d",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:403a",
+   "addr": "0x403a",
+   "ref": "0x4042",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:405f",
+   "addr": "0x405f",
+   "ref": "0x4067",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4084",
+   "addr": "0x4084",
+   "ref": "0x408c",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:40a9",
+   "addr": "0x40a9",
+   "ref": "0x40b1",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:40c4",
+   "addr": "0x40c4",
+   "ref": "0x40cc",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:42e4",
+   "addr": "0x42e4",
+   "ref": "0x4302",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ＰＲＥＳＳ　ＳＴＡＲＴ実行",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:431f",
+   "addr": "0x431f",
+   "ref": "0x4331",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "待機時間＋２０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:434e",
+   "addr": "0x434e",
+   "ref": "0x4360",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "待機時間－２０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4373",
+   "addr": "0x4373",
+   "ref": "0x437b",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:43b8",
+   "addr": "0x43b8",
+   "ref": "0x43c1",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p0,0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:441c",
+   "addr": "0x441c",
+   "ref": "0x4427",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p17,12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:4636",
+   "addr": "0x4636",
+   "ref": "0x464e",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "タイトルメニュー実行",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:466b",
+   "addr": "0x466b",
+   "ref": "0x4689",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "おまけ１フラグＯＮ／ＯＦＦ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:46a6",
+   "addr": "0x46a6",
+   "ref": "0x46c4",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "おまけ２フラグＯＮ／ＯＦＦ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:46e1",
+   "addr": "0x46e1",
+   "ref": "0x46f3",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "待機時間＋２０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4710",
+   "addr": "0x4710",
+   "ref": "0x4722",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "待機時間－２０",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4735",
+   "addr": "0x4735",
+   "ref": "0x473d",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:477a",
+   "addr": "0x477a",
+   "ref": "0x4783",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p0,0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:47de",
+   "addr": "0x47de",
+   "ref": "0x47e9",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p18,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:4845",
+   "addr": "0x4845",
+   "ref": "0x4850",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p19,11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:48ac",
+   "addr": "0x48ac",
+   "ref": "0x48b7",
+   "box": "textout",
+   "speaker": "",
+   "jp": "%p17,12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:4b45",
+   "addr": "0x4b45",
+   "ref": "0x4b4d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:4bde",
+   "addr": "0x4bde",
+   "ref": "0x4bf0",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4c0d",
+   "addr": "0x4c0d",
+   "ref": "0x4c25",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4c42",
+   "addr": "0x4c42",
+   "ref": "0x4c5a",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（２）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4c77",
+   "addr": "0x4c77",
+   "ref": "0x4c8f",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（３）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4cac",
+   "addr": "0x4cac",
+   "ref": "0x4cc4",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（４）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4ce1",
+   "addr": "0x4ce1",
+   "ref": "0x4cf9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（５）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4d16",
+   "addr": "0x4d16",
+   "ref": "0x4d2e",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（６）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4d4b",
+   "addr": "0x4d4b",
+   "ref": "0x4d63",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（７）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4d80",
+   "addr": "0x4d80",
+   "ref": "0x4d98",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（８）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4db5",
+   "addr": "0x4db5",
+   "ref": "0x4dcd",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（９）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4dea",
+   "addr": "0x4dea",
+   "ref": "0x4e04",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１０）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4e21",
+   "addr": "0x4e21",
+   "ref": "0x4e3b",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１１）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4e58",
+   "addr": "0x4e58",
+   "ref": "0x4e72",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１２）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4e8f",
+   "addr": "0x4e8f",
+   "ref": "0x4ea9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１３）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4ec6",
+   "addr": "0x4ec6",
+   "ref": "0x4ee0",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１４）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4efd",
+   "addr": "0x4efd",
+   "ref": "0x4f17",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブ情報（１５）取得",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:4f2a",
+   "addr": "0x4f2a",
+   "ref": "0x4f32",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:4ff1",
+   "addr": "0x4ff1",
+   "ref": "0x5005",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブ情報取得中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5053",
+   "addr": "0x5053",
+   "ref": "0x5063",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "セーブ情報（",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5077",
+   "addr": "0x5077",
+   "ref": "0x5083",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "）取得中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:51f9",
+   "addr": "0x51f9",
+   "ref": "0x5205",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ＥＲＲ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:525a",
+   "addr": "0x525a",
+   "ref": "0x5262",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "１：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5296",
+   "addr": "0x5296",
+   "ref": "0x529e",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "２：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:52d2",
+   "addr": "0x52d2",
+   "ref": "0x52da",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "３：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:530d",
+   "addr": "0x530d",
+   "ref": "0x531f",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "処理に失敗した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:533e",
+   "addr": "0x533e",
+   "ref": "0x5350",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "未フォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:536f",
+   "addr": "0x536f",
+   "ref": "0x5385",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカード未装備",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:53a4",
+   "addr": "0x53a4",
+   "ref": "0x53ba",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカードが異常",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:53d9",
+   "addr": "0x53d9",
+   "ref": "0x53ef",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "空きブロックがない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:540e",
+   "addr": "0x540e",
+   "ref": "0x5428",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイルが見つからない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5447",
+   "addr": "0x5447",
+   "ref": "0x5463",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "すでにファイルが存在する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:54ca",
+   "addr": "0x54ca",
+   "ref": "0x54cf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:5664",
+   "addr": "0x5664",
+   "ref": "0x566c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:56fd",
+   "addr": "0x56fd",
+   "ref": "0x5711",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:572e",
+   "addr": "0x572e",
+   "ref": "0x5748",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5765",
+   "addr": "0x5765",
+   "ref": "0x577f",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（２）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:579c",
+   "addr": "0x579c",
+   "ref": "0x57b6",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（３）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:57d3",
+   "addr": "0x57d3",
+   "ref": "0x57ed",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（４）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:580a",
+   "addr": "0x580a",
+   "ref": "0x5824",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（５）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5841",
+   "addr": "0x5841",
+   "ref": "0x585b",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（６）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5878",
+   "addr": "0x5878",
+   "ref": "0x5892",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（７）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:58af",
+   "addr": "0x58af",
+   "ref": "0x58c9",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（８）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:58e6",
+   "addr": "0x58e6",
+   "ref": "0x5900",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（９）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:591d",
+   "addr": "0x591d",
+   "ref": "0x5939",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１０）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5956",
+   "addr": "0x5956",
+   "ref": "0x5972",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１１）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:598f",
+   "addr": "0x598f",
+   "ref": "0x59ab",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１２）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:59c8",
+   "addr": "0x59c8",
+   "ref": "0x59e4",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１３）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5a01",
+   "addr": "0x5a01",
+   "ref": "0x5a1d",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１４）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5a3a",
+   "addr": "0x5a3a",
+   "ref": "0x5a56",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "セーブデータ（１５）作成",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5a69",
+   "addr": "0x5a69",
+   "ref": "0x5a71",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:5b30",
+   "addr": "0x5b30",
+   "ref": "0x5b46",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブデータ作成中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5b94",
+   "addr": "0x5b94",
+   "ref": "0x5ba6",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "セーブデータ（",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5bba",
+   "addr": "0x5bba",
+   "ref": "0x5bc6",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "）作成中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5d3c",
+   "addr": "0x5d3c",
+   "ref": "0x5d48",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ＥＲＲ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5d7f",
+   "addr": "0x5d7f",
+   "ref": "0x5d8b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "作成終了",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5daa",
+   "addr": "0x5daa",
+   "ref": "0x5dbc",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "処理に失敗した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5ddb",
+   "addr": "0x5ddb",
+   "ref": "0x5ded",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "未フォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5e0c",
+   "addr": "0x5e0c",
+   "ref": "0x5e22",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカード未装備",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5e41",
+   "addr": "0x5e41",
+   "ref": "0x5e57",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカードが異常",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5e76",
+   "addr": "0x5e76",
+   "ref": "0x5e8c",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "空きブロックがない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5eab",
+   "addr": "0x5eab",
+   "ref": "0x5ec5",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイルが見つからない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5ee4",
+   "addr": "0x5ee4",
+   "ref": "0x5f00",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "すでにファイルが存在する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:5f67",
+   "addr": "0x5f67",
+   "ref": "0x5f6c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6101",
+   "addr": "0x6101",
+   "ref": "0x6109",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:619a",
+   "addr": "0x619a",
+   "ref": "0x61b8",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "メモリーカードフォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:61cb",
+   "addr": "0x61cb",
+   "ref": "0x61d3",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:625b",
+   "addr": "0x625b",
+   "ref": "0x627b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードフォーマット中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:637b",
+   "addr": "0x637b",
+   "ref": "0x6387",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ＥＲＲ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:63be",
+   "addr": "0x63be",
+   "ref": "0x63d2",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "フォーマット終了",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:63f1",
+   "addr": "0x63f1",
+   "ref": "0x6403",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "処理に失敗した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6422",
+   "addr": "0x6422",
+   "ref": "0x6434",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "未フォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6453",
+   "addr": "0x6453",
+   "ref": "0x6469",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカード未装備",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6488",
+   "addr": "0x6488",
+   "ref": "0x649e",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカードが異常",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:64bd",
+   "addr": "0x64bd",
+   "ref": "0x64d3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "空きブロックがない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:64f2",
+   "addr": "0x64f2",
+   "ref": "0x650c",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイルが見つからない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:652b",
+   "addr": "0x652b",
+   "ref": "0x6547",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "すでにファイルが存在する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:65ae",
+   "addr": "0x65ae",
+   "ref": "0x65b3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:66b9",
+   "addr": "0x66b9",
+   "ref": "0x66c1",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6752",
+   "addr": "0x6752",
+   "ref": "0x6770",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "メモリーカードファイル検索",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6783",
+   "addr": "0x6783",
+   "ref": "0x678b",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6813",
+   "addr": "0x6813",
+   "ref": "0x6825",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイル検索中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:688b",
+   "addr": "0x688b",
+   "ref": "0x6890",
+   "box": "func:cardfindfile",
+   "speaker": "",
+   "jp": "*",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6932",
+   "addr": "0x6932",
+   "ref": "0x693e",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ＥＲＲ：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6975",
+   "addr": "0x6975",
+   "ref": "0x6987",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "処理に失敗した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:69a6",
+   "addr": "0x69a6",
+   "ref": "0x69b8",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "未フォーマット",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:69d7",
+   "addr": "0x69d7",
+   "ref": "0x69ed",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカード未装備",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6a0c",
+   "addr": "0x6a0c",
+   "ref": "0x6a22",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリカードが異常",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6a41",
+   "addr": "0x6a41",
+   "ref": "0x6a57",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "空きブロックがない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6a76",
+   "addr": "0x6a76",
+   "ref": "0x6a90",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイルが見つからない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6aaf",
+   "addr": "0x6aaf",
+   "ref": "0x6acb",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "すでにファイルが存在する",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6b67",
+   "addr": "0x6b67",
+   "ref": "0x6b6c",
+   "box": "textout",
+   "speaker": "",
+   "jp": "[n]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6b8c",
+   "addr": "0x6b8c",
+   "ref": "0x6ba0",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファイル検索終了",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6bff",
+   "addr": "0x6bff",
+   "ref": "0x6c04",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6d16",
+   "addr": "0x6d16",
+   "ref": "0x6d1e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6da0",
+   "addr": "0x6da0",
+   "ref": "0x6dbc",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードチェック中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6de9",
+   "addr": "0x6de9",
+   "ref": "0x6df4",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardchk",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6e4c",
+   "addr": "0x6e4c",
+   "ref": "0x6e60",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブできません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6e68",
+   "addr": "0x6e68",
+   "ref": "0x6e6d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:6eb1",
+   "addr": "0x6eb1",
+   "ref": "0x6ebb",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "○○○",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6ed7",
+   "addr": "0x6ed7",
+   "ref": "0x6ee1",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "×××",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6efd",
+   "addr": "0x6efd",
+   "ref": "0x6f07",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "△△△",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6f23",
+   "addr": "0x6f23",
+   "ref": "0x6f2d",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "□□□",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6f49",
+   "addr": "0x6f49",
+   "ref": "0x6f55",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "キャベツ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6f71",
+   "addr": "0x6f71",
+   "ref": "0x6f7d",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ニンジン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6f99",
+   "addr": "0x6f99",
+   "ref": "0x6fa3",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "トマト",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6fbf",
+   "addr": "0x6fbf",
+   "ref": "0x6fcb",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "キュウリ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:6fe7",
+   "addr": "0x6fe7",
+   "ref": "0x6ff1",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "みかん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:700d",
+   "addr": "0x700d",
+   "ref": "0x7017",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "りんご",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7033",
+   "addr": "0x7033",
+   "ref": "0x703d",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "いちご",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7059",
+   "addr": "0x7059",
+   "ref": "0x7065",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ニワトリ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7081",
+   "addr": "0x7081",
+   "ref": "0x708b",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "カラス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:70a7",
+   "addr": "0x70a7",
+   "ref": "0x70b3",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ダチョウ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:70cf",
+   "addr": "0x70cf",
+   "ref": "0x70d7",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ハト",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:70f3",
+   "addr": "0x70f3",
+   "ref": "0x70fd",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "スズメ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7134",
+   "addr": "0x7134",
+   "ref": "0x713c",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "１：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7171",
+   "addr": "0x7171",
+   "ref": "0x7179",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "２：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:71ae",
+   "addr": "0x71ae",
+   "ref": "0x71b6",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "３：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:71e3",
+   "addr": "0x71e3",
+   "ref": "0x71f1",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "データ変更",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7204",
+   "addr": "0x7204",
+   "ref": "0x720c",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7279",
+   "addr": "0x7279",
+   "ref": "0x727f",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "年",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:72bd",
+   "addr": "0x72bd",
+   "ref": "0x72c3",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7301",
+   "addr": "0x7301",
+   "ref": "0x7308",
+   "box": "textout",
+   "speaker": "",
+   "jp": "日[n]",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7323",
+   "addr": "0x7323",
+   "ref": "0x732b",
+   "box": "textout",
+   "speaker": "",
+   "jp": "氏：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7347",
+   "addr": "0x7347",
+   "ref": "0x7351",
+   "box": "textout",
+   "speaker": "",
+   "jp": "　名：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7367",
+   "addr": "0x7367",
+   "ref": "0x736d",
+   "box": "textout",
+   "speaker": "",
+   "jp": "（",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7383",
+   "addr": "0x7383",
+   "ref": "0x7389",
+   "box": "textout",
+   "speaker": "",
+   "jp": "）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:73b0",
+   "addr": "0x73b0",
+   "ref": "0x73c0",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "データセーブ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7431",
+   "addr": "0x7431",
+   "ref": "0x7443",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "データセーブ中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7476",
+   "addr": "0x7476",
+   "ref": "0x7482",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardsave",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:749c",
+   "addr": "0x749c",
+   "ref": "0x74aa",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブ終了",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:74b2",
+   "addr": "0x74b2",
+   "ref": "0x74b7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7525",
+   "addr": "0x7525",
+   "ref": "0x752b",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7564",
+   "addr": "0x7564",
+   "ref": "0x756c",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:77ae",
+   "addr": "0x77ae",
+   "ref": "0x77b6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7838",
+   "addr": "0x7838",
+   "ref": "0x7854",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "メモリーカードチェック中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7881",
+   "addr": "0x7881",
+   "ref": "0x788c",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardchk",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:78e4",
+   "addr": "0x78e4",
+   "ref": "0x78f8",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ロードできません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7900",
+   "addr": "0x7900",
+   "ref": "0x7905",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7952",
+   "addr": "0x7952",
+   "ref": "0x795a",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "１：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:798f",
+   "addr": "0x798f",
+   "ref": "0x7997",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "２：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:79cc",
+   "addr": "0x79cc",
+   "ref": "0x79d4",
+   "box": "svar:SaveInfoS",
+   "speaker": "",
+   "jp": "３：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:79f7",
+   "addr": "0x79f7",
+   "ref": "0x79ff",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7a6c",
+   "addr": "0x7a6c",
+   "ref": "0x7a72",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "年",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7ab0",
+   "addr": "0x7ab0",
+   "ref": "0x7ab6",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7af4",
+   "addr": "0x7af4",
+   "ref": "0x7afb",
+   "box": "textout",
+   "speaker": "",
+   "jp": "日[n]",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7b16",
+   "addr": "0x7b16",
+   "ref": "0x7b1e",
+   "box": "textout",
+   "speaker": "",
+   "jp": "氏：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7b3a",
+   "addr": "0x7b3a",
+   "ref": "0x7b44",
+   "box": "textout",
+   "speaker": "",
+   "jp": "　名：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7b5a",
+   "addr": "0x7b5a",
+   "ref": "0x7b60",
+   "box": "textout",
+   "speaker": "",
+   "jp": "（",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7b76",
+   "addr": "0x7b76",
+   "ref": "0x7b7c",
+   "box": "textout",
+   "speaker": "",
+   "jp": "）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7ba3",
+   "addr": "0x7ba3",
+   "ref": "0x7bb3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "データロード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7c6d",
+   "addr": "0x7c6d",
+   "ref": "0x7c85",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブされていません",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7c8d",
+   "addr": "0x7c8d",
+   "ref": "0x7c92",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7cbd",
+   "addr": "0x7cbd",
+   "ref": "0x7ccf",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "データロード中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7d02",
+   "addr": "0x7d02",
+   "ref": "0x7d0e",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardload",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7d28",
+   "addr": "0x7d28",
+   "ref": "0x7d36",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ロード終了",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7d3e",
+   "addr": "0x7d3e",
+   "ref": "0x7d43",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7e3d",
+   "addr": "0x7e3d",
+   "ref": "0x7e4d",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "テキスト表示",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7e61",
+   "addr": "0x7e61",
+   "ref": "0x7e6f",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "あいうえお",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7e83",
+   "addr": "0x7e83",
+   "ref": "0x7e95",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ＡＢＣＤＥＦＧ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7ea9",
+   "addr": "0x7ea9",
+   "ref": "0x7ebf",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "梓凹暇鑑起傑憲嵯菜",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7ed3",
+   "addr": "0x7ed3",
+   "ref": "0x7ee1",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "綬推存釘展",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "_FUNCTST:7ef6",
+   "addr": "0x7ef6",
+   "ref": "0x7f02",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "ShowText",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7f17",
+   "addr": "0x7f17",
+   "ref": "0x7f23",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "HideText",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7f38",
+   "addr": "0x7f38",
+   "ref": "0x7f44",
+   "box": "svar:Item",
+   "speaker": "",
+   "jp": "MoveText",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "_FUNCTST:7fcd",
+   "addr": "0x7fcd",
+   "ref": "0x7fd5",
+   "box": "vararg:opendebsel",
+   "speaker": "",
+   "jp": "Item",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

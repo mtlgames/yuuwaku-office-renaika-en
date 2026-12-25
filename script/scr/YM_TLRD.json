@@ -1,0 +1,105 @@
+{
+ "file": "YM_TLRD._SP",
+ "entries": [
+  {
+   "id": "YM_TLRD:002a",
+   "addr": "0x002a",
+   "ref": "0x002e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRD:0036",
+   "addr": "0x0036",
+   "ref": "0x005a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度、休みに旅行に行きませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRD:0074",
+   "addr": "0x0074",
+   "ref": "0x0079",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRD:00c1",
+   "addr": "0x00c1",
+   "ref": "0x00c9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRD:00d1",
+   "addr": "0x00d1",
+   "ref": "0x00de",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10962",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRD:00e6",
+   "addr": "0x00e6",
+   "ref": "0x0108",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「ごめんなさい。折角だけど……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRD:0110",
+   "addr": "0x0110",
+   "ref": "0x012e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　もう、予定が入ってるの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRD:0136",
+   "addr": "0x0136",
+   "ref": "0x0156",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それじゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRD:0170",
+   "addr": "0x0170",
+   "ref": "0x0175",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRD:018f",
+   "addr": "0x018f",
+   "ref": "0x0199",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

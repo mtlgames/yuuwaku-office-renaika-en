@@ -1,0 +1,1375 @@
+{
+ "file": "YA_F1B2._SP",
+ "entries": [
+  {
+   "id": "YA_F1B2:0000",
+   "addr": "0x0000",
+   "ref": "0x0009",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0051",
+   "addr": "0x0051",
+   "ref": "0x0059",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:00c4",
+   "addr": "0x00c4",
+   "ref": "0x00c8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日で旅行も３日目だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:00fa",
+   "addr": "0x00fa",
+   "ref": "0x0116",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　恵ちゃんは、先に食事に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:011e",
+   "addr": "0x011e",
+   "ref": "0x0136",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　行ってるのかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0150",
+   "addr": "0x0150",
+   "ref": "0x0155",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0186",
+   "addr": "0x0186",
+   "ref": "0x018e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:01b7",
+   "addr": "0x01b7",
+   "ref": "0x01bf",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:021e",
+   "addr": "0x021e",
+   "ref": "0x0226",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:022e",
+   "addr": "0x022e",
+   "ref": "0x023b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00746",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0243",
+   "addr": "0x0243",
+   "ref": "0x0253",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "おはようっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:026f",
+   "addr": "0x026f",
+   "ref": "0x0279",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0284",
+   "addr": "0x0284",
+   "ref": "0x02a8",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "その顔は、よく眠れたみたいだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:02b0",
+   "addr": "0x02b0",
+   "ref": "0x02d4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ねえ、この後の予定は、どうする？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:030b",
+   "addr": "0x030b",
+   "ref": "0x0327",
+   "box": "select",
+   "speaker": "",
+   "jp": "やっぱりスキーが好きだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:032f",
+   "addr": "0x032f",
+   "ref": "0x0345",
+   "box": "select",
+   "speaker": "",
+   "jp": "絶対に温泉に行く！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:03b9",
+   "addr": "0x03b9",
+   "ref": "0x03bd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03e9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレはやっぱり、スキーが好きだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0403",
+   "addr": "0x0403",
+   "ref": "0x0408",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:04a1",
+   "addr": "0x04a1",
+   "ref": "0x04a9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:04b1",
+   "addr": "0x04b1",
+   "ref": "0x04be",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00785",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:04c6",
+   "addr": "0x04c6",
+   "ref": "0x04ec",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "昨日の疲れがちょっと残ってるけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:04f4",
+   "addr": "0x04f4",
+   "ref": "0x0512",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日もはりきって滑ろうね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:051a",
+   "addr": "0x051a",
+   "ref": "0x0540",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、さっそく出かけようか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:055a",
+   "addr": "0x055a",
+   "ref": "0x055f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:05be",
+   "addr": "0x05be",
+   "ref": "0x05c6",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:05ef",
+   "addr": "0x05ef",
+   "ref": "0x05f7",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:064b",
+   "addr": "0x064b",
+   "ref": "0x0655",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07054",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:068b",
+   "addr": "0x068b",
+   "ref": "0x0693",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:069b",
+   "addr": "0x069b",
+   "ref": "0x06a8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00786",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:06b0",
+   "addr": "0x06b0",
+   "ref": "0x06c4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日はなんだか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:06e0",
+   "addr": "0x06e0",
+   "ref": "0x06ea",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:06f5",
+   "addr": "0x06f5",
+   "ref": "0x0719",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "背中ばっかり見て、滑ってたような",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0721",
+   "addr": "0x0721",
+   "ref": "0x0735",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気がするな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0755",
+   "addr": "0x0755",
+   "ref": "0x075a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:078b",
+   "addr": "0x078b",
+   "ref": "0x0793",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:07bc",
+   "addr": "0x07bc",
+   "ref": "0x07c4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:07cc",
+   "addr": "0x07cc",
+   "ref": "0x07d9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00787",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:07e1",
+   "addr": "0x07e1",
+   "ref": "0x0807",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "後ろ姿、けっこうサマになってたよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:080f",
+   "addr": "0x080f",
+   "ref": "0x0837",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……また今度、一緒に滑りにこようね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0851",
+   "addr": "0x0851",
+   "ref": "0x0856",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0887",
+   "addr": "0x0887",
+   "ref": "0x088f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_a",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:08b8",
+   "addr": "0x08b8",
+   "ref": "0x08c0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:08c8",
+   "addr": "0x08c8",
+   "ref": "0x08d5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00788",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:08dd",
+   "addr": "0x08dd",
+   "ref": "0x0901",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そろそろホテルに戻ろうよ。最近、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0909",
+   "addr": "0x0909",
+   "ref": "0x0931",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ちゃんとした運動ってやってないから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0939",
+   "addr": "0x0939",
+   "ref": "0x095f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "明日、筋肉痛にならないといいけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0979",
+   "addr": "0x0979",
+   "ref": "0x097e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:09cb",
+   "addr": "0x09cb",
+   "ref": "0x09cf",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:09d7",
+   "addr": "0x09d7",
+   "ref": "0x09fb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰がなんていおうと、絶対に温泉に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0a03",
+   "addr": "0x0a03",
+   "ref": "0x0a0d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "行く！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0a27",
+   "addr": "0x0a27",
+   "ref": "0x0a2c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0ac5",
+   "addr": "0x0ac5",
+   "ref": "0x0acd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0ad5",
+   "addr": "0x0ad5",
+   "ref": "0x0ae2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00776",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0aea",
+   "addr": "0x0aea",
+   "ref": "0x0b12",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "随分、嬉しそうだね。言っておくけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0b1a",
+   "addr": "0x0b1a",
+   "ref": "0x0b40",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "この近くの温泉は、混浴じゃないよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0b48",
+   "addr": "0x0b48",
+   "ref": "0x0b6c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……あ、すごくガッカリしてるぅ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0b86",
+   "addr": "0x0b86",
+   "ref": "0x0b8b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0bbc",
+   "addr": "0x0bbc",
+   "ref": "0x0bc4",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0bed",
+   "addr": "0x0bed",
+   "ref": "0x0bf5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0bfd",
+   "addr": "0x0bfd",
+   "ref": "0x0c0a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00777",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0c12",
+   "addr": "0x0c12",
+   "ref": "0x0c1a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0c36",
+   "addr": "0x0c36",
+   "ref": "0x0c4e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンとなら、混浴でも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0c59",
+   "addr": "0x0c59",
+   "ref": "0x0c7f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "よかったけどね。なーんて。ふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0c87",
+   "addr": "0x0c87",
+   "ref": "0x0cad",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "他の人も入ってくるから、イヤだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0ccd",
+   "addr": "0x0ccd",
+   "ref": "0x0cd2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0d03",
+   "addr": "0x0d03",
+   "ref": "0x0d0b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0d34",
+   "addr": "0x0d34",
+   "ref": "0x0d3c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0d44",
+   "addr": "0x0d44",
+   "ref": "0x0d51",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00778",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0d59",
+   "addr": "0x0d59",
+   "ref": "0x0d81",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "え？　今すぐバスルームで混浴したい？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0d9b",
+   "addr": "0x0d9b",
+   "ref": "0x0da0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0dd1",
+   "addr": "0x0dd1",
+   "ref": "0x0dd9",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0e02",
+   "addr": "0x0e02",
+   "ref": "0x0e0a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0e12",
+   "addr": "0x0e12",
+   "ref": "0x0e1f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00779",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0e27",
+   "addr": "0x0e27",
+   "ref": "0x0e45",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "んもう、バカいってないで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0e4d",
+   "addr": "0x0e4d",
+   "ref": "0x0e73",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "温泉行くのっ。ほら、早く支度して。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0e8d",
+   "addr": "0x0e8d",
+   "ref": "0x0e92",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0ef1",
+   "addr": "0x0ef1",
+   "ref": "0x0ef9",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0f4d",
+   "addr": "0x0f4d",
+   "ref": "0x0f57",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07053",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0f8d",
+   "addr": "0x0f8d",
+   "ref": "0x0f91",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:0f99",
+   "addr": "0x0f99",
+   "ref": "0x0fb9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（あれ？　湯けむりの向こうに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0fc1",
+   "addr": "0x0fc1",
+   "ref": "0x0fd7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　見える影は……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:0ff1",
+   "addr": "0x0ff1",
+   "ref": "0x0ff6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1010",
+   "addr": "0x1010",
+   "ref": "0x1018",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:106f",
+   "addr": "0x106f",
+   "ref": "0x1077",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:107f",
+   "addr": "0x107f",
+   "ref": "0x108c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00780",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1094",
+   "addr": "0x1094",
+   "ref": "0x10ae",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ごめん、やっぱりここ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:10b6",
+   "addr": "0x10b6",
+   "ref": "0x10d2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "混浴の温泉だったみたい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:10da",
+   "addr": "0x10da",
+   "ref": "0x1100",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……なにを今さら、慌ててるのやら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:111a",
+   "addr": "0x111a",
+   "ref": "0x111f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1150",
+   "addr": "0x1150",
+   "ref": "0x1158",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1181",
+   "addr": "0x1181",
+   "ref": "0x1189",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1191",
+   "addr": "0x1191",
+   "ref": "0x119e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00781",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:11a6",
+   "addr": "0x11a6",
+   "ref": "0x11cc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "え？　なんで浴衣を着てるのかって？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:11e6",
+   "addr": "0x11e6",
+   "ref": "0x11eb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:121c",
+   "addr": "0x121c",
+   "ref": "0x1224",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:124d",
+   "addr": "0x124d",
+   "ref": "0x1255",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:125d",
+   "addr": "0x125d",
+   "ref": "0x126a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00782",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1272",
+   "addr": "0x1272",
+   "ref": "0x1298",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それはもう、上がったからに決まって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:12a0",
+   "addr": "0x12a0",
+   "ref": "0x12aa",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "るよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:12c6",
+   "addr": "0x12c6",
+   "ref": "0x12dc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンが、さっきから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:12e7",
+   "addr": "0x12e7",
+   "ref": "0x1303",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うとうとしてる間にねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1323",
+   "addr": "0x1323",
+   "ref": "0x1328",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1359",
+   "addr": "0x1359",
+   "ref": "0x1361",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:138a",
+   "addr": "0x138a",
+   "ref": "0x1392",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:139a",
+   "addr": "0x139a",
+   "ref": "0x13a7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00783",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:13c2",
+   "addr": "0x13c2",
+   "ref": "0x13dc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クン、疲れがけっこう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:13e7",
+   "addr": "0x13e7",
+   "ref": "0x140b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "たまってるみたいだね。のぼせない",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1413",
+   "addr": "0x1413",
+   "ref": "0x1439",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うちに、早くあがったほうがいいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1459",
+   "addr": "0x1459",
+   "ref": "0x145e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:148f",
+   "addr": "0x148f",
+   "ref": "0x1497",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:14c0",
+   "addr": "0x14c0",
+   "ref": "0x14c8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:14d0",
+   "addr": "0x14d0",
+   "ref": "0x14dd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00784",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:14e5",
+   "addr": "0x14e5",
+   "ref": "0x1507",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "部屋に戻ったら、マッサージして",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:150f",
+   "addr": "0x150f",
+   "ref": "0x1531",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あげるよ。……言っておくけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1539",
+   "addr": "0x1539",
+   "ref": "0x1557",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "普通のマッサージだからね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1571",
+   "addr": "0x1571",
+   "ref": "0x1576",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:15db",
+   "addr": "0x15db",
+   "ref": "0x15e3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:160c",
+   "addr": "0x160c",
+   "ref": "0x1614",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:167f",
+   "addr": "0x167f",
+   "ref": "0x1687",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:168f",
+   "addr": "0x168f",
+   "ref": "0x169c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00769",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:16a4",
+   "addr": "0x16a4",
+   "ref": "0x16c8",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日も楽しかったね。こんな風に、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:16d0",
+   "addr": "0x16d0",
+   "ref": "0x16f6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "毎日一緒にいられるといいのに……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:16fe",
+   "addr": "0x16fe",
+   "ref": "0x171a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ねえ、もっと近くに来て。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1734",
+   "addr": "0x1734",
+   "ref": "0x1739",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1781",
+   "addr": "0x1781",
+   "ref": "0x178a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:17bb",
+   "addr": "0x17bb",
+   "ref": "0x17c3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:17cb",
+   "addr": "0x17cb",
+   "ref": "0x17d8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00770",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:17e0",
+   "addr": "0x17e0",
+   "ref": "0x1806",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "これからのことは、わからないけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:180e",
+   "addr": "0x180e",
+   "ref": "0x1830",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今は、思い出をありがとう……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:184a",
+   "addr": "0x184a",
+   "ref": "0x184f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:1869",
+   "addr": "0x1869",
+   "ref": "0x1871",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:1879",
+   "addr": "0x1879",
+   "ref": "0x1886",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00226",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:188e",
+   "addr": "0x188e",
+   "ref": "0x18a0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……んっ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_F1B2:18ba",
+   "addr": "0x18ba",
+   "ref": "0x18bf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_F1B2:191e",
+   "addr": "0x191e",
+   "ref": "0x1927",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

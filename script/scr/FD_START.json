@@ -1,0 +1,875 @@
+{
+ "file": "FD_START._SP",
+ "entries": [
+  {
+   "id": "FD_START:0043",
+   "addr": "0x0043",
+   "ref": "0x004f",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "fd_init1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0069",
+   "addr": "0x0069",
+   "ref": "0x0075",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "fd_init2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:008f",
+   "addr": "0x008f",
+   "ref": "0x009b",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "fd_init0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:00e3",
+   "addr": "0x00e3",
+   "ref": "0x00e7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0118",
+   "addr": "0x0118",
+   "ref": "0x0123",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "takara2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0186",
+   "addr": "0x0186",
+   "ref": "0x0191",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "cardchk",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0347",
+   "addr": "0x0347",
+   "ref": "0x0358",
+   "box": "func:cardfindfile",
+   "speaker": "",
+   "jp": "BISLPS-01167*",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:03e5",
+   "addr": "0x03e5",
+   "ref": "0x03ef",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v00035",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0413",
+   "addr": "0x0413",
+   "ref": "0x041d",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v02943",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0441",
+   "addr": "0x0441",
+   "ref": "0x044b",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v04085",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:046f",
+   "addr": "0x046f",
+   "ref": "0x0479",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v06043",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:049d",
+   "addr": "0x049d",
+   "ref": "0x04a7",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v08047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04d5",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v11031",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:04f9",
+   "addr": "0x04f9",
+   "ref": "0x0503",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v12045",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0527",
+   "addr": "0x0527",
+   "ref": "0x0531",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v14041",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:05d3",
+   "addr": "0x05d3",
+   "ref": "0x05d7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:05f1",
+   "addr": "0x05f1",
+   "ref": "0x05f9",
+   "box": "func:playmovie",
+   "speaker": "",
+   "jp": "YUOP",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0646",
+   "addr": "0x0646",
+   "ref": "0x064e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0716",
+   "addr": "0x0716",
+   "ref": "0x0720",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v00036",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0756",
+   "addr": "0x0756",
+   "ref": "0x0760",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v00037",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0784",
+   "addr": "0x0784",
+   "ref": "0x078e",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v02925",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:07c4",
+   "addr": "0x07c4",
+   "ref": "0x07ce",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v02924",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:07f2",
+   "addr": "0x07f2",
+   "ref": "0x07fc",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v04056",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0832",
+   "addr": "0x0832",
+   "ref": "0x083c",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v04057",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0860",
+   "addr": "0x0860",
+   "ref": "0x086a",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v06044",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:08a0",
+   "addr": "0x08a0",
+   "ref": "0x08aa",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v06045",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:08ce",
+   "addr": "0x08ce",
+   "ref": "0x08d8",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v08048",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:090e",
+   "addr": "0x090e",
+   "ref": "0x0918",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v08049",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:093c",
+   "addr": "0x093c",
+   "ref": "0x0946",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v11032",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:097c",
+   "addr": "0x097c",
+   "ref": "0x0986",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v11033",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:09aa",
+   "addr": "0x09aa",
+   "ref": "0x09b4",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v12046",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:09ea",
+   "addr": "0x09ea",
+   "ref": "0x09f4",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v12047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0a18",
+   "addr": "0x0a18",
+   "ref": "0x0a22",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v14042",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0a58",
+   "addr": "0x0a58",
+   "ref": "0x0a62",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v14043",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0c41",
+   "addr": "0x0c41",
+   "ref": "0x0c4d",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "saveload",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0f25",
+   "addr": "0x0f25",
+   "ref": "0x0f2d",
+   "box": "svar:seifukuhim",
+   "speaker": "",
+   "jp": "HK_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0f42",
+   "addr": "0x0f42",
+   "ref": "0x0f4a",
+   "box": "svar:seifukuhim",
+   "speaker": "",
+   "jp": "HK_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0faa",
+   "addr": "0x0faa",
+   "ref": "0x0fb2",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:0fc7",
+   "addr": "0x0fc7",
+   "ref": "0x0fcf",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:102f",
+   "addr": "0x102f",
+   "ref": "0x1037",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:104c",
+   "addr": "0x104c",
+   "ref": "0x1054",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:10b4",
+   "addr": "0x10b4",
+   "ref": "0x10bc",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:10d1",
+   "addr": "0x10d1",
+   "ref": "0x10d9",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1169",
+   "addr": "0x1169",
+   "ref": "0x1171",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1186",
+   "addr": "0x1186",
+   "ref": "0x118e",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:11d6",
+   "addr": "0x11d6",
+   "ref": "0x11de",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:11f3",
+   "addr": "0x11f3",
+   "ref": "0x11fb",
+   "box": "svar:seifukuaga",
+   "speaker": "",
+   "jp": "AG_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1222",
+   "addr": "0x1222",
+   "ref": "0x1234",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "光速ジェッター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:124e",
+   "addr": "0x124e",
+   "ref": "0x1260",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンコーナー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:127a",
+   "addr": "0x127a",
+   "ref": "0x128c",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "マリンワールド",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:12a6",
+   "addr": "0x12a6",
+   "ref": "0x12b8",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カートでＧＯ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:12d2",
+   "addr": "0x12d2",
+   "ref": "0x12e4",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ナイトパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:12fe",
+   "addr": "0x12fe",
+   "ref": "0x130e",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "地方売り込み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1328",
+   "addr": "0x1328",
+   "ref": "0x1336",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "南国見本市",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1350",
+   "addr": "0x1350",
+   "ref": "0x135c",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おみやげ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1376",
+   "addr": "0x1376",
+   "ref": "0x1380",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "店巡回",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:139a",
+   "addr": "0x139a",
+   "ref": "0x13ac",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新規ルート開拓",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:13c6",
+   "addr": "0x13c6",
+   "ref": "0x13d4",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "キャラバン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:13ee",
+   "addr": "0x13ee",
+   "ref": "0x1400",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:141a",
+   "addr": "0x141a",
+   "ref": "0x142c",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おもちゃフェア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1446",
+   "addr": "0x1446",
+   "ref": "0x1454",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "Ｔ－ＬＡＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:146e",
+   "addr": "0x146e",
+   "ref": "0x147e",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1498",
+   "addr": "0x1498",
+   "ref": "0x14a6",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カーレース",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:14c0",
+   "addr": "0x14c0",
+   "ref": "0x14d0",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "経理システム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:14ea",
+   "addr": "0x14ea",
+   "ref": "0x14fa",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ＯＳ入れ替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1514",
+   "addr": "0x1514",
+   "ref": "0x1520",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "年次決算",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:153a",
+   "addr": "0x153a",
+   "ref": "0x1544",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "棚卸し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:155e",
+   "addr": "0x155e",
+   "ref": "0x156e",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "管理状況確認",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1588",
+   "addr": "0x1588",
+   "ref": "0x1594",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社長避暑",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:15ae",
+   "addr": "0x15ae",
+   "ref": "0x15c0",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "タイアップ会見",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:15da",
+   "addr": "0x15da",
+   "ref": "0x15e6",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新人研修",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1600",
+   "addr": "0x1600",
+   "ref": "0x1610",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内不満調査",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:162a",
+   "addr": "0x162a",
+   "ref": "0x1636",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内探偵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1650",
+   "addr": "0x1650",
+   "ref": "0x1662",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新キャラクター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:167c",
+   "addr": "0x167c",
+   "ref": "0x1686",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "デビル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:16a0",
+   "addr": "0x16a0",
+   "ref": "0x16b0",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリン展示会",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:16ca",
+   "addr": "0x16ca",
+   "ref": "0x16d8",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "エンジェル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:16f2",
+   "addr": "0x16f2",
+   "ref": "0x1704",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "クリスマス限定",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:171e",
+   "addr": "0x171e",
+   "ref": "0x172c",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新商品試作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1746",
+   "addr": "0x1746",
+   "ref": "0x1756",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ウエディング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "FD_START:1874",
+   "addr": "0x1874",
+   "ref": "0x187c",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "love",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:18ad",
+   "addr": "0x18ad",
+   "ref": "0x18b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1956",
+   "addr": "0x1956",
+   "ref": "0x1960",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "omake1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:19aa",
+   "addr": "0x19aa",
+   "ref": "0x19b4",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "omake2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1a51",
+   "addr": "0x1a51",
+   "ref": "0x1a5c",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "initvar",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1a76",
+   "addr": "0x1a76",
+   "ref": "0x1a80",
+   "box": "resource:chain",
+   "speaker": "",
+   "jp": "_debug",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "FD_START:1ae0",
+   "addr": "0x1ae0",
+   "ref": "0x1aeb",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "Ho_op_1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

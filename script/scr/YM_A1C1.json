@@ -1,0 +1,535 @@
+{
+ "file": "YM_A1C1._SP",
+ "entries": [
+  {
+   "id": "YM_A1C1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0120",
+   "addr": "0x0120",
+   "ref": "0x0124",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:012c",
+   "addr": "0x012c",
+   "ref": "0x0136",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ども、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0152",
+   "addr": "0x0152",
+   "ref": "0x0168",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "です。先日の会議の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0173",
+   "addr": "0x0173",
+   "ref": "0x0197",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "資料を持ってきました。……あれ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:019f",
+   "addr": "0x019f",
+   "ref": "0x01bf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "秘書課は山下さんだけですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:01dd",
+   "addr": "0x01dd",
+   "ref": "0x01e2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:025e",
+   "addr": "0x025e",
+   "ref": "0x0266",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:026e",
+   "addr": "0x026e",
+   "ref": "0x027b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10219",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0283",
+   "addr": "0x0283",
+   "ref": "0x02a9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "他の人はプロジェクトの準備で出てし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:02b1",
+   "addr": "0x02b1",
+   "ref": "0x02d7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "まっているの。取りあえず、話を聞い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:02df",
+   "addr": "0x02df",
+   "ref": "0x0305",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "とくようにと担当にいわれています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:031f",
+   "addr": "0x031f",
+   "ref": "0x0324",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:036c",
+   "addr": "0x036c",
+   "ref": "0x0370",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0378",
+   "addr": "0x0378",
+   "ref": "0x039a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "じゃ、これについてですが……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:03b4",
+   "addr": "0x03b4",
+   "ref": "0x03b9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0401",
+   "addr": "0x0401",
+   "ref": "0x0409",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0485",
+   "addr": "0x0485",
+   "ref": "0x0489",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0491",
+   "addr": "0x0491",
+   "ref": "0x04b1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "説明としてこれでいいですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04d0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0518",
+   "addr": "0x0518",
+   "ref": "0x0520",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0528",
+   "addr": "0x0528",
+   "ref": "0x0535",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10220",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:053d",
+   "addr": "0x053d",
+   "ref": "0x0561",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ありがとう、わかりやすかったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0569",
+   "addr": "0x0569",
+   "ref": "0x058f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "もし、わからないところがあったら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0597",
+   "addr": "0x0597",
+   "ref": "0x05b7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "後で社内メールで聞いていい？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:05d1",
+   "addr": "0x05d1",
+   "ref": "0x05d6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:061e",
+   "addr": "0x061e",
+   "ref": "0x0622",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:062a",
+   "addr": "0x062a",
+   "ref": "0x0652",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あ、そういうことでしたら、オレ個人の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:065a",
+   "addr": "0x065a",
+   "ref": "0x0680",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "名刺をあげますよ。質問があったら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0688",
+   "addr": "0x0688",
+   "ref": "0x06a6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "遠慮なく連絡してください。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:06c0",
+   "addr": "0x06c0",
+   "ref": "0x06c5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0758",
+   "addr": "0x0758",
+   "ref": "0x0760",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0768",
+   "addr": "0x0768",
+   "ref": "0x0775",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10222",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:077d",
+   "addr": "0x077d",
+   "ref": "0x07a3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "じゃ、私も自分用の名刺をあげるわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:07ab",
+   "addr": "0x07ab",
+   "ref": "0x07d3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "パソコンは苦手だけど、メールアドレス",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:07db",
+   "addr": "0x07db",
+   "ref": "0x07f7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "は持ってるのよね、私も。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0811",
+   "addr": "0x0811",
+   "ref": "0x0816",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0892",
+   "addr": "0x0892",
+   "ref": "0x089a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:08a2",
+   "addr": "0x08a2",
+   "ref": "0x08af",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10223",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:08b7",
+   "addr": "0x08b7",
+   "ref": "0x08df",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "でも、なかなか出す相手がいないから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:08e7",
+   "addr": "0x08e7",
+   "ref": "0x08ff",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あまり使わないのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0907",
+   "addr": "0x0907",
+   "ref": "0x092d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今度、メールを出してもいいかしら。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0947",
+   "addr": "0x0947",
+   "ref": "0x094c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0994",
+   "addr": "0x0994",
+   "ref": "0x0998",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:09a0",
+   "addr": "0x09a0",
+   "ref": "0x09b8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "もちろん大歓迎です。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:09c0",
+   "addr": "0x09c0",
+   "ref": "0x09d8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "じゃ、オレはこれで。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:09f2",
+   "addr": "0x09f2",
+   "ref": "0x09f7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0a8a",
+   "addr": "0x0a8a",
+   "ref": "0x0a92",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0a9a",
+   "addr": "0x0a9a",
+   "ref": "0x0aa7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10224",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_A1C1:0aaf",
+   "addr": "0x0aaf",
+   "ref": "0x0abf",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0ac7",
+   "addr": "0x0ac7",
+   "ref": "0x0aed",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "じゃ、担当者に渡したら後でメールを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0af5",
+   "addr": "0x0af5",
+   "ref": "0x0b09",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "入れておきます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_A1C1:0b23",
+   "addr": "0x0b23",
+   "ref": "0x0b28",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

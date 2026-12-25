@@ -1,0 +1,415 @@
+{
+ "file": "HI_TLHC._SP",
+ "entries": [
+  {
+   "id": "HI_TLHC:00d4",
+   "addr": "0x00d4",
+   "ref": "0x00d8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:00e0",
+   "addr": "0x00e0",
+   "ref": "0x0100",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっと声を聞きたくて……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:011a",
+   "addr": "0x011a",
+   "ref": "0x011f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0167",
+   "addr": "0x0167",
+   "ref": "0x016f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0177",
+   "addr": "0x0177",
+   "ref": "0x0184",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13299",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:018c",
+   "addr": "0x018c",
+   "ref": "0x01ac",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「まったまた、先輩ったらぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:01b4",
+   "addr": "0x01b4",
+   "ref": "0x01cc",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　バカなことばっかり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:01d4",
+   "addr": "0x01d4",
+   "ref": "0x01ec",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　言ってるんだから」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0206",
+   "addr": "0x0206",
+   "ref": "0x020b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:023c",
+   "addr": "0x023c",
+   "ref": "0x0244",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:024c",
+   "addr": "0x024c",
+   "ref": "0x0259",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13305",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0261",
+   "addr": "0x0261",
+   "ref": "0x027f",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「あ、バカなことと言えば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0287",
+   "addr": "0x0287",
+   "ref": "0x029d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　今日こんなことが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:02a5",
+   "addr": "0x02a5",
+   "ref": "0x02bf",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　あったんですよ……」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:02d9",
+   "addr": "0x02d9",
+   "ref": "0x02de",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:030f",
+   "addr": "0x030f",
+   "ref": "0x0317",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:035f",
+   "addr": "0x035f",
+   "ref": "0x0367",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:036f",
+   "addr": "0x036f",
+   "ref": "0x037c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13300",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0384",
+   "addr": "0x0384",
+   "ref": "0x0392",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「……あ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:039a",
+   "addr": "0x039a",
+   "ref": "0x03c2",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　もうこんな時間になってたんですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:03ca",
+   "addr": "0x03ca",
+   "ref": "0x03e4",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　気がつかなかったぁ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:03fe",
+   "addr": "0x03fe",
+   "ref": "0x0403",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0434",
+   "addr": "0x0434",
+   "ref": "0x043c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0444",
+   "addr": "0x0444",
+   "ref": "0x0451",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13306",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0459",
+   "addr": "0x0459",
+   "ref": "0x0477",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「長くなっちゃいましたね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:047f",
+   "addr": "0x047f",
+   "ref": "0x0497",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　どうもすみません」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:04b1",
+   "addr": "0x04b1",
+   "ref": "0x04b6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:04fe",
+   "addr": "0x04fe",
+   "ref": "0x0502",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:050a",
+   "addr": "0x050a",
+   "ref": "0x0528",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレは、全然かまわないよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0542",
+   "addr": "0x0542",
+   "ref": "0x0547",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:058f",
+   "addr": "0x058f",
+   "ref": "0x0597",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:059f",
+   "addr": "0x059f",
+   "ref": "0x05ac",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13301",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:05b4",
+   "addr": "0x05b4",
+   "ref": "0x05ce",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「私が困っちゃいます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:05d6",
+   "addr": "0x05d6",
+   "ref": "0x05ee",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　朝、弱いんだもん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:05f6",
+   "addr": "0x05f6",
+   "ref": "0x0616",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "　そろそろ寝ることにします」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:0630",
+   "addr": "0x0630",
+   "ref": "0x0635",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:067d",
+   "addr": "0x067d",
+   "ref": "0x0685",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:068d",
+   "addr": "0x068d",
+   "ref": "0x069a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V13282",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:06a2",
+   "addr": "0x06a2",
+   "ref": "0x06b8",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "「おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_TLHC:06d2",
+   "addr": "0x06d2",
+   "ref": "0x06d7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_TLHC:0704",
+   "addr": "0x0704",
+   "ref": "0x070e",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

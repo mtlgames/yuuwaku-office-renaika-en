@@ -1,0 +1,975 @@
+{
+ "file": "YA_C1E1._SP",
+ "entries": [
+  {
+   "id": "YA_C1E1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sya9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0103",
+   "addr": "0x0103",
+   "ref": "0x0107",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:010f",
+   "addr": "0x010f",
+   "ref": "0x0137",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（矢作さん、怒ってるみたいだな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0168",
+   "addr": "0x0168",
+   "ref": "0x0184",
+   "box": "select",
+   "speaker": "",
+   "jp": "昼メシ食べに行かない？？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:018c",
+   "addr": "0x018c",
+   "ref": "0x01a6",
+   "box": "select",
+   "speaker": "",
+   "jp": "おごるから、つきあって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:01ae",
+   "addr": "0x01ae",
+   "ref": "0x01ca",
+   "box": "select",
+   "speaker": "",
+   "jp": "（こわいから黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:024c",
+   "addr": "0x024c",
+   "ref": "0x0250",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0258",
+   "addr": "0x0258",
+   "ref": "0x027a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねえ、昼メシ食べに行かない？？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0294",
+   "addr": "0x0294",
+   "ref": "0x0299",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:039e",
+   "addr": "0x039e",
+   "ref": "0x03a6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:03ae",
+   "addr": "0x03ae",
+   "ref": "0x03bb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00473",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:03c3",
+   "addr": "0x03c3",
+   "ref": "0x03e1",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん。話があるなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:03e9",
+   "addr": "0x03e9",
+   "ref": "0x040f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しくらいは聞いてあげてもいいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0417",
+   "addr": "0x0417",
+   "ref": "0x042d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "じゃあ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0447",
+   "addr": "0x0447",
+   "ref": "0x044c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:047d",
+   "addr": "0x047d",
+   "ref": "0x0485",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0501",
+   "addr": "0x0501",
+   "ref": "0x0509",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0511",
+   "addr": "0x0511",
+   "ref": "0x051e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00474",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0526",
+   "addr": "0x0526",
+   "ref": "0x052e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:054a",
+   "addr": "0x054a",
+   "ref": "0x0562",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのいいたいことは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:056d",
+   "addr": "0x056d",
+   "ref": "0x0591",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しわかったよ。いろいろ考えたい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0599",
+   "addr": "0x0599",
+   "ref": "0x05b3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "から、時間がほしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:05d3",
+   "addr": "0x05d3",
+   "ref": "0x05d8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:05f2",
+   "addr": "0x05f2",
+   "ref": "0x05fa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0602",
+   "addr": "0x0602",
+   "ref": "0x060f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00475",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0617",
+   "addr": "0x0617",
+   "ref": "0x0637",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ともかく、もう仕事に戻るよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:063f",
+   "addr": "0x063f",
+   "ref": "0x064f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0669",
+   "addr": "0x0669",
+   "ref": "0x066e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:06cd",
+   "addr": "0x06cd",
+   "ref": "0x06d1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:06d9",
+   "addr": "0x06d9",
+   "ref": "0x06fb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは……って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0703",
+   "addr": "0x0703",
+   "ref": "0x0723",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　それどころじゃなかったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:073d",
+   "addr": "0x073d",
+   "ref": "0x0742",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:078f",
+   "addr": "0x078f",
+   "ref": "0x0793",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:079b",
+   "addr": "0x079b",
+   "ref": "0x07bd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねえ、昼メシ食べに行かない？？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:07d7",
+   "addr": "0x07d7",
+   "ref": "0x07dc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0875",
+   "addr": "0x0875",
+   "ref": "0x087d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0885",
+   "addr": "0x0885",
+   "ref": "0x0892",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00476",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:089a",
+   "addr": "0x089a",
+   "ref": "0x08b0",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……私になにか用？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:08b8",
+   "addr": "0x08b8",
+   "ref": "0x08dc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "急いでるから、また今度にしてよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:08f6",
+   "addr": "0x08f6",
+   "ref": "0x08fb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:095a",
+   "addr": "0x095a",
+   "ref": "0x0962",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:09aa",
+   "addr": "0x09aa",
+   "ref": "0x09ae",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:09b6",
+   "addr": "0x09b6",
+   "ref": "0x09ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:09d6",
+   "addr": "0x09d6",
+   "ref": "0x09fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　あんまりノドを通らなかったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0a14",
+   "addr": "0x0a14",
+   "ref": "0x0a19",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0a8b",
+   "addr": "0x0a8b",
+   "ref": "0x0a8f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0a97",
+   "addr": "0x0a97",
+   "ref": "0x0abb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから、昼メシつきあってよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0ad5",
+   "addr": "0x0ad5",
+   "ref": "0x0ada",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0c2a",
+   "addr": "0x0c2a",
+   "ref": "0x0c32",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0c3a",
+   "addr": "0x0c3a",
+   "ref": "0x0c47",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00473",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0c4f",
+   "addr": "0x0c4f",
+   "ref": "0x0c6d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん。話があるなら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0c75",
+   "addr": "0x0c75",
+   "ref": "0x0c9b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しくらいは聞いてあげてもいいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0ca3",
+   "addr": "0x0ca3",
+   "ref": "0x0cb9",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "じゃあ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0cd3",
+   "addr": "0x0cd3",
+   "ref": "0x0cd8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0d09",
+   "addr": "0x0d09",
+   "ref": "0x0d11",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0d42",
+   "addr": "0x0d42",
+   "ref": "0x0d4a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0d52",
+   "addr": "0x0d52",
+   "ref": "0x0d5f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00474",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0d67",
+   "addr": "0x0d67",
+   "ref": "0x0d6f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0d8b",
+   "addr": "0x0d8b",
+   "ref": "0x0da3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのいいたいことは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0dae",
+   "addr": "0x0dae",
+   "ref": "0x0dd2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しわかったよ。いろいろ考えたい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0dda",
+   "addr": "0x0dda",
+   "ref": "0x0df4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "から、時間がほしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0e14",
+   "addr": "0x0e14",
+   "ref": "0x0e19",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0e33",
+   "addr": "0x0e33",
+   "ref": "0x0e3b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0e43",
+   "addr": "0x0e43",
+   "ref": "0x0e50",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00477",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0e58",
+   "addr": "0x0e58",
+   "ref": "0x0e80",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ともかく、今日はもう仕事に戻るから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0e88",
+   "addr": "0x0e88",
+   "ref": "0x0ea6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、ごちそうさま。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0ec0",
+   "addr": "0x0ec0",
+   "ref": "0x0ec5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0f24",
+   "addr": "0x0f24",
+   "ref": "0x0f28",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0f30",
+   "addr": "0x0f30",
+   "ref": "0x0f4c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0f54",
+   "addr": "0x0f54",
+   "ref": "0x0f70",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　あんまり憶えてないや）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:0f8a",
+   "addr": "0x0f8a",
+   "ref": "0x0f8f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0fdc",
+   "addr": "0x0fdc",
+   "ref": "0x0fe0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:0fe8",
+   "addr": "0x0fe8",
+   "ref": "0x100c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おごるから、昼メシつきあってよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1026",
+   "addr": "0x1026",
+   "ref": "0x102b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:10c4",
+   "addr": "0x10c4",
+   "ref": "0x10cc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:10d4",
+   "addr": "0x10d4",
+   "ref": "0x10e1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00478",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:10e9",
+   "addr": "0x10e9",
+   "ref": "0x1109",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん、私に話があるの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1111",
+   "addr": "0x1111",
+   "ref": "0x1127",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日は忙しいから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:112f",
+   "addr": "0x112f",
+   "ref": "0x1145",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また今度にしてよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:115f",
+   "addr": "0x115f",
+   "ref": "0x1164",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:11c3",
+   "addr": "0x11c3",
+   "ref": "0x11cb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:1213",
+   "addr": "0x1213",
+   "ref": "0x1217",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:121f",
+   "addr": "0x121f",
+   "ref": "0x1237",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:123f",
+   "addr": "0x123f",
+   "ref": "0x125f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　味がよくわからなかったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1279",
+   "addr": "0x1279",
+   "ref": "0x127e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:12cb",
+   "addr": "0x12cb",
+   "ref": "0x12cf",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:12d7",
+   "addr": "0x12d7",
+   "ref": "0x12f7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……こわいから黙ってよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1311",
+   "addr": "0x1311",
+   "ref": "0x1316",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:141b",
+   "addr": "0x141b",
+   "ref": "0x1423",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:142b",
+   "addr": "0x142b",
+   "ref": "0x1438",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00479",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:1440",
+   "addr": "0x1440",
+   "ref": "0x144a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1464",
+   "addr": "0x1464",
+   "ref": "0x1469",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:14c8",
+   "addr": "0x14c8",
+   "ref": "0x14d0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cyu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:1518",
+   "addr": "0x1518",
+   "ref": "0x151c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_C1E1:1524",
+   "addr": "0x1524",
+   "ref": "0x153c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日の昼メシは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1544",
+   "addr": "0x1544",
+   "ref": "0x155c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　孤独の味だったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_C1E1:1576",
+   "addr": "0x1576",
+   "ref": "0x157b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

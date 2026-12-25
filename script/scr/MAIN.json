@@ -1,0 +1,35 @@
+{
+ "file": "MAIN._SP",
+ "entries": [
+  {
+   "id": "MAIN:0000",
+   "addr": "0x0000",
+   "ref": "0x000b",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "fd_main",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "MAIN:0026",
+   "addr": "0x0026",
+   "ref": "0x0031",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "initvar",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "MAIN:004b",
+   "addr": "0x004b",
+   "ref": "0x0055",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "_debug",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

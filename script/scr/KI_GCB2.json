@@ -1,0 +1,365 @@
+{
+ "file": "KI_GCB2._SP",
+ "entries": [
+  {
+   "id": "KI_GCB2:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:0198",
+   "addr": "0x0198",
+   "ref": "0x01b2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日は佳澄ちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:01ba",
+   "addr": "0x01ba",
+   "ref": "0x01d2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　の誕生日だったな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:01da",
+   "addr": "0x01da",
+   "ref": "0x0202",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、プレゼントを渡しに行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:021c",
+   "addr": "0x021c",
+   "ref": "0x0221",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:0252",
+   "addr": "0x0252",
+   "ref": "0x025a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "prj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:02a2",
+   "addr": "0x02a2",
+   "ref": "0x02a6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:02ae",
+   "addr": "0x02ae",
+   "ref": "0x02d6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電話で強引に佳澄ちゃんを呼び出した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:02de",
+   "addr": "0x02de",
+   "ref": "0x02fe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　けど……来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0318",
+   "addr": "0x0318",
+   "ref": "0x031d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:035a",
+   "addr": "0x035a",
+   "ref": "0x0362",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:03b9",
+   "addr": "0x03b9",
+   "ref": "0x03c1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:03c9",
+   "addr": "0x03c9",
+   "ref": "0x03d6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02360",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:03f1",
+   "addr": "0x03f1",
+   "ref": "0x03ff",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さん……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:040a",
+   "addr": "0x040a",
+   "ref": "0x042a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "あの、急ぎの用って何ですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0448",
+   "addr": "0x0448",
+   "ref": "0x044d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:0495",
+   "addr": "0x0495",
+   "ref": "0x0499",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:04a1",
+   "addr": "0x04a1",
+   "ref": "0x04c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やあ。今日は佳澄ちゃんの誕生日",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04ef",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "だね。おめでとう！　プレゼントを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:04f7",
+   "addr": "0x04f7",
+   "ref": "0x0517",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どうしても渡したかったんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0531",
+   "addr": "0x0531",
+   "ref": "0x0536",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:057e",
+   "addr": "0x057e",
+   "ref": "0x0586",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:058e",
+   "addr": "0x058e",
+   "ref": "0x059b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02363",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:05a3",
+   "addr": "0x05a3",
+   "ref": "0x05a7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:05c3",
+   "addr": "0x05c3",
+   "ref": "0x05d9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんが選んでくれる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:05e4",
+   "addr": "0x05e4",
+   "ref": "0x0602",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "だけで、私はうれしいです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:060a",
+   "addr": "0x060a",
+   "ref": "0x0624",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ありがとうございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:065b",
+   "addr": "0x065b",
+   "ref": "0x0660",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:0691",
+   "addr": "0x0691",
+   "ref": "0x0699",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:06d9",
+   "addr": "0x06d9",
+   "ref": "0x06e1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:06e9",
+   "addr": "0x06e9",
+   "ref": "0x06f6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02367",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_GCB2:06fe",
+   "addr": "0x06fe",
+   "ref": "0x0720",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "でも、今日は用事がありますので",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0728",
+   "addr": "0x0728",
+   "ref": "0x074c",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "これで失礼します。ごめんなさい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0754",
+   "addr": "0x0754",
+   "ref": "0x0778",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "今度またゆっくりお話しましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_GCB2:0792",
+   "addr": "0x0792",
+   "ref": "0x0797",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

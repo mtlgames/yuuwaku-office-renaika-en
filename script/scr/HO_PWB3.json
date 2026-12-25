@@ -1,0 +1,525 @@
+{
+ "file": "HO_PWB3._SP",
+ "entries": [
+  {
+   "id": "HO_PWB3:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syac",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0198",
+   "addr": "0x0198",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日はホワイトデーだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:01be",
+   "addr": "0x01be",
+   "ref": "0x01dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、帰りにかおりさんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:01e4",
+   "addr": "0x01e4",
+   "ref": "0x0200",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　プレゼントを渡そう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:021a",
+   "addr": "0x021a",
+   "ref": "0x021f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0250",
+   "addr": "0x0250",
+   "ref": "0x0258",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:02a0",
+   "addr": "0x02a0",
+   "ref": "0x02a4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:02ac",
+   "addr": "0x02ac",
+   "ref": "0x02ca",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電子メールでかおりさんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:02d2",
+   "addr": "0x02d2",
+   "ref": "0x02ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　連絡しておいたけど……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:02f6",
+   "addr": "0x02f6",
+   "ref": "0x030e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0328",
+   "addr": "0x0328",
+   "ref": "0x032d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:036a",
+   "addr": "0x036a",
+   "ref": "0x0372",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:03c9",
+   "addr": "0x03c9",
+   "ref": "0x03d1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:03d9",
+   "addr": "0x03d9",
+   "ref": "0x03e6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14335",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:03ee",
+   "addr": "0x03ee",
+   "ref": "0x0402",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ふふっ、何の用？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:040a",
+   "addr": "0x040a",
+   "ref": "0x0428",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "顔がとってもうれしそうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0442",
+   "addr": "0x0442",
+   "ref": "0x0447",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:048f",
+   "addr": "0x048f",
+   "ref": "0x0493",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:049b",
+   "addr": "0x049b",
+   "ref": "0x04bd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……今日はホワイトデーですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04e1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼントがあるんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:04e9",
+   "addr": "0x04e9",
+   "ref": "0x050d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、これ、受け取ってください！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0527",
+   "addr": "0x0527",
+   "ref": "0x052c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0574",
+   "addr": "0x0574",
+   "ref": "0x057c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0584",
+   "addr": "0x0584",
+   "ref": "0x0591",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14338",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0599",
+   "addr": "0x0599",
+   "ref": "0x05bf",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ちょっと物足りないプレゼントだけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:05c7",
+   "addr": "0x05c7",
+   "ref": "0x05df",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "とってもうれしいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:05e7",
+   "addr": "0x05e7",
+   "ref": "0x05fd",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "どうもありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:062e",
+   "addr": "0x062e",
+   "ref": "0x0633",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:067b",
+   "addr": "0x067b",
+   "ref": "0x067f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0687",
+   "addr": "0x0687",
+   "ref": "0x06a5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃあ、食事でも一緒に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:06ad",
+   "addr": "0x06ad",
+   "ref": "0x06c1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いきましょうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:06db",
+   "addr": "0x06db",
+   "ref": "0x06e0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0728",
+   "addr": "0x0728",
+   "ref": "0x0730",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0738",
+   "addr": "0x0738",
+   "ref": "0x0745",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14339",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:074d",
+   "addr": "0x074d",
+   "ref": "0x075f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ええ、いいわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0767",
+   "addr": "0x0767",
+   "ref": "0x0785",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、車を回してくるわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:079f",
+   "addr": "0x079f",
+   "ref": "0x07a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:07d5",
+   "addr": "0x07d5",
+   "ref": "0x07dd",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:080e",
+   "addr": "0x080e",
+   "ref": "0x0816",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:086d",
+   "addr": "0x086d",
+   "ref": "0x0875",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:087d",
+   "addr": "0x087d",
+   "ref": "0x088a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14559",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0892",
+   "addr": "0x0892",
+   "ref": "0x08ae",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……あー、おいしかった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:08c8",
+   "addr": "0x08c8",
+   "ref": "0x08cd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:08fe",
+   "addr": "0x08fe",
+   "ref": "0x0906",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0937",
+   "addr": "0x0937",
+   "ref": "0x093f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:0996",
+   "addr": "0x0996",
+   "ref": "0x099e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:09a6",
+   "addr": "0x09a6",
+   "ref": "0x09b3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14340",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_PWB3:09bb",
+   "addr": "0x09bb",
+   "ref": "0x09d7",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あー、お腹いっぱいだわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:09df",
+   "addr": "0x09df",
+   "ref": "0x09fb",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今度はゆっくりお話しでも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0a03",
+   "addr": "0x0a03",
+   "ref": "0x0a25",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "しましょうね。じゃ、おやすみ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_PWB3:0a3f",
+   "addr": "0x0a3f",
+   "ref": "0x0a44",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -13,6 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | `formats.md` | disc files, ARCH, YKLZ compression, free space | verified except as marked |
-| `text.md` | Shift-JIS strings, script bytecode and pointers, font, debug scripts | verified; control codes partly open |
+| `text.md` | Shift-JIS strings, script bytecode and pointers, font, debug scripts | verified (`tests/test_extract.py`) |
 | `graphics.md` | every tile-drawn Japanese element | surveyed |
 | `debug.md` | script warp, string viewer, VM natives they hook | verified by running |

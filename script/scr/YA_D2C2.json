@@ -1,0 +1,965 @@
+{
+ "file": "YA_D2C2._SP",
+ "entries": [
+  {
+   "id": "YA_D2C2:0000",
+   "addr": "0x0000",
+   "ref": "0x0008",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kit4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:00be",
+   "addr": "0x00be",
+   "ref": "0x00c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:00ce",
+   "addr": "0x00ce",
+   "ref": "0x00db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00198",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:00e3",
+   "addr": "0x00e3",
+   "ref": "0x0107",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ひと通り見ちゃったけど……今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:010f",
+   "addr": "0x010f",
+   "ref": "0x0135",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "もう少し一緒に歩いていたいな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:014f",
+   "addr": "0x014f",
+   "ref": "0x0154",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0185",
+   "addr": "0x0185",
+   "ref": "0x018d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:01be",
+   "addr": "0x01be",
+   "ref": "0x01c6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:01ce",
+   "addr": "0x01ce",
+   "ref": "0x01db",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00199",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:01e3",
+   "addr": "0x01e3",
+   "ref": "0x0207",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ねえ、私たちって、まわりの人には",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:020f",
+   "addr": "0x020f",
+   "ref": "0x0235",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "どう見えてるかな？　親しい友だち？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:023d",
+   "addr": "0x023d",
+   "ref": "0x025f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "仲の良い兄妹？　それとも……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0290",
+   "addr": "0x0290",
+   "ref": "0x02aa",
+   "box": "select",
+   "speaker": "",
+   "jp": "恋人同士じゃあないかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:02b2",
+   "addr": "0x02b2",
+   "ref": "0x02cc",
+   "box": "select",
+   "speaker": "",
+   "jp": "新婚夫婦に見えるかもね",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:02d4",
+   "addr": "0x02d4",
+   "ref": "0x02ee",
+   "box": "select",
+   "speaker": "",
+   "jp": "どう考えても、親子だね",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0362",
+   "addr": "0x0362",
+   "ref": "0x0366",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:036e",
+   "addr": "0x036e",
+   "ref": "0x0390",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "たぶん、恋人同士じゃないかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:03aa",
+   "addr": "0x03aa",
+   "ref": "0x03af",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:045b",
+   "addr": "0x045b",
+   "ref": "0x0463",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:046b",
+   "addr": "0x046b",
+   "ref": "0x0478",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00200",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0480",
+   "addr": "0x0480",
+   "ref": "0x049a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そうだよねっ。ふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:04a2",
+   "addr": "0x04a2",
+   "ref": "0x04ac",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ねえ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:04c8",
+   "addr": "0x04c8",
+   "ref": "0x04d4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:04df",
+   "addr": "0x04df",
+   "ref": "0x0501",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私のこと、どう思ってるのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0538",
+   "addr": "0x0538",
+   "ref": "0x053d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0557",
+   "addr": "0x0557",
+   "ref": "0x055f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0567",
+   "addr": "0x0567",
+   "ref": "0x0574",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00201",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:057c",
+   "addr": "0x057c",
+   "ref": "0x0588",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私は……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:05a4",
+   "addr": "0x05a4",
+   "ref": "0x05b4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:05bf",
+   "addr": "0x05bf",
+   "ref": "0x05e3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "大好きだよ。これからもつきあって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:05eb",
+   "addr": "0x05eb",
+   "ref": "0x0603",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "くれるとうれしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0623",
+   "addr": "0x0623",
+   "ref": "0x0628",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0642",
+   "addr": "0x0642",
+   "ref": "0x064a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0652",
+   "addr": "0x0652",
+   "ref": "0x065f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00202",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0667",
+   "addr": "0x0667",
+   "ref": "0x068b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "返事は、今度ちゃんときかせてね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0693",
+   "addr": "0x0693",
+   "ref": "0x06af",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日はそろそろ帰ろうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:06b7",
+   "addr": "0x06b7",
+   "ref": "0x06d7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また、誘って……くれるよね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:06f1",
+   "addr": "0x06f1",
+   "ref": "0x06f6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0755",
+   "addr": "0x0755",
+   "ref": "0x075d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:07c1",
+   "addr": "0x07c1",
+   "ref": "0x07c5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:07cd",
+   "addr": "0x07cd",
+   "ref": "0x07df",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "もしかしたら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:07e7",
+   "addr": "0x07e7",
+   "ref": "0x0803",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "新婚夫婦に見えるかもね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:081d",
+   "addr": "0x081d",
+   "ref": "0x0822",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:08bb",
+   "addr": "0x08bb",
+   "ref": "0x08c3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:08cb",
+   "addr": "0x08cb",
+   "ref": "0x08d8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00203",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:08e0",
+   "addr": "0x08e0",
+   "ref": "0x08fc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "えっ……そ、そうかなっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0904",
+   "addr": "0x0904",
+   "ref": "0x0920",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ちょっと恥ずかしいねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0928",
+   "addr": "0x0928",
+   "ref": "0x0946",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……でも、うれしいな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0960",
+   "addr": "0x0960",
+   "ref": "0x0965",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:097f",
+   "addr": "0x097f",
+   "ref": "0x0987",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:098f",
+   "addr": "0x098f",
+   "ref": "0x099c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00204",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:09a4",
+   "addr": "0x09a4",
+   "ref": "0x09ae",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ねえ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:09ca",
+   "addr": "0x09ca",
+   "ref": "0x09d6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:09e1",
+   "addr": "0x09e1",
+   "ref": "0x0a03",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私のこと、どう思ってるのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0a21",
+   "addr": "0x0a21",
+   "ref": "0x0a26",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0a40",
+   "addr": "0x0a40",
+   "ref": "0x0a48",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0a50",
+   "addr": "0x0a50",
+   "ref": "0x0a5d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00205",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0a65",
+   "addr": "0x0a65",
+   "ref": "0x0a71",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私は……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0a8d",
+   "addr": "0x0a8d",
+   "ref": "0x0a9d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンのこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0aa8",
+   "addr": "0x0aa8",
+   "ref": "0x0acc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "大好きだよ。これからもつきあって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0ad4",
+   "addr": "0x0ad4",
+   "ref": "0x0aec",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "くれるとうれしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0b0c",
+   "addr": "0x0b0c",
+   "ref": "0x0b11",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0b2b",
+   "addr": "0x0b2b",
+   "ref": "0x0b33",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0b3b",
+   "addr": "0x0b3b",
+   "ref": "0x0b48",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00206",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0b50",
+   "addr": "0x0b50",
+   "ref": "0x0b74",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "返事は、今度ちゃんときかせてね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0b7c",
+   "addr": "0x0b7c",
+   "ref": "0x0b98",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日はそろそろ帰ろうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0ba0",
+   "addr": "0x0ba0",
+   "ref": "0x0bbc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また、誘ってくれるよね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0bd6",
+   "addr": "0x0bd6",
+   "ref": "0x0bdb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0c3a",
+   "addr": "0x0c3a",
+   "ref": "0x0c42",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0ca6",
+   "addr": "0x0ca6",
+   "ref": "0x0caa",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0cb2",
+   "addr": "0x0cb2",
+   "ref": "0x0cd0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どう考えても、親子だよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0cea",
+   "addr": "0x0cea",
+   "ref": "0x0cef",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0dd3",
+   "addr": "0x0dd3",
+   "ref": "0x0ddb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0de3",
+   "addr": "0x0de3",
+   "ref": "0x0df0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00207",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0df8",
+   "addr": "0x0df8",
+   "ref": "0x0e06",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "なにそれ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0e0e",
+   "addr": "0x0e0e",
+   "ref": "0x0e30",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "「おいおいっ」って感じだねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0e38",
+   "addr": "0x0e38",
+   "ref": "0x0e5c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "真面目にきいたんだけどなあ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0e76",
+   "addr": "0x0e76",
+   "ref": "0x0e7b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0ee0",
+   "addr": "0x0ee0",
+   "ref": "0x0ee8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0ef0",
+   "addr": "0x0ef0",
+   "ref": "0x0efd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00208",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0f05",
+   "addr": "0x0f05",
+   "ref": "0x0f25",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "くすっ。でも、こういう冗談を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0f2d",
+   "addr": "0x0f2d",
+   "ref": "0x0f53",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "言い合える関係ってのも、いいよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0f6d",
+   "addr": "0x0f6d",
+   "ref": "0x0f72",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0fd7",
+   "addr": "0x0fd7",
+   "ref": "0x0fdf",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:0fe7",
+   "addr": "0x0fe7",
+   "ref": "0x0ff4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00209",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:0ffc",
+   "addr": "0x0ffc",
+   "ref": "0x1022",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……でも、私、あきらめないよ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:102a",
+   "addr": "0x102a",
+   "ref": "0x104a",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あ、なんでもないっ。ふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:1052",
+   "addr": "0x1052",
+   "ref": "0x1070",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ちょっと風が吹いてきたね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:108a",
+   "addr": "0x108a",
+   "ref": "0x108f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:10f4",
+   "addr": "0x10f4",
+   "ref": "0x10fc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:1104",
+   "addr": "0x1104",
+   "ref": "0x1111",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00210",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:1119",
+   "addr": "0x1119",
+   "ref": "0x112f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そろそろ帰ろうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:1137",
+   "addr": "0x1137",
+   "ref": "0x114d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日はありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:1155",
+   "addr": "0x1155",
+   "ref": "0x1169",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "また、誘ってよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D2C2:1183",
+   "addr": "0x1183",
+   "ref": "0x1188",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D2C2:11e7",
+   "addr": "0x11e7",
+   "ref": "0x11ef",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

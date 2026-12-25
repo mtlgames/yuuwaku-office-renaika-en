@@ -1,0 +1,685 @@
+{
+ "file": "GET_DPLC._SP",
+ "entries": [
+  {
+   "id": "GET_DPLC:01a0",
+   "addr": "0x01a0",
+   "ref": "0x01a8",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "bij2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:01bd",
+   "addr": "0x01bd",
+   "ref": "0x01c5",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "bij1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:02f9",
+   "addr": "0x02f9",
+   "ref": "0x0301",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "sui3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0316",
+   "addr": "0x0316",
+   "ref": "0x031e",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "datd",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0452",
+   "addr": "0x0452",
+   "ref": "0x045a",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "mus1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:046f",
+   "addr": "0x046f",
+   "ref": "0x0477",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "mus0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:05ab",
+   "addr": "0x05ab",
+   "ref": "0x05b3",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "zoo0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:05c8",
+   "addr": "0x05c8",
+   "ref": "0x05d0",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "zoo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0704",
+   "addr": "0x0704",
+   "ref": "0x070c",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0721",
+   "addr": "0x0721",
+   "ref": "0x0729",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:085d",
+   "addr": "0x085d",
+   "ref": "0x0865",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:087a",
+   "addr": "0x087a",
+   "ref": "0x0882",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:09b6",
+   "addr": "0x09b6",
+   "ref": "0x09be",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:09d3",
+   "addr": "0x09d3",
+   "ref": "0x09db",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0b0f",
+   "addr": "0x0b0f",
+   "ref": "0x0b17",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0b2c",
+   "addr": "0x0b2c",
+   "ref": "0x0b34",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0c68",
+   "addr": "0x0c68",
+   "ref": "0x0c70",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "gek1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0c85",
+   "addr": "0x0c85",
+   "ref": "0x0c8d",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "gek2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0dc1",
+   "addr": "0x0dc1",
+   "ref": "0x0dc9",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "liv0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0dde",
+   "addr": "0x0dde",
+   "ref": "0x0de6",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "gek2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0f1a",
+   "addr": "0x0f1a",
+   "ref": "0x0f22",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "cst0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:0f37",
+   "addr": "0x0f37",
+   "ref": "0x0f3f",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "gek2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1073",
+   "addr": "0x1073",
+   "ref": "0x107b",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "dat6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1090",
+   "addr": "0x1090",
+   "ref": "0x1098",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "gek2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:11cc",
+   "addr": "0x11cc",
+   "ref": "0x11d4",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:11e9",
+   "addr": "0x11e9",
+   "ref": "0x11f1",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1325",
+   "addr": "0x1325",
+   "ref": "0x132d",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "kaia",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1342",
+   "addr": "0x1342",
+   "ref": "0x134a",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:147e",
+   "addr": "0x147e",
+   "ref": "0x1486",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "bwl0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:149b",
+   "addr": "0x149b",
+   "ref": "0x14a3",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:15d7",
+   "addr": "0x15d7",
+   "ref": "0x15df",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "laj1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:15f4",
+   "addr": "0x15f4",
+   "ref": "0x15fc",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "laj3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1730",
+   "addr": "0x1730",
+   "ref": "0x1738",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "tos0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:174d",
+   "addr": "0x174d",
+   "ref": "0x1755",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "tos1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1889",
+   "addr": "0x1889",
+   "ref": "0x1891",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "dat5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:18a6",
+   "addr": "0x18a6",
+   "ref": "0x18ae",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "gek2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:19e2",
+   "addr": "0x19e2",
+   "ref": "0x19ea",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "sta2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:19ff",
+   "addr": "0x19ff",
+   "ref": "0x1a07",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "dat3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1b3b",
+   "addr": "0x1b3b",
+   "ref": "0x1b43",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "sta0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1b58",
+   "addr": "0x1b58",
+   "ref": "0x1b60",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "dat3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1c94",
+   "addr": "0x1c94",
+   "ref": "0x1c9c",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "dat1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1cb1",
+   "addr": "0x1cb1",
+   "ref": "0x1cb9",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "dat0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1ded",
+   "addr": "0x1ded",
+   "ref": "0x1df5",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "datb",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1e0a",
+   "addr": "0x1e0a",
+   "ref": "0x1e12",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "jim0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1e4c",
+   "addr": "0x1e4c",
+   "ref": "0x1e54",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ya_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1e81",
+   "addr": "0x1e81",
+   "ref": "0x1e89",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ki_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1eb6",
+   "addr": "0x1eb6",
+   "ref": "0x1ebe",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ak_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1eeb",
+   "addr": "0x1eeb",
+   "ref": "0x1ef3",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ag_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1f20",
+   "addr": "0x1f20",
+   "ref": "0x1f28",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1f55",
+   "addr": "0x1f55",
+   "ref": "0x1f5d",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ys_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1f8a",
+   "addr": "0x1f8a",
+   "ref": "0x1f92",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "hk_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:1fbf",
+   "addr": "0x1fbf",
+   "ref": "0x1fc7",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "hs_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:202e",
+   "addr": "0x202e",
+   "ref": "0x2036",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "yue3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:204b",
+   "addr": "0x204b",
+   "ref": "0x2053",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "yue2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2187",
+   "addr": "0x2187",
+   "ref": "0x218f",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "sea6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:21a4",
+   "addr": "0x21a4",
+   "ref": "0x21ac",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "sea5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:21e6",
+   "addr": "0x21e6",
+   "ref": "0x21ee",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ya_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:221b",
+   "addr": "0x221b",
+   "ref": "0x2223",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ki_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2250",
+   "addr": "0x2250",
+   "ref": "0x2258",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ak_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2285",
+   "addr": "0x2285",
+   "ref": "0x228d",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ag_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:22ba",
+   "addr": "0x22ba",
+   "ref": "0x22c2",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "kz_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:22ef",
+   "addr": "0x22ef",
+   "ref": "0x22f7",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "ys_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2324",
+   "addr": "0x2324",
+   "ref": "0x232c",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "hk_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2359",
+   "addr": "0x2359",
+   "ref": "0x2361",
+   "box": "svar:dategi",
+   "speaker": "",
+   "jp": "hs_5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:23c8",
+   "addr": "0x23c8",
+   "ref": "0x23d0",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "sea1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:23e5",
+   "addr": "0x23e5",
+   "ref": "0x23ed",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "sea2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:2521",
+   "addr": "0x2521",
+   "ref": "0x2529",
+   "box": "svar:datebg1",
+   "speaker": "",
+   "jp": "drv0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "GET_DPLC:253e",
+   "addr": "0x253e",
+   "ref": "0x2546",
+   "box": "svar:datebg2",
+   "speaker": "",
+   "jp": "zoo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

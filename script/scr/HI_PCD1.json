@@ -1,0 +1,645 @@
+{
+ "file": "HI_PCD1._SP",
+ "entries": [
+  {
+   "id": "HI_PCD1:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syac",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0198",
+   "addr": "0x0198",
+   "ref": "0x01bc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日は天音ちゃんの誕生日だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:01c4",
+   "addr": "0x01c4",
+   "ref": "0x01e2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、帰りにプレゼントを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:01ea",
+   "addr": "0x01ea",
+   "ref": "0x01fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　渡そう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0214",
+   "addr": "0x0214",
+   "ref": "0x0219",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:02bd",
+   "addr": "0x02bd",
+   "ref": "0x02c1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:02c9",
+   "addr": "0x02c9",
+   "ref": "0x02e7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電子メールで天音ちゃんに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:02ef",
+   "addr": "0x02ef",
+   "ref": "0x030b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　連絡しておいたけど……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0313",
+   "addr": "0x0313",
+   "ref": "0x032b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　来てくれるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0345",
+   "addr": "0x0345",
+   "ref": "0x034a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0387",
+   "addr": "0x0387",
+   "ref": "0x038f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:03e6",
+   "addr": "0x03e6",
+   "ref": "0x03ee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:03f6",
+   "addr": "0x03f6",
+   "ref": "0x0403",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12469",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:040b",
+   "addr": "0x040b",
+   "ref": "0x042f",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "せんぱぁーい、遅れちゃいました。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0437",
+   "addr": "0x0437",
+   "ref": "0x0451",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "どうもすいませぇーん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:046b",
+   "addr": "0x046b",
+   "ref": "0x0470",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:04b8",
+   "addr": "0x04b8",
+   "ref": "0x04bc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:04c4",
+   "addr": "0x04c4",
+   "ref": "0x04dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お誕生日おめでとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:04e4",
+   "addr": "0x04e4",
+   "ref": "0x04fe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これ、誕生日プレゼント",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0506",
+   "addr": "0x0506",
+   "ref": "0x051a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なんだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0534",
+   "addr": "0x0534",
+   "ref": "0x0539",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:056a",
+   "addr": "0x056a",
+   "ref": "0x0572",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05d1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:05d9",
+   "addr": "0x05d9",
+   "ref": "0x05e6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12470",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:05ee",
+   "addr": "0x05ee",
+   "ref": "0x0608",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "えっ……。私の誕生日、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0610",
+   "addr": "0x0610",
+   "ref": "0x062e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "憶えててくれたんですかぁ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0636",
+   "addr": "0x0636",
+   "ref": "0x0648",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "大感激ですぅ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0662",
+   "addr": "0x0662",
+   "ref": "0x0667",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0698",
+   "addr": "0x0698",
+   "ref": "0x06a0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hk_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:06e0",
+   "addr": "0x06e0",
+   "ref": "0x06e8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:06f0",
+   "addr": "0x06f0",
+   "ref": "0x06fd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12471",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0705",
+   "addr": "0x0705",
+   "ref": "0x070f",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "わっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0717",
+   "addr": "0x0717",
+   "ref": "0x0735",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私、これ欲しかったんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:073d",
+   "addr": "0x073d",
+   "ref": "0x075d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "どうしてわかったんですかぁ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:078e",
+   "addr": "0x078e",
+   "ref": "0x0793",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:07db",
+   "addr": "0x07db",
+   "ref": "0x07df",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:07e7",
+   "addr": "0x07e7",
+   "ref": "0x07ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、なんとなくね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0819",
+   "addr": "0x0819",
+   "ref": "0x081e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0866",
+   "addr": "0x0866",
+   "ref": "0x086e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0876",
+   "addr": "0x0876",
+   "ref": "0x0883",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12472",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:088b",
+   "addr": "0x088b",
+   "ref": "0x089b",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "きゃぁーっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:08a3",
+   "addr": "0x08a3",
+   "ref": "0x08bb",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もう大事にしますぅ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:08c3",
+   "addr": "0x08c3",
+   "ref": "0x08dd",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ありがとうございます。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:08f7",
+   "addr": "0x08f7",
+   "ref": "0x08fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0944",
+   "addr": "0x0944",
+   "ref": "0x0948",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0950",
+   "addr": "0x0950",
+   "ref": "0x0978",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃあ、途中まで一緒に帰ろうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0992",
+   "addr": "0x0992",
+   "ref": "0x0997",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:09df",
+   "addr": "0x09df",
+   "ref": "0x09e7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:09ef",
+   "addr": "0x09ef",
+   "ref": "0x09fc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12479",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0a04",
+   "addr": "0x0a04",
+   "ref": "0x0a12",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "はぁーい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0a2c",
+   "addr": "0x0a2c",
+   "ref": "0x0a31",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0a79",
+   "addr": "0x0a79",
+   "ref": "0x0a81",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0ae0",
+   "addr": "0x0ae0",
+   "ref": "0x0ae8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0af0",
+   "addr": "0x0af0",
+   "ref": "0x0afd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12478",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0b05",
+   "addr": "0x0b05",
+   "ref": "0x0b21",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "今日はどうもありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0b3b",
+   "addr": "0x0b3b",
+   "ref": "0x0b40",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0b71",
+   "addr": "0x0b71",
+   "ref": "0x0b79",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0b81",
+   "addr": "0x0b81",
+   "ref": "0x0b8e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12480",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_PCD1:0b96",
+   "addr": "0x0b96",
+   "ref": "0x0bb8",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もうすぐ、大きなプロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0bc0",
+   "addr": "0x0bc0",
+   "ref": "0x0be2",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あるようですね。がんばってくだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0bea",
+   "addr": "0x0bea",
+   "ref": "0x0c0e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "さいね。それじゃ、失礼しまぁす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_PCD1:0c28",
+   "addr": "0x0c28",
+   "ref": "0x0c2d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

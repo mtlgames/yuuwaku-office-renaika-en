@@ -1,0 +1,715 @@
+{
+ "file": "HI_E1D1._SP",
+ "entries": [
+  {
+   "id": "HI_E1D1:005c",
+   "addr": "0x005c",
+   "ref": "0x0065",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00d4",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:00dc",
+   "addr": "0x00dc",
+   "ref": "0x0102",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この２年間、あなたは恋に、仕事にと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:010a",
+   "addr": "0x010a",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "がんばってきました。そのひとつの成果",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:013a",
+   "addr": "0x013a",
+   "ref": "0x0162",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "が、間もなく形になろうとしています。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:017c",
+   "addr": "0x017c",
+   "ref": "0x0181",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:01b2",
+   "addr": "0x01b2",
+   "ref": "0x01ba",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:01e3",
+   "addr": "0x01e3",
+   "ref": "0x01eb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:024a",
+   "addr": "0x024a",
+   "ref": "0x0252",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:025a",
+   "addr": "0x025a",
+   "ref": "0x0267",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14177",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:026f",
+   "addr": "0x026f",
+   "ref": "0x0287",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "新郎の役は馬場クンが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:028f",
+   "addr": "0x028f",
+   "ref": "0x02ab",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "担当することになったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:02fb",
+   "addr": "0x02fb",
+   "ref": "0x0303",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "hs_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0343",
+   "addr": "0x0343",
+   "ref": "0x034b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0353",
+   "addr": "0x0353",
+   "ref": "0x0360",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14178",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:037b",
+   "addr": "0x037b",
+   "ref": "0x0395",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンが陰に回ってくれた",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:03a0",
+   "addr": "0x03a0",
+   "ref": "0x03be",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "おかげで、イベントは大成功",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:03c6",
+   "addr": "0x03c6",
+   "ref": "0x03ea",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "間違いなしね。どうもお疲れさま。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:040a",
+   "addr": "0x040a",
+   "ref": "0x040f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:046e",
+   "addr": "0x046e",
+   "ref": "0x0477",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:04bf",
+   "addr": "0x04bf",
+   "ref": "0x04c3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:04cb",
+   "addr": "0x04cb",
+   "ref": "0x04d7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:04df",
+   "addr": "0x04df",
+   "ref": "0x04ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　　　　そして、３年後……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0519",
+   "addr": "0x0519",
+   "ref": "0x051e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:054f",
+   "addr": "0x054f",
+   "ref": "0x0557",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:05d9",
+   "addr": "0x05d9",
+   "ref": "0x05e1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:05e9",
+   "addr": "0x05e9",
+   "ref": "0x05f6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12298",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:05fe",
+   "addr": "0x05fe",
+   "ref": "0x0624",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ここは、前に先輩が配属されていた、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:062c",
+   "addr": "0x062c",
+   "ref": "0x064a",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "プロジェクト推進部があった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0652",
+   "addr": "0x0652",
+   "ref": "0x0662",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "オフィスね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:067c",
+   "addr": "0x067c",
+   "ref": "0x0681",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:06b2",
+   "addr": "0x06b2",
+   "ref": "0x06ba",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06cf",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12300",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:06d7",
+   "addr": "0x06d7",
+   "ref": "0x06e3",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "３年前、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:06eb",
+   "addr": "0x06eb",
+   "ref": "0x070b",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ウェディング・プロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0713",
+   "addr": "0x0713",
+   "ref": "0x0725",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "成功して……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:073f",
+   "addr": "0x073f",
+   "ref": "0x0744",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0775",
+   "addr": "0x0775",
+   "ref": "0x077d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0785",
+   "addr": "0x0785",
+   "ref": "0x0792",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12305",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:07ad",
+   "addr": "0x07ad",
+   "ref": "0x07b9",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:07c4",
+   "addr": "0x07c4",
+   "ref": "0x07e2",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "今は出世して主任昇格だね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0800",
+   "addr": "0x0800",
+   "ref": "0x0805",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0836",
+   "addr": "0x0836",
+   "ref": "0x083e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0846",
+   "addr": "0x0846",
+   "ref": "0x0853",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12310",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:085b",
+   "addr": "0x085b",
+   "ref": "0x0883",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私たち、いいお友だちだったけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:089d",
+   "addr": "0x089d",
+   "ref": "0x08a2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:08d3",
+   "addr": "0x08d3",
+   "ref": "0x08db",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:08e3",
+   "addr": "0x08e3",
+   "ref": "0x08f0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12319",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:08f8",
+   "addr": "0x08f8",
+   "ref": "0x0920",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "これからは、もう少し仲よくしたいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:093a",
+   "addr": "0x093a",
+   "ref": "0x093f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0970",
+   "addr": "0x0970",
+   "ref": "0x0978",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0980",
+   "addr": "0x0980",
+   "ref": "0x098d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12348",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0995",
+   "addr": "0x0995",
+   "ref": "0x099d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:09b9",
+   "addr": "0x09b9",
+   "ref": "0x09c9",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "主任……か。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:09d4",
+   "addr": "0x09d4",
+   "ref": "0x09e8",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "出世しましたね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:09f0",
+   "addr": "0x09f0",
+   "ref": "0x0a14",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "でも、仕事の鬼だから、当然かぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0a34",
+   "addr": "0x0a34",
+   "ref": "0x0a39",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0a6a",
+   "addr": "0x0a6a",
+   "ref": "0x0a72",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0a7a",
+   "addr": "0x0a7a",
+   "ref": "0x0a87",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12349",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0a8f",
+   "addr": "0x0a8f",
+   "ref": "0x0aa5",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "まぁ、上司として、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0aad",
+   "addr": "0x0aad",
+   "ref": "0x0ad5",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もう少し部下をかわいがってくれると、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0add",
+   "addr": "0x0add",
+   "ref": "0x0afb",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "もっと人気が上がりますよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0b15",
+   "addr": "0x0b15",
+   "ref": "0x0b1a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0b4b",
+   "addr": "0x0b4b",
+   "ref": "0x0b53",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0b5b",
+   "addr": "0x0b5b",
+   "ref": "0x0b68",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12350",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0b70",
+   "addr": "0x0b70",
+   "ref": "0x0b92",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あ、主任にこういう口をきいては",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0b9a",
+   "addr": "0x0b9a",
+   "ref": "0x0bb4",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "いけないかもしれない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0bbc",
+   "addr": "0x0bbc",
+   "ref": "0x0be0",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、どうも失礼しましたぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_E1D1:0bfa",
+   "addr": "0x0bfa",
+   "ref": "0x0bff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_E1D1:0c47",
+   "addr": "0x0c47",
+   "ref": "0x0c50",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

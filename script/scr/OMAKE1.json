@@ -1,0 +1,345 @@
+{
+ "file": "OMAKE1._SP",
+ "entries": [
+  {
+   "id": "OMAKE1:000c",
+   "addr": "0x000c",
+   "ref": "0x001c",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　矢作　恵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:0031",
+   "addr": "0x0031",
+   "ref": "0x0043",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　霧島　佳澄",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:0058",
+   "addr": "0x0058",
+   "ref": "0x006a",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　秋月　杏子",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:007f",
+   "addr": "0x007f",
+   "ref": "0x0093",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　阿賀野　奈緒",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:00a8",
+   "addr": "0x00a8",
+   "ref": "0x00ba",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　神崎　真菜",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00e3",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　山下　志津香",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:00f8",
+   "addr": "0x00f8",
+   "ref": "0x010a",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　姫川　天音",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:011f",
+   "addr": "0x011f",
+   "ref": "0x0133",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　宝生　かおり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:0148",
+   "addr": "0x0148",
+   "ref": "0x015a",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　馬場　晴夫",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:016f",
+   "addr": "0x016f",
+   "ref": "0x0181",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "　　長部　洋次",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:0196",
+   "addr": "0x0196",
+   "ref": "0x01ac",
+   "box": "svar:gameclr",
+   "speaker": "",
+   "jp": "おまけ１から抜ける",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OMAKE1:020a",
+   "addr": "0x020a",
+   "ref": "0x0215",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "gameclr",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0289",
+   "addr": "0x0289",
+   "ref": "0x0291",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:033a",
+   "addr": "0x033a",
+   "ref": "0x0343",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ya",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0374",
+   "addr": "0x0374",
+   "ref": "0x037e",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v00096",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03ce",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ki",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:03ff",
+   "addr": "0x03ff",
+   "ref": "0x0409",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v02955",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0450",
+   "addr": "0x0450",
+   "ref": "0x0459",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ak",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:048a",
+   "addr": "0x048a",
+   "ref": "0x0494",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v04086",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:04db",
+   "addr": "0x04db",
+   "ref": "0x04e4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ag",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0515",
+   "addr": "0x0515",
+   "ref": "0x051f",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v06073",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0566",
+   "addr": "0x0566",
+   "ref": "0x056f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_kn",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:05a0",
+   "addr": "0x05a0",
+   "ref": "0x05aa",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v08077",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:05f1",
+   "addr": "0x05f1",
+   "ref": "0x05fa",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ym",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:062b",
+   "addr": "0x062b",
+   "ref": "0x0635",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v11016",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:067c",
+   "addr": "0x067c",
+   "ref": "0x0685",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_hi",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:06b6",
+   "addr": "0x06b6",
+   "ref": "0x06c0",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v12001",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0707",
+   "addr": "0x0707",
+   "ref": "0x0710",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_ho",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0741",
+   "addr": "0x0741",
+   "ref": "0x074b",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v14914",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0792",
+   "addr": "0x0792",
+   "ref": "0x079b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_bb",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:07cc",
+   "addr": "0x07cc",
+   "ref": "0x07d6",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v16041",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:081d",
+   "addr": "0x081d",
+   "ref": "0x0826",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "om_os",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:0857",
+   "addr": "0x0857",
+   "ref": "0x0861",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v18144",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OMAKE1:08fc",
+   "addr": "0x08fc",
+   "ref": "0x0904",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bg00",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

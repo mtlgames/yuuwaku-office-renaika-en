@@ -1,0 +1,2065 @@
+{
+ "file": "COMRUN1._SP",
+ "entries": [
+  {
+   "id": "COMRUN1:0079",
+   "addr": "0x0079",
+   "ref": "0x0093",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "ついにこの日がきた！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:009b",
+   "addr": "0x009b",
+   "ref": "0x00c1",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "今週からウェディングプロジェクトが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:00c9",
+   "addr": "0x00c9",
+   "ref": "0x00df",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "スタートするんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:00e7",
+   "addr": "0x00e7",
+   "ref": "0x010d",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "プロジェクト推進部が正式に事業部に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0115",
+   "addr": "0x0115",
+   "ref": "0x0137",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なれるかどうかは、まさに今回の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:013f",
+   "addr": "0x013f",
+   "ref": "0x015d",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "プロジェクトにかかってる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0165",
+   "addr": "0x0165",
+   "ref": "0x0189",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "おっ、体に力がみなぎってきた！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0191",
+   "addr": "0x0191",
+   "ref": "0x01b7",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "ナゼだかわかんないけど絶好調だゼ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:01bf",
+   "addr": "0x01bf",
+   "ref": "0x01e5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、何としても成功させるぞ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:03e4",
+   "addr": "0x03e4",
+   "ref": "0x03ed",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "shock",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:042a",
+   "addr": "0x042a",
+   "ref": "0x0434",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07020",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:0481",
+   "addr": "0x0481",
+   "ref": "0x0485",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:048d",
+   "addr": "0x048d",
+   "ref": "0x049b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "しまった！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:04a3",
+   "addr": "0x04a3",
+   "ref": "0x04c5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "体を壊して社員旅行に行けない！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:04cd",
+   "addr": "0x04cd",
+   "ref": "0x04d2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:04f8",
+   "addr": "0x04f8",
+   "ref": "0x04fc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:0504",
+   "addr": "0x0504",
+   "ref": "0x0522",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "・・・こうして僕はさびしく",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:052a",
+   "addr": "0x052a",
+   "ref": "0x0546",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "３日間を過ごすのだった！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:054e",
+   "addr": "0x054e",
+   "ref": "0x056e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ううっ・・心が寒いっ・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0576",
+   "addr": "0x0576",
+   "ref": "0x057b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:06b8",
+   "addr": "0x06b8",
+   "ref": "0x06c3",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_chkr1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:0818",
+   "addr": "0x0818",
+   "ref": "0x0826",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "しまった！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:082e",
+   "addr": "0x082e",
+   "ref": "0x084a",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "体を壊してプロジェクトに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0852",
+   "addr": "0x0852",
+   "ref": "0x0864",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "参加できない！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:086c",
+   "addr": "0x086c",
+   "ref": "0x0892",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "せっかく前々から予定してたのに・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:089a",
+   "addr": "0x089a",
+   "ref": "0x08b2",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "・・・とほほ・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:08ba",
+   "addr": "0x08ba",
+   "ref": "0x08bf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:09c9",
+   "addr": "0x09c9",
+   "ref": "0x09dd",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "病気療養中・・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0ae1",
+   "addr": "0x0ae1",
+   "ref": "0x0af5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "ここまでの記録を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0afd",
+   "addr": "0x0afd",
+   "ref": "0x0b0f",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "保存しますか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0bbe",
+   "addr": "0x0bbe",
+   "ref": "0x0bca",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "saveload",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:0f62",
+   "addr": "0x0f62",
+   "ref": "0x0f66",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:0f7e",
+   "addr": "0x0f7e",
+   "ref": "0x0f88",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0f9a",
+   "addr": "0x0f9a",
+   "ref": "0x0fa4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さんの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0faf",
+   "addr": "0x0faf",
+   "ref": "0x0fc3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誕生日だ。　何か",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:0fcb",
+   "addr": "0x0fcb",
+   "ref": "0x0fe5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プレゼントしようかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:104f",
+   "addr": "0x104f",
+   "ref": "0x106d",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "何をプレゼントしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:10d6",
+   "addr": "0x10d6",
+   "ref": "0x10df",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "mochi",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1195",
+   "addr": "0x1195",
+   "ref": "0x11a3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "にしよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:11ae",
+   "addr": "0x11ae",
+   "ref": "0x11b3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1317",
+   "addr": "0x1317",
+   "ref": "0x1339",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ま、いっか・・・やめておこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1341",
+   "addr": "0x1341",
+   "ref": "0x1346",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1598",
+   "addr": "0x1598",
+   "ref": "0x15b6",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "今日はホワイトデーだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:15be",
+   "addr": "0x15be",
+   "ref": "0x15dc",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "チョコのお礼をしようかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1642",
+   "addr": "0x1642",
+   "ref": "0x166a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "えーと、プレゼントする相手は・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:16d3",
+   "addr": "0x16d3",
+   "ref": "0x16dc",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "v_day",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1764",
+   "addr": "0x1764",
+   "ref": "0x1782",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "何をプレゼントしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:17a6",
+   "addr": "0x17a6",
+   "ref": "0x17af",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "mochi",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:184e",
+   "addr": "0x184e",
+   "ref": "0x185c",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "にしよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1867",
+   "addr": "0x1867",
+   "ref": "0x186c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:19b7",
+   "addr": "0x19b7",
+   "ref": "0x19d9",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ま、いっか・・・やめておこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:19e1",
+   "addr": "0x19e1",
+   "ref": "0x19e6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1c27",
+   "addr": "0x1c27",
+   "ref": "0x1c2b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1c33",
+   "addr": "0x1c33",
+   "ref": "0x1c59",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そういえば今週は社員旅行だったんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1c61",
+   "addr": "0x1c61",
+   "ref": "0x1c81",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "えーっと今年のウチの事業部は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1c89",
+   "addr": "0x1c89",
+   "ref": "0x1cab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どこの部署と同行するんだっけ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1d14",
+   "addr": "0x1d14",
+   "ref": "0x1d1e",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "suport",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1dd4",
+   "addr": "0x1dd4",
+   "ref": "0x1dd8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1df1",
+   "addr": "0x1df1",
+   "ref": "0x1e05",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうそう、今年は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1e17",
+   "addr": "0x1e17",
+   "ref": "0x1e1d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1e28",
+   "addr": "0x1e28",
+   "ref": "0x1e3e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "同行するんだった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1e46",
+   "addr": "0x1e46",
+   "ref": "0x1e68",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今週の木曜から旅行だったよな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1e70",
+   "addr": "0x1e70",
+   "ref": "0x1e75",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:1f4d",
+   "addr": "0x1f4d",
+   "ref": "0x1f59",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "出勤途中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:1fa3",
+   "addr": "0x1fa3",
+   "ref": "0x1faf",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:200f",
+   "addr": "0x200f",
+   "ref": "0x2017",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "社内",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2061",
+   "addr": "0x2061",
+   "ref": "0x206d",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2214",
+   "addr": "0x2214",
+   "ref": "0x222a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "プロジェクト実行中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:22b6",
+   "addr": "0x22b6",
+   "ref": "0x22be",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "pro0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2373",
+   "addr": "0x2373",
+   "ref": "0x2377",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2392",
+   "addr": "0x2392",
+   "ref": "0x23aa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プロジェクトも考えて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:23fa",
+   "addr": "0x23fa",
+   "ref": "0x23fe",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2406",
+   "addr": "0x2406",
+   "ref": "0x2424",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はプロジェクトも含めて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:243e",
+   "addr": "0x243e",
+   "ref": "0x2442",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:244a",
+   "addr": "0x244a",
+   "ref": "0x2470",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "予定を決めないといけないな・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:24df",
+   "addr": "0x24df",
+   "ref": "0x24e3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:24eb",
+   "addr": "0x24eb",
+   "ref": "0x2513",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今週はどの部署のサポートをしようかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2651",
+   "addr": "0x2651",
+   "ref": "0x265d",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_proj",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2702",
+   "addr": "0x2702",
+   "ref": "0x270e",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "gal_prof",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:28f9",
+   "addr": "0x28f9",
+   "ref": "0x28fe",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2aa1",
+   "addr": "0x2aa1",
+   "ref": "0x2ab3",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "サポート実行中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2b08",
+   "addr": "0x2b08",
+   "ref": "0x2b14",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2c13",
+   "addr": "0x2c13",
+   "ref": "0x2c1f",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2ce7",
+   "addr": "0x2ce7",
+   "ref": "0x2cfd",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "プロジェクト実行中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2d99",
+   "addr": "0x2d99",
+   "ref": "0x2dab",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "サポート実行中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2e12",
+   "addr": "0x2e12",
+   "ref": "0x2e1c",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "do_sup",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2e59",
+   "addr": "0x2e59",
+   "ref": "0x2e65",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2f04",
+   "addr": "0x2f04",
+   "ref": "0x2f0f",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "os_ps_1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:2f63",
+   "addr": "0x2f63",
+   "ref": "0x2f87",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "どうしよう、誰に花嫁役を頼もうか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2f8f",
+   "addr": "0x2f8f",
+   "ref": "0x2faf",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "オレはいったいだれが一番だと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2fb7",
+   "addr": "0x2fb7",
+   "ref": "0x2fd5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "思っているんだろう・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:2fef",
+   "addr": "0x2fef",
+   "ref": "0x3013",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "オレが一番に考えているのは・・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3199",
+   "addr": "0x3199",
+   "ref": "0x31a5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "さんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:326c",
+   "addr": "0x326c",
+   "ref": "0x3277",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_debug",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3291",
+   "addr": "0x3291",
+   "ref": "0x329d",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:32b7",
+   "addr": "0x32b7",
+   "ref": "0x32c2",
+   "box": "resource:chain",
+   "speaker": "",
+   "jp": "st_roll",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3327",
+   "addr": "0x3327",
+   "ref": "0x3333",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "proj_end",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:338b",
+   "addr": "0x338b",
+   "ref": "0x3397",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "帰宅途中",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:33e1",
+   "addr": "0x33e1",
+   "ref": "0x33ed",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_check6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3477",
+   "addr": "0x3477",
+   "ref": "0x347f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:34cf",
+   "addr": "0x34cf",
+   "ref": "0x34d7",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "自宅",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3538",
+   "addr": "0x3538",
+   "ref": "0x3540",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:355f",
+   "addr": "0x355f",
+   "ref": "0x3567",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3586",
+   "addr": "0x3586",
+   "ref": "0x358e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:35ad",
+   "addr": "0x35ad",
+   "ref": "0x35b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:35d4",
+   "addr": "0x35d4",
+   "ref": "0x35dc",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu6",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:35fb",
+   "addr": "0x35fb",
+   "ref": "0x3603",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:36a7",
+   "addr": "0x36a7",
+   "ref": "0x36b9",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "光速ジェッター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:36c2",
+   "addr": "0x36c2",
+   "ref": "0x36ca",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "YUE1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:36f5",
+   "addr": "0x36f5",
+   "ref": "0x3707",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンコーナー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3710",
+   "addr": "0x3710",
+   "ref": "0x3716",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3741",
+   "addr": "0x3741",
+   "ref": "0x3753",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "マリンワールド",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:375c",
+   "addr": "0x375c",
+   "ref": "0x3764",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "SUI0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:378f",
+   "addr": "0x378f",
+   "ref": "0x37a1",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カートでＧＯ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:37aa",
+   "addr": "0x37aa",
+   "ref": "0x37b0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:37db",
+   "addr": "0x37db",
+   "ref": "0x37ed",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ナイトパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:37f6",
+   "addr": "0x37f6",
+   "ref": "0x37fc",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3827",
+   "addr": "0x3827",
+   "ref": "0x3837",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "地方売り込み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3840",
+   "addr": "0x3840",
+   "ref": "0x3848",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "DRV2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3873",
+   "addr": "0x3873",
+   "ref": "0x3881",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "南国見本市",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:388a",
+   "addr": "0x388a",
+   "ref": "0x3892",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "PRJA",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:38bd",
+   "addr": "0x38bd",
+   "ref": "0x38c9",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おみやげ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:38d2",
+   "addr": "0x38d2",
+   "ref": "0x38d8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3903",
+   "addr": "0x3903",
+   "ref": "0x390d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "店巡回",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3916",
+   "addr": "0x3916",
+   "ref": "0x391c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3947",
+   "addr": "0x3947",
+   "ref": "0x3959",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新規ルート開拓",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3962",
+   "addr": "0x3962",
+   "ref": "0x396a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "PRJ8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3995",
+   "addr": "0x3995",
+   "ref": "0x39a3",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "キャラバン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:39ac",
+   "addr": "0x39ac",
+   "ref": "0x39b3",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P11",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:39de",
+   "addr": "0x39de",
+   "ref": "0x39f0",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:39f9",
+   "addr": "0x39f9",
+   "ref": "0x3a00",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P12",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3a2b",
+   "addr": "0x3a2b",
+   "ref": "0x3a3d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おもちゃフェア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3a46",
+   "addr": "0x3a46",
+   "ref": "0x3a4d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P13",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3a78",
+   "addr": "0x3a78",
+   "ref": "0x3a86",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "Ｔ－ＬＡＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3a8f",
+   "addr": "0x3a8f",
+   "ref": "0x3a97",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "JBU3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3ac2",
+   "addr": "0x3ac2",
+   "ref": "0x3ad2",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3adb",
+   "addr": "0x3adb",
+   "ref": "0x3ae2",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P15",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3b0d",
+   "addr": "0x3b0d",
+   "ref": "0x3b1b",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カーレース",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3b24",
+   "addr": "0x3b24",
+   "ref": "0x3b2b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P16",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3b56",
+   "addr": "0x3b56",
+   "ref": "0x3b66",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "経理システム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3b6f",
+   "addr": "0x3b6f",
+   "ref": "0x3b77",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "JBU5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3ba2",
+   "addr": "0x3ba2",
+   "ref": "0x3bb2",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ＯＳ入れ替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3bbb",
+   "addr": "0x3bbb",
+   "ref": "0x3bc3",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "JBU5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3bee",
+   "addr": "0x3bee",
+   "ref": "0x3bfa",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "年次決算",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3c03",
+   "addr": "0x3c03",
+   "ref": "0x3c0b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "SYA5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3c36",
+   "addr": "0x3c36",
+   "ref": "0x3c40",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "棚卸し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3c49",
+   "addr": "0x3c49",
+   "ref": "0x3c51",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "SYA8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3c7c",
+   "addr": "0x3c7c",
+   "ref": "0x3c8c",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "管理状況確認",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3c95",
+   "addr": "0x3c95",
+   "ref": "0x3c9d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "SYA8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3cc8",
+   "addr": "0x3cc8",
+   "ref": "0x3cd4",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社長避暑",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3cdd",
+   "addr": "0x3cdd",
+   "ref": "0x3ce4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P22",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3d0f",
+   "addr": "0x3d0f",
+   "ref": "0x3d21",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "タイアップ会見",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3d2a",
+   "addr": "0x3d2a",
+   "ref": "0x3d32",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ROG1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3d5d",
+   "addr": "0x3d5d",
+   "ref": "0x3d69",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新人研修",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3d72",
+   "addr": "0x3d72",
+   "ref": "0x3d7a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ROG0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3da5",
+   "addr": "0x3da5",
+   "ref": "0x3db5",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内不満調査",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3dbe",
+   "addr": "0x3dbe",
+   "ref": "0x3dc6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "JBU4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3df1",
+   "addr": "0x3df1",
+   "ref": "0x3dfd",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内探偵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3e06",
+   "addr": "0x3e06",
+   "ref": "0x3e0e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "SYA9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3e39",
+   "addr": "0x3e39",
+   "ref": "0x3e4b",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新キャラクター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3e54",
+   "addr": "0x3e54",
+   "ref": "0x3e5b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P27",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3e86",
+   "addr": "0x3e86",
+   "ref": "0x3e90",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "デビル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3e99",
+   "addr": "0x3e99",
+   "ref": "0x3ea0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P28",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3ecb",
+   "addr": "0x3ecb",
+   "ref": "0x3edb",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリン展示会",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3ee4",
+   "addr": "0x3ee4",
+   "ref": "0x3eeb",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P29",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3f16",
+   "addr": "0x3f16",
+   "ref": "0x3f24",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "エンジェル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3f2d",
+   "addr": "0x3f2d",
+   "ref": "0x3f34",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P30",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3f5f",
+   "addr": "0x3f5f",
+   "ref": "0x3f71",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "クリスマス限定",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3f7a",
+   "addr": "0x3f7a",
+   "ref": "0x3f81",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P31",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3fac",
+   "addr": "0x3fac",
+   "ref": "0x3fba",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新商品試作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:3fc3",
+   "addr": "0x3fc3",
+   "ref": "0x3fca",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "P32",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:3ff5",
+   "addr": "0x3ff5",
+   "ref": "0x4005",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ウエディング",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:400e",
+   "addr": "0x400e",
+   "ref": "0x4016",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "amu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "COMRUN1:417b",
+   "addr": "0x417b",
+   "ref": "0x418d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "光速ジェッター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:41a7",
+   "addr": "0x41a7",
+   "ref": "0x41b9",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンコーナー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:41d3",
+   "addr": "0x41d3",
+   "ref": "0x41e5",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "マリンワールド",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:41ff",
+   "addr": "0x41ff",
+   "ref": "0x4211",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カートでＧＯ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:422b",
+   "addr": "0x422b",
+   "ref": "0x423d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ナイトパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4257",
+   "addr": "0x4257",
+   "ref": "0x4267",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "地方売り込み",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4281",
+   "addr": "0x4281",
+   "ref": "0x428f",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "南国見本市",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:42a9",
+   "addr": "0x42a9",
+   "ref": "0x42b5",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おみやげ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:42cf",
+   "addr": "0x42cf",
+   "ref": "0x42d9",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "店巡回",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:42f3",
+   "addr": "0x42f3",
+   "ref": "0x4305",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新規ルート開拓",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:431f",
+   "addr": "0x431f",
+   "ref": "0x432d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "キャラバン",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4347",
+   "addr": "0x4347",
+   "ref": "0x4359",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンパレード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4373",
+   "addr": "0x4373",
+   "ref": "0x4385",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "おもちゃフェア",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:439f",
+   "addr": "0x439f",
+   "ref": "0x43ad",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "Ｔ－ＬＡＮ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:43c7",
+   "addr": "0x43c7",
+   "ref": "0x43d7",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリンちゃん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:43f1",
+   "addr": "0x43f1",
+   "ref": "0x43ff",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カーレース",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4419",
+   "addr": "0x4419",
+   "ref": "0x4429",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "経理システム",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4443",
+   "addr": "0x4443",
+   "ref": "0x4453",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ＯＳ入れ替え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:446d",
+   "addr": "0x446d",
+   "ref": "0x4479",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "年次決算",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4493",
+   "addr": "0x4493",
+   "ref": "0x449d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "棚卸し",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:44b7",
+   "addr": "0x44b7",
+   "ref": "0x44c7",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "管理状況確認",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:44e1",
+   "addr": "0x44e1",
+   "ref": "0x44ed",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社長避暑",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4507",
+   "addr": "0x4507",
+   "ref": "0x4519",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "タイアップ会見",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4533",
+   "addr": "0x4533",
+   "ref": "0x453f",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新人研修",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4559",
+   "addr": "0x4559",
+   "ref": "0x4569",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内不満調査",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4583",
+   "addr": "0x4583",
+   "ref": "0x458f",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "社内探偵",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:45a9",
+   "addr": "0x45a9",
+   "ref": "0x45bb",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新キャラクター",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:45d5",
+   "addr": "0x45d5",
+   "ref": "0x45df",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "デビル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:45f9",
+   "addr": "0x45f9",
+   "ref": "0x4609",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "カリン展示会",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4623",
+   "addr": "0x4623",
+   "ref": "0x4631",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "エンジェル",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:464b",
+   "addr": "0x464b",
+   "ref": "0x465d",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "クリスマス限定",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:4677",
+   "addr": "0x4677",
+   "ref": "0x4685",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "新商品試作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "COMRUN1:469f",
+   "addr": "0x469f",
+   "ref": "0x46af",
+   "box": "svar:p_title",
+   "speaker": "",
+   "jp": "ウエディング",
+   "en": "",
+   "status": ""
+  }
+ ]
+}

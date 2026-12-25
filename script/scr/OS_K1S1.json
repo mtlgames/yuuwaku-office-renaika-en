@@ -1,0 +1,795 @@
+{
+ "file": "OS_K1S1._SP",
+ "entries": [
+  {
+   "id": "OS_K1S1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00fa",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0168",
+   "addr": "0x0168",
+   "ref": "0x0170",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0178",
+   "addr": "0x0178",
+   "ref": "0x0185",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18107",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:018d",
+   "addr": "0x018d",
+   "ref": "0x0197",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "おお、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:01b3",
+   "addr": "0x01b3",
+   "ref": "0x01bb",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "か。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:01c6",
+   "addr": "0x01c6",
+   "ref": "0x01ea",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "ちょうど、帰るところのようだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0208",
+   "addr": "0x0208",
+   "ref": "0x020d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:023e",
+   "addr": "0x023e",
+   "ref": "0x0246",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:024e",
+   "addr": "0x024e",
+   "ref": "0x025b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18108",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0263",
+   "addr": "0x0263",
+   "ref": "0x0283",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "オレはこれから食事に出るが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:028b",
+   "addr": "0x028b",
+   "ref": "0x02a5",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "どうだ、一緒に行くか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:02bf",
+   "addr": "0x02bf",
+   "ref": "0x02d7",
+   "box": "select",
+   "speaker": "",
+   "jp": "ご一緒させてください",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:02df",
+   "addr": "0x02df",
+   "ref": "0x02f3",
+   "box": "select",
+   "speaker": "",
+   "jp": "まっすぐ帰ります",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:054d",
+   "addr": "0x054d",
+   "ref": "0x0551",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0559",
+   "addr": "0x0559",
+   "ref": "0x0579",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ぜひ、ご一緒させてください。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0593",
+   "addr": "0x0593",
+   "ref": "0x0598",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05d1",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0628",
+   "addr": "0x0628",
+   "ref": "0x0630",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0638",
+   "addr": "0x0638",
+   "ref": "0x0645",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18109",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:064d",
+   "addr": "0x064d",
+   "ref": "0x066f",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "そうか。では、ついてきたまえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0689",
+   "addr": "0x0689",
+   "ref": "0x068e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:06ed",
+   "addr": "0x06ed",
+   "ref": "0x06f7",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ob_sp0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0711",
+   "addr": "0x0711",
+   "ref": "0x071b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_sp0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0789",
+   "addr": "0x0789",
+   "ref": "0x0791",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0799",
+   "addr": "0x0799",
+   "ref": "0x07a6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18112",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:07ae",
+   "addr": "0x07ae",
+   "ref": "0x07d2",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "いやあ、オマエが先週、がんばって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:07da",
+   "addr": "0x07da",
+   "ref": "0x07fc",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "仕事をこなしてくれたおかげで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0804",
+   "addr": "0x0804",
+   "ref": "0x0824",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "オレも残業が少なくて済んだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:083e",
+   "addr": "0x083e",
+   "ref": "0x0843",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:088b",
+   "addr": "0x088b",
+   "ref": "0x088f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0897",
+   "addr": "0x0897",
+   "ref": "0x08bf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "部下の働きが、そんなリアルタイムに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:08c7",
+   "addr": "0x08c7",
+   "ref": "0x08eb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "部長の仕事量に影響するんですか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0905",
+   "addr": "0x0905",
+   "ref": "0x090a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0952",
+   "addr": "0x0952",
+   "ref": "0x095a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0962",
+   "addr": "0x0962",
+   "ref": "0x096f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18113",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0977",
+   "addr": "0x0977",
+   "ref": "0x0991",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "うむ……ウチの部署は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0999",
+   "addr": "0x0999",
+   "ref": "0x09b5",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "人も予算も少ないからな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:09bd",
+   "addr": "0x09bd",
+   "ref": "0x09dd",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "オレを含めてたったの８人か。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:09f7",
+   "addr": "0x09f7",
+   "ref": "0x09fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0a2d",
+   "addr": "0x0a2d",
+   "ref": "0x0a35",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0a3d",
+   "addr": "0x0a3d",
+   "ref": "0x0a4a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18114",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0a52",
+   "addr": "0x0a52",
+   "ref": "0x0a72",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "推進部というのは、仮の部署名",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0a7a",
+   "addr": "0x0a7a",
+   "ref": "0x0a9c",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "だからな。事業部に昇格すれば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0aa4",
+   "addr": "0x0aa4",
+   "ref": "0x0ac8",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "もう少し、ましになるのだが……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0ae2",
+   "addr": "0x0ae2",
+   "ref": "0x0ae7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0b18",
+   "addr": "0x0b18",
+   "ref": "0x0b20",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0b28",
+   "addr": "0x0b28",
+   "ref": "0x0b35",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18115",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0b3d",
+   "addr": "0x0b3d",
+   "ref": "0x0b5d",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "おっと、がんばってるヤツに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0b65",
+   "addr": "0x0b65",
+   "ref": "0x0b85",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "グチを聞かせても仕方ないな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0b8d",
+   "addr": "0x0b8d",
+   "ref": "0x0bad",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "まぁ、一杯やってくれたまえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0bc7",
+   "addr": "0x0bc7",
+   "ref": "0x0bcc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0c2b",
+   "addr": "0x0c2b",
+   "ref": "0x0c33",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ob_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0c5c",
+   "addr": "0x0c5c",
+   "ref": "0x0c64",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai7",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0cc3",
+   "addr": "0x0cc3",
+   "ref": "0x0ccb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0cd3",
+   "addr": "0x0cd3",
+   "ref": "0x0ce0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18116",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0ce8",
+   "addr": "0x0ce8",
+   "ref": "0x0d00",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "それじゃ、これからも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0d08",
+   "addr": "0x0d08",
+   "ref": "0x0d26",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "しっかり働いてくれたまえ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0d2e",
+   "addr": "0x0d2e",
+   "ref": "0x0d44",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "気をつけて帰れよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0d5e",
+   "addr": "0x0d5e",
+   "ref": "0x0d63",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0dc2",
+   "addr": "0x0dc2",
+   "ref": "0x0dca",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0e12",
+   "addr": "0x0e12",
+   "ref": "0x0e16",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0e1e",
+   "addr": "0x0e1e",
+   "ref": "0x0e40",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……部長におごってもらえて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0e48",
+   "addr": "0x0e48",
+   "ref": "0x0e5a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ラッキー！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0e74",
+   "addr": "0x0e74",
+   "ref": "0x0e79",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0f17",
+   "addr": "0x0f17",
+   "ref": "0x0f1b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0f23",
+   "addr": "0x0f23",
+   "ref": "0x0f3b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は疲れてるので、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0f43",
+   "addr": "0x0f43",
+   "ref": "0x0f59",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "まっすぐ帰ります。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0f73",
+   "addr": "0x0f73",
+   "ref": "0x0f78",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0fc0",
+   "addr": "0x0fc0",
+   "ref": "0x0fc8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "長部",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:0fd0",
+   "addr": "0x0fd0",
+   "ref": "0x0fdd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V18111",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:0fe5",
+   "addr": "0x0fe5",
+   "ref": "0x1005",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "そうか。それなら仕方ないな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:100d",
+   "addr": "0x100d",
+   "ref": "0x1021",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "しっかり休んで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:1029",
+   "addr": "0x1029",
+   "ref": "0x1049",
+   "box": "dialogue",
+   "speaker": "長部",
+   "jp": "明日もきっちり働いてくれよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:1063",
+   "addr": "0x1063",
+   "ref": "0x1068",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:10c7",
+   "addr": "0x10c7",
+   "ref": "0x10cb",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "OS_K1S1:10d3",
+   "addr": "0x10d3",
+   "ref": "0x10fb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……晩メシ、おごられそこねたかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:1103",
+   "addr": "0x1103",
+   "ref": "0x1129",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ともかく、気楽にひとりで帰るか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "OS_K1S1:1143",
+   "addr": "0x1143",
+   "ref": "0x1148",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

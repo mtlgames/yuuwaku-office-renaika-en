@@ -1,0 +1,325 @@
+{
+ "file": "HO_TLDC._SP",
+ "entries": [
+  {
+   "id": "HO_TLDC:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:0023",
+   "addr": "0x0023",
+   "ref": "0x0047",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねえ、明日一緒にでかけませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0061",
+   "addr": "0x0061",
+   "ref": "0x0066",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:00e6",
+   "addr": "0x00e6",
+   "ref": "0x00ee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:00f6",
+   "addr": "0x00f6",
+   "ref": "0x0103",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14876",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:010b",
+   "addr": "0x010b",
+   "ref": "0x0121",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "「うーん、そうね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0129",
+   "addr": "0x0129",
+   "ref": "0x014d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　たまには出かけるのもいいかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0155",
+   "addr": "0x0155",
+   "ref": "0x016f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　で、どこに行くの？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0189",
+   "addr": "0x0189",
+   "ref": "0x0193",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_dp",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:01d0",
+   "addr": "0x01d0",
+   "ref": "0x01d8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:01e0",
+   "addr": "0x01e0",
+   "ref": "0x01ed",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14877",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:01f5",
+   "addr": "0x01f5",
+   "ref": "0x0213",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "「わかったわ、じゃ、明日。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:021b",
+   "addr": "0x021b",
+   "ref": "0x0233",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　楽しみにしてるわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:023b",
+   "addr": "0x023b",
+   "ref": "0x0251",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:026b",
+   "addr": "0x026b",
+   "ref": "0x0270",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:02a1",
+   "addr": "0x02a1",
+   "ref": "0x02ab",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:02e1",
+   "addr": "0x02e1",
+   "ref": "0x02e5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:02ed",
+   "addr": "0x02ed",
+   "ref": "0x030d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（やったーっ！　明日は社長と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0315",
+   "addr": "0x0315",
+   "ref": "0x033d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　デートだ！　これってもしかして……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0345",
+   "addr": "0x0345",
+   "ref": "0x035b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ギャクタマ！？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0375",
+   "addr": "0x0375",
+   "ref": "0x037a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:03da",
+   "addr": "0x03da",
+   "ref": "0x03e2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:03ea",
+   "addr": "0x03ea",
+   "ref": "0x03f7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14878",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:03ff",
+   "addr": "0x03ff",
+   "ref": "0x041f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "「ごめんなさい、明日は予定が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0427",
+   "addr": "0x0427",
+   "ref": "0x0447",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　入ってるの。でも、絶対また",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:044f",
+   "addr": "0x044f",
+   "ref": "0x0477",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　誘ってね。じゃ、おやすみなさい！」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0491",
+   "addr": "0x0491",
+   "ref": "0x0496",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:04c7",
+   "addr": "0x04c7",
+   "ref": "0x04d1",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:0507",
+   "addr": "0x0507",
+   "ref": "0x050b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLDC:0513",
+   "addr": "0x0513",
+   "ref": "0x0531",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（どのくらい親しくなれば、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:0539",
+   "addr": "0x0539",
+   "ref": "0x0561",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　デートをＯＫしてもらえるのかなあ）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLDC:057b",
+   "addr": "0x057b",
+   "ref": "0x0580",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

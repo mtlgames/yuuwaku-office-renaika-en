@@ -1,0 +1,775 @@
+{
+ "file": "KI_PSB1._SP",
+ "entries": [
+  {
+   "id": "KI_PSB1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0120",
+   "addr": "0x0120",
+   "ref": "0x0124",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:012c",
+   "addr": "0x012c",
+   "ref": "0x0148",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "失礼しまーす。……あれ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0162",
+   "addr": "0x0162",
+   "ref": "0x0167",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:01a4",
+   "addr": "0x01a4",
+   "ref": "0x01ac",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0203",
+   "addr": "0x0203",
+   "ref": "0x020b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0213",
+   "addr": "0x0213",
+   "ref": "0x0220",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02821",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0228",
+   "addr": "0x0228",
+   "ref": "0x0230",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "あ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:024c",
+   "addr": "0x024c",
+   "ref": "0x0256",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さん！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0275",
+   "addr": "0x0275",
+   "ref": "0x027a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:02c2",
+   "addr": "0x02c2",
+   "ref": "0x02cc",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ki_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:02e6",
+   "addr": "0x02e6",
+   "ref": "0x02f0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_sp1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0347",
+   "addr": "0x0347",
+   "ref": "0x034f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0357",
+   "addr": "0x0357",
+   "ref": "0x0364",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02822",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:036c",
+   "addr": "0x036c",
+   "ref": "0x0388",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……あの、通ったんです！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0390",
+   "addr": "0x0390",
+   "ref": "0x03ae",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私がずっとやってた、今度の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:03b6",
+   "addr": "0x03b6",
+   "ref": "0x03d8",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "プロジェクトのデザインが……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:03f2",
+   "addr": "0x03f2",
+   "ref": "0x03f7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:043f",
+   "addr": "0x043f",
+   "ref": "0x0443",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:044b",
+   "addr": "0x044b",
+   "ref": "0x046f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ほんと！　うわあ、おめでとう！！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0477",
+   "addr": "0x0477",
+   "ref": "0x0495",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "すごくがんばってたもんね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:04af",
+   "addr": "0x04af",
+   "ref": "0x04b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:04fc",
+   "addr": "0x04fc",
+   "ref": "0x0504",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:050c",
+   "addr": "0x050c",
+   "ref": "0x0519",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02823",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0521",
+   "addr": "0x0521",
+   "ref": "0x053b",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ありがとうございます！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0543",
+   "addr": "0x0543",
+   "ref": "0x0565",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "私、私ほんとにうれしくて……！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:057f",
+   "addr": "0x057f",
+   "ref": "0x0584",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:05cc",
+   "addr": "0x05cc",
+   "ref": "0x05d4",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:05fd",
+   "addr": "0x05fd",
+   "ref": "0x0605",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:064d",
+   "addr": "0x064d",
+   "ref": "0x0655",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:065d",
+   "addr": "0x065d",
+   "ref": "0x066a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02824",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0672",
+   "addr": "0x0672",
+   "ref": "0x0692",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……小さい頃からイラストとか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:069a",
+   "addr": "0x069a",
+   "ref": "0x06be",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "デザインが好きで、でも趣味にしか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:06c6",
+   "addr": "0x06c6",
+   "ref": "0x06ec",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ならないと思ってたんですけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0706",
+   "addr": "0x0706",
+   "ref": "0x070b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:073c",
+   "addr": "0x073c",
+   "ref": "0x0744",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0784",
+   "addr": "0x0784",
+   "ref": "0x078c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0794",
+   "addr": "0x0794",
+   "ref": "0x07a1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02825",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:07a9",
+   "addr": "0x07a9",
+   "ref": "0x07cf",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……今回、このデザインが認められた",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:07d7",
+   "addr": "0x07d7",
+   "ref": "0x07f9",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ことで、私、もっと自信をもって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0801",
+   "addr": "0x0801",
+   "ref": "0x0823",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "仕事にのぞめる気がするんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:083d",
+   "addr": "0x083d",
+   "ref": "0x0842",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:088a",
+   "addr": "0x088a",
+   "ref": "0x088e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0896",
+   "addr": "0x0896",
+   "ref": "0x08b2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうだよ。佳澄ちゃんは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:08ba",
+   "addr": "0x08ba",
+   "ref": "0x08d8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "こんなにデザインが好きで、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:08e0",
+   "addr": "0x08e0",
+   "ref": "0x0904",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "素敵なデザインができるんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:091e",
+   "addr": "0x091e",
+   "ref": "0x0923",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0954",
+   "addr": "0x0954",
+   "ref": "0x095c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:09b3",
+   "addr": "0x09b3",
+   "ref": "0x09bb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:09c3",
+   "addr": "0x09c3",
+   "ref": "0x09d0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02826",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:09d8",
+   "addr": "0x09d8",
+   "ref": "0x09f6",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……ありがとうございます！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0a11",
+   "addr": "0x0a11",
+   "ref": "0x0a27",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "さんにも、いろいろ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0a32",
+   "addr": "0x0a32",
+   "ref": "0x0a54",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "アドバイスしてもらったし……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0a74",
+   "addr": "0x0a74",
+   "ref": "0x0a79",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0aaa",
+   "addr": "0x0aaa",
+   "ref": "0x0ab2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0af2",
+   "addr": "0x0af2",
+   "ref": "0x0afa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0b02",
+   "addr": "0x0b02",
+   "ref": "0x0b0f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02827",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0b17",
+   "addr": "0x0b17",
+   "ref": "0x0b37",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……なんだか今、仕事がすごく",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0b3f",
+   "addr": "0x0b3f",
+   "ref": "0x0b5b",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "楽しくなってるんです！！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0b75",
+   "addr": "0x0b75",
+   "ref": "0x0b7a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0bab",
+   "addr": "0x0bab",
+   "ref": "0x0bb3",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0bf3",
+   "addr": "0x0bf3",
+   "ref": "0x0bfb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0c03",
+   "addr": "0x0c03",
+   "ref": "0x0c10",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02828",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0c18",
+   "addr": "0x0c18",
+   "ref": "0x0c3a",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "あ！　いけない、ミーティングの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0c42",
+   "addr": "0x0c42",
+   "ref": "0x0c58",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "時間になっちゃう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0c72",
+   "addr": "0x0c72",
+   "ref": "0x0c77",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0ca8",
+   "addr": "0x0ca8",
+   "ref": "0x0cb0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ki_0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0cf0",
+   "addr": "0x0cf0",
+   "ref": "0x0cf8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0d00",
+   "addr": "0x0d00",
+   "ref": "0x0d0d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02829",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0d15",
+   "addr": "0x0d15",
+   "ref": "0x0d33",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "……ごめんなさい、また後で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0d3b",
+   "addr": "0x0d3b",
+   "ref": "0x0d57",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "ゆっくりお話しましょう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0d71",
+   "addr": "0x0d71",
+   "ref": "0x0d76",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0dd5",
+   "addr": "0x0dd5",
+   "ref": "0x0dd9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_PSB1:0de1",
+   "addr": "0x0de1",
+   "ref": "0x0e01",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……よかったなあ、あんなに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0e09",
+   "addr": "0x0e09",
+   "ref": "0x0e1b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　喜んで……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0e23",
+   "addr": "0x0e23",
+   "ref": "0x0e45",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　オレも負けていられないな！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_PSB1:0e5f",
+   "addr": "0x0e5f",
+   "ref": "0x0e64",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

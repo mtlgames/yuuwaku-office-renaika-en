@@ -1,0 +1,4135 @@
+{
+ "file": "SANPO._SP",
+ "entries": [
+  {
+   "id": "SANPO:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0023",
+   "addr": "0x0023",
+   "ref": "0x003d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "散歩はどこに行こうかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:012a",
+   "addr": "0x012a",
+   "ref": "0x0138",
+   "box": "vararg:openexselect",
+   "speaker": "",
+   "jp": "sanposcene",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:01b8",
+   "addr": "0x01b8",
+   "ref": "0x01d6",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "児童公園でも行って見ようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:01de",
+   "addr": "0x01de",
+   "ref": "0x01f8",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0200",
+   "addr": "0x0200",
+   "ref": "0x0220",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:023f",
+   "addr": "0x023f",
+   "ref": "0x025b",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "喫茶店でも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0263",
+   "addr": "0x0263",
+   "ref": "0x027d",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0285",
+   "addr": "0x0285",
+   "ref": "0x02a5",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:02c4",
+   "addr": "0x02c4",
+   "ref": "0x02e0",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "競馬場でも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:02e8",
+   "addr": "0x02e8",
+   "ref": "0x0302",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:030a",
+   "addr": "0x030a",
+   "ref": "0x032a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0349",
+   "addr": "0x0349",
+   "ref": "0x0363",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "神社でも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:036b",
+   "addr": "0x036b",
+   "ref": "0x0385",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:038d",
+   "addr": "0x038d",
+   "ref": "0x03ad",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:03cc",
+   "addr": "0x03cc",
+   "ref": "0x03e8",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "並木道でも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:03f0",
+   "addr": "0x03f0",
+   "ref": "0x040a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0412",
+   "addr": "0x0412",
+   "ref": "0x0432",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0451",
+   "addr": "0x0451",
+   "ref": "0x0473",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "レジャービルでも行って見ようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:047b",
+   "addr": "0x047b",
+   "ref": "0x0495",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:049d",
+   "addr": "0x049d",
+   "ref": "0x04bd",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:04dc",
+   "addr": "0x04dc",
+   "ref": "0x04f4",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "池でも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:04fc",
+   "addr": "0x04fc",
+   "ref": "0x0516",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:051e",
+   "addr": "0x051e",
+   "ref": "0x053e",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:055d",
+   "addr": "0x055d",
+   "ref": "0x0583",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファーストフードでも行ってみようか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:058b",
+   "addr": "0x058b",
+   "ref": "0x05a5",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "お金をつかう気もないし",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:05ad",
+   "addr": "0x05ad",
+   "ref": "0x05cd",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "だれかに会えるかも知れないな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:063c",
+   "addr": "0x063c",
+   "ref": "0x0640",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0661",
+   "addr": "0x0661",
+   "ref": "0x0671",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "に行こうかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:06da",
+   "addr": "0x06da",
+   "ref": "0x06f2",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "やめた、考え直そう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:06fa",
+   "addr": "0x06fa",
+   "ref": "0x06ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0760",
+   "addr": "0x0760",
+   "ref": "0x076a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:077c",
+   "addr": "0x077c",
+   "ref": "0x0788",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "に行こう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0793",
+   "addr": "0x0793",
+   "ref": "0x0798",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0b1c",
+   "addr": "0x0b1c",
+   "ref": "0x0b20",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0b34",
+   "addr": "0x0b34",
+   "ref": "0x0b40",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "児童公園",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0b54",
+   "addr": "0x0b54",
+   "ref": "0x0b5e",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "喫茶店",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0b72",
+   "addr": "0x0b72",
+   "ref": "0x0b7c",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "競馬場",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0b90",
+   "addr": "0x0b90",
+   "ref": "0x0b98",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "神社",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0bac",
+   "addr": "0x0bac",
+   "ref": "0x0bb6",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "並木道",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0bca",
+   "addr": "0x0bca",
+   "ref": "0x0bd4",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "並木道",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0be8",
+   "addr": "0x0be8",
+   "ref": "0x0bfb",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "レジャー[n]ビル前",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0c0f",
+   "addr": "0x0c0f",
+   "ref": "0x0c15",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "池",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0c29",
+   "addr": "0x0c29",
+   "ref": "0x0c3e",
+   "box": "svar:?",
+   "speaker": "",
+   "jp": "ファースト[n]フード",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0c70",
+   "addr": "0x0c70",
+   "ref": "0x0c78",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAIC",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0d7c",
+   "addr": "0x0d7c",
+   "ref": "0x0d80",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0d88",
+   "addr": "0x0d88",
+   "ref": "0x0da6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0dae",
+   "addr": "0x0dae",
+   "ref": "0x0dce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の怪人「スギノキカフン」と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0dd6",
+   "addr": "0x0dd6",
+   "ref": "0x0df6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "戦っている。・・・春だなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0e10",
+   "addr": "0x0e10",
+   "ref": "0x0e15",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0e34",
+   "addr": "0x0e34",
+   "ref": "0x0e38",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0e40",
+   "addr": "0x0e40",
+   "ref": "0x0e64",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は暑いな。子供達も噴水の中に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0e6c",
+   "addr": "0x0e6c",
+   "ref": "0x0e88",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "入って水浴びしているよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0e90",
+   "addr": "0x0e90",
+   "ref": "0x0eb4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっと、うらやましいな・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0ece",
+   "addr": "0x0ece",
+   "ref": "0x0ed3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0ef2",
+   "addr": "0x0ef2",
+   "ref": "0x0ef6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0efe",
+   "addr": "0x0efe",
+   "ref": "0x0f20",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "公園で秋祭りの準備をしている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0f28",
+   "addr": "0x0f28",
+   "ref": "0x0f3c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いつやるのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0f44",
+   "addr": "0x0f44",
+   "ref": "0x0f52",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "楽しみだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0f6c",
+   "addr": "0x0f6c",
+   "ref": "0x0f71",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0f90",
+   "addr": "0x0f90",
+   "ref": "0x0f94",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:0f9c",
+   "addr": "0x0f9c",
+   "ref": "0x0fc4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "児童公園で無許可のフリーマーケットを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0fcc",
+   "addr": "0x0fcc",
+   "ref": "0x0fdc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やっている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:0fe4",
+   "addr": "0x0fe4",
+   "ref": "0x0ffc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "掘り出し物ないかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1016",
+   "addr": "0x1016",
+   "ref": "0x101b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:103a",
+   "addr": "0x103a",
+   "ref": "0x103e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1046",
+   "addr": "0x1046",
+   "ref": "0x1066",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年もヒーロー響史郎が怪人と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:106e",
+   "addr": "0x106e",
+   "ref": "0x107e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "戦っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1086",
+   "addr": "0x1086",
+   "ref": "0x10a4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん暖かくなったなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:10be",
+   "addr": "0x10be",
+   "ref": "0x10c3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:10e2",
+   "addr": "0x10e2",
+   "ref": "0x10e6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:10ee",
+   "addr": "0x10ee",
+   "ref": "0x1114",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年は、海パンを用意してみたけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:111c",
+   "addr": "0x111c",
+   "ref": "0x1142",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすがに噴水で水浴びはできないな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:114a",
+   "addr": "0x114a",
+   "ref": "0x1170",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度は、涼しいところに行きたいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:118a",
+   "addr": "0x118a",
+   "ref": "0x118f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:11ae",
+   "addr": "0x11ae",
+   "ref": "0x11b2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:11ba",
+   "addr": "0x11ba",
+   "ref": "0x11e0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スポーツの秋だな。運動でもしよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:11e8",
+   "addr": "0x11e8",
+   "ref": "0x120c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "とりあえず、競歩で、公園１０周を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1214",
+   "addr": "0x1214",
+   "ref": "0x1224",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "３セットだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:123e",
+   "addr": "0x123e",
+   "ref": "0x1243",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1262",
+   "addr": "0x1262",
+   "ref": "0x1266",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:126e",
+   "addr": "0x126e",
+   "ref": "0x1296",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お金をかけずにのんびりできるけれど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:129e",
+   "addr": "0x129e",
+   "ref": "0x12be",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "何もすることがないな・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:12c6",
+   "addr": "0x12c6",
+   "ref": "0x12ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "せめて、リフレッシュできるといいけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1308",
+   "addr": "0x1308",
+   "ref": "0x130d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1390",
+   "addr": "0x1390",
+   "ref": "0x1398",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAI5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:149c",
+   "addr": "0x149c",
+   "ref": "0x14a0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:14a8",
+   "addr": "0x14a8",
+   "ref": "0x14c6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっと、お腹が空いたな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:14ce",
+   "addr": "0x14ce",
+   "ref": "0x14f4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ここの”ご飯サンド”はご飯をパンで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:14fc",
+   "addr": "0x14fc",
+   "ref": "0x1524",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はさんだボリューム満点のメニューだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:153e",
+   "addr": "0x153e",
+   "ref": "0x1543",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1562",
+   "addr": "0x1562",
+   "ref": "0x1566",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:156e",
+   "addr": "0x156e",
+   "ref": "0x158e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1596",
+   "addr": "0x1596",
+   "ref": "0x15b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "マスターから、何か紙切れを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:15bc",
+   "addr": "0x15bc",
+   "ref": "0x15e0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "受け取っている。・・・夏だなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:15fa",
+   "addr": "0x15fa",
+   "ref": "0x15ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:161e",
+   "addr": "0x161e",
+   "ref": "0x1622",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:162a",
+   "addr": "0x162a",
+   "ref": "0x164c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ミートソース”を頼んでみた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1654",
+   "addr": "0x1654",
+   "ref": "0x1678",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "焼き肉にソースがかかった料理だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1680",
+   "addr": "0x1680",
+   "ref": "0x16a8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "焼き肉のタレで食べた方がおいしそうだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:16c2",
+   "addr": "0x16c2",
+   "ref": "0x16c7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:16e6",
+   "addr": "0x16e6",
+   "ref": "0x16ea",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:16f2",
+   "addr": "0x16f2",
+   "ref": "0x1714",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ライスカレー”を頼んでみた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:171c",
+   "addr": "0x171c",
+   "ref": "0x173c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やっぱり、カレーの上にご飯が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1744",
+   "addr": "0x1744",
+   "ref": "0x1754",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "のっていた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:176e",
+   "addr": "0x176e",
+   "ref": "0x1773",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1792",
+   "addr": "0x1792",
+   "ref": "0x1796",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:179e",
+   "addr": "0x179e",
+   "ref": "0x17c0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ピラフセット”を頼んでみた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:17c8",
+   "addr": "0x17c8",
+   "ref": "0x17f0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "コーヒーとライスがセットでついてきた",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:17f8",
+   "addr": "0x17f8",
+   "ref": "0x181e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ボリューム満点だが、おかずがない。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1838",
+   "addr": "0x1838",
+   "ref": "0x183d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:185c",
+   "addr": "0x185c",
+   "ref": "0x1860",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1868",
+   "addr": "0x1868",
+   "ref": "0x1890",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”アメリカンコーヒー”を頼んでみた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1898",
+   "addr": "0x1898",
+   "ref": "0x18be",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "英語をしゃべりながら、マスターが、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:18c6",
+   "addr": "0x18c6",
+   "ref": "0x18ea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ついでいる。笑い方が乾いている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1904",
+   "addr": "0x1904",
+   "ref": "0x1909",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1928",
+   "addr": "0x1928",
+   "ref": "0x192c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1934",
+   "addr": "0x1934",
+   "ref": "0x1954",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:195c",
+   "addr": "0x195c",
+   "ref": "0x197c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーローカレーを食べている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1984",
+   "addr": "0x1984",
+   "ref": "0x1994",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "食欲の秋だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:19ae",
+   "addr": "0x19ae",
+   "ref": "0x19b3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:19d2",
+   "addr": "0x19d2",
+   "ref": "0x19d6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:19de",
+   "addr": "0x19de",
+   "ref": "0x1a06",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰もつっこまないが、ここのメニューは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1a0e",
+   "addr": "0x1a0e",
+   "ref": "0x1a36",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "少しおかしい。今、気になっているのは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1a3e",
+   "addr": "0x1a3e",
+   "ref": "0x1a60",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”お好み飲茶ランチセット”だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1a7a",
+   "addr": "0x1a7a",
+   "ref": "0x1a7f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1b02",
+   "addr": "0x1b02",
+   "ref": "0x1b0a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "UMA0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1c0e",
+   "addr": "0x1c0e",
+   "ref": "0x1c12",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1c1a",
+   "addr": "0x1c1a",
+   "ref": "0x1c3e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は、Ｇ－１だ。今まで学生で、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1c46",
+   "addr": "0x1c46",
+   "ref": "0x1c62",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "馬券は買えなかったけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1c6a",
+   "addr": "0x1c6a",
+   "ref": "0x1c8a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっと挑戦してみようかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1ca4",
+   "addr": "0x1ca4",
+   "ref": "0x1ca9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1cc8",
+   "addr": "0x1cc8",
+   "ref": "0x1ccc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1cd4",
+   "addr": "0x1cd4",
+   "ref": "0x1cf8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はナイター競馬をやっている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1d00",
+   "addr": "0x1d00",
+   "ref": "0x1d28",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "開催まで、時間はあるから、ゆっくりと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1d30",
+   "addr": "0x1d30",
+   "ref": "0x1d3e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "考えよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1d58",
+   "addr": "0x1d58",
+   "ref": "0x1d5d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1d7c",
+   "addr": "0x1d7c",
+   "ref": "0x1d80",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1d88",
+   "addr": "0x1d88",
+   "ref": "0x1da8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ジョッキーの名前にさすらいの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1db0",
+   "addr": "0x1db0",
+   "ref": "0x1dd6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎の名前が入っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1dde",
+   "addr": "0x1dde",
+   "ref": "0x1e06",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の気配がする。少し気になるな・・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1e20",
+   "addr": "0x1e20",
+   "ref": "0x1e25",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1e44",
+   "addr": "0x1e44",
+   "ref": "0x1e48",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1e50",
+   "addr": "0x1e50",
+   "ref": "0x1e78",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の１年を決める大勝負のレースだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1e80",
+   "addr": "0x1e80",
+   "ref": "0x1ea4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "競馬新聞で勉強した成果を出すぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1eac",
+   "addr": "0x1eac",
+   "ref": "0x1ecc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "とりあえず１－２に１００円！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1ee6",
+   "addr": "0x1ee6",
+   "ref": "0x1eeb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1f0a",
+   "addr": "0x1f0a",
+   "ref": "0x1f0e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1f16",
+   "addr": "0x1f16",
+   "ref": "0x1f3c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "Ｇ－１レースをやっている。予想屋の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1f44",
+   "addr": "0x1f44",
+   "ref": "0x1f66",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "親父が１－２を、美人の予想屋は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1f6e",
+   "addr": "0x1f6e",
+   "ref": "0x1f94",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１－４をすすめている。１－４だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:1fae",
+   "addr": "0x1fae",
+   "ref": "0x1fb3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1fd2",
+   "addr": "0x1fd2",
+   "ref": "0x1fd6",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:1fde",
+   "addr": "0x1fde",
+   "ref": "0x2002",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "間違えて買った馬券が大当たりだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:200a",
+   "addr": "0x200a",
+   "ref": "0x2020",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "でも、損得は無し。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2028",
+   "addr": "0x2028",
+   "ref": "0x2040",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ツいているのかなぁ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:205a",
+   "addr": "0x205a",
+   "ref": "0x205f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:207e",
+   "addr": "0x207e",
+   "ref": "0x2082",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:208a",
+   "addr": "0x208a",
+   "ref": "0x20b0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、馬券を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:20b8",
+   "addr": "0x20b8",
+   "ref": "0x20c8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "買っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:20d0",
+   "addr": "0x20d0",
+   "ref": "0x20f8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の気配がする。少し気になるな・・・",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2112",
+   "addr": "0x2112",
+   "ref": "0x2117",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2136",
+   "addr": "0x2136",
+   "ref": "0x213a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2142",
+   "addr": "0x2142",
+   "ref": "0x216a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日も１年を決める大勝負のレースだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2172",
+   "addr": "0x2172",
+   "ref": "0x218c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今までの成果を試すぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2194",
+   "addr": "0x2194",
+   "ref": "0x21b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "とりあえず３－４に２００円！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:21ce",
+   "addr": "0x21ce",
+   "ref": "0x21d3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2256",
+   "addr": "0x2256",
+   "ref": "0x225e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAID",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2362",
+   "addr": "0x2362",
+   "ref": "0x2366",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:236e",
+   "addr": "0x236e",
+   "ref": "0x2392",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "会社に入って、何もかも新しいこと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:239a",
+   "addr": "0x239a",
+   "ref": "0x23c2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ばかりだ。とりあえず、ビジネスマンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:23ca",
+   "addr": "0x23ca",
+   "ref": "0x23f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "体が資本。健康について拝んでいこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:240c",
+   "addr": "0x240c",
+   "ref": "0x2411",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2430",
+   "addr": "0x2430",
+   "ref": "0x2434",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:243c",
+   "addr": "0x243c",
+   "ref": "0x245e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の夏は暑そうだから、夏バテ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2466",
+   "addr": "0x2466",
+   "ref": "0x2486",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "しないように、健康について、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:248e",
+   "addr": "0x248e",
+   "ref": "0x24a0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "拝んでいこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:24ba",
+   "addr": "0x24ba",
+   "ref": "0x24bf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:24de",
+   "addr": "0x24de",
+   "ref": "0x24e2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:24ea",
+   "addr": "0x24ea",
+   "ref": "0x2510",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "食欲の秋だ。おいしいものがいっぱい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2518",
+   "addr": "0x2518",
+   "ref": "0x253a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あるから、食べ過ぎに注意して、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2542",
+   "addr": "0x2542",
+   "ref": "0x2560",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "健康について拝んでいこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:257a",
+   "addr": "0x257a",
+   "ref": "0x257f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:259e",
+   "addr": "0x259e",
+   "ref": "0x25a2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:25aa",
+   "addr": "0x25aa",
+   "ref": "0x25d2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この時期、何かと飲む機会が多いからな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:25da",
+   "addr": "0x25da",
+   "ref": "0x25f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "とにかく、健康第一。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:25fa",
+   "addr": "0x25fa",
+   "ref": "0x260c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "拝んでいこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2626",
+   "addr": "0x2626",
+   "ref": "0x262b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:264a",
+   "addr": "0x264a",
+   "ref": "0x264e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2656",
+   "addr": "0x2656",
+   "ref": "0x2678",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "社会に出て、２年目の春が来た。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2680",
+   "addr": "0x2680",
+   "ref": "0x26a0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "２年目のジンクスで体に故障が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:26a8",
+   "addr": "0x26a8",
+   "ref": "0x26cc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "出ないように健康について拝もう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:26e6",
+   "addr": "0x26e6",
+   "ref": "0x26eb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:270a",
+   "addr": "0x270a",
+   "ref": "0x270e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2716",
+   "addr": "0x2716",
+   "ref": "0x273e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この頃、雨が多くてジメジメしているな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2746",
+   "addr": "0x2746",
+   "ref": "0x276e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "病気にならないように気をつけなきゃ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2776",
+   "addr": "0x2776",
+   "ref": "0x2796",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "健康について、拝んでいこう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:27b0",
+   "addr": "0x27b0",
+   "ref": "0x27b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:27d4",
+   "addr": "0x27d4",
+   "ref": "0x27d8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:27e0",
+   "addr": "0x27e0",
+   "ref": "0x27fe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2806",
+   "addr": "0x2806",
+   "ref": "0x282c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の怪人「コガラシ」と戦っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2834",
+   "addr": "0x2834",
+   "ref": "0x2858",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "こんな時は、健康について拝もう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2872",
+   "addr": "0x2872",
+   "ref": "0x2877",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2896",
+   "addr": "0x2896",
+   "ref": "0x289a",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:28a2",
+   "addr": "0x28a2",
+   "ref": "0x28c8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "受験シーズンが近いな。この神社は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:28d0",
+   "addr": "0x28d0",
+   "ref": "0x28f6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "学問の神様がまつられているらしい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:28fe",
+   "addr": "0x28fe",
+   "ref": "0x2924",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "健康について拝んで御利益があるかな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:293e",
+   "addr": "0x293e",
+   "ref": "0x2943",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:29c6",
+   "addr": "0x29c6",
+   "ref": "0x29cf",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAI10",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2ad3",
+   "addr": "0x2ad3",
+   "ref": "0x2ad7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2adf",
+   "addr": "0x2adf",
+   "ref": "0x2af9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "暖かくなってきたなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2b01",
+   "addr": "0x2b01",
+   "ref": "0x2b23",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ただ、のんびり歩くのもたまには",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2b2b",
+   "addr": "0x2b2b",
+   "ref": "0x2b39",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2b53",
+   "addr": "0x2b53",
+   "ref": "0x2b58",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2b77",
+   "addr": "0x2b77",
+   "ref": "0x2b7b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2b83",
+   "addr": "0x2b83",
+   "ref": "0x2ba9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よく見ると、この並木道は虫が多いな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2bb1",
+   "addr": "0x2bb1",
+   "ref": "0x2bc9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "虫の嫌いな女の子は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2bd1",
+   "addr": "0x2bd1",
+   "ref": "0x2be5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ここは嫌いかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2bff",
+   "addr": "0x2bff",
+   "ref": "0x2c04",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2c23",
+   "addr": "0x2c23",
+   "ref": "0x2c27",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2c2f",
+   "addr": "0x2c2f",
+   "ref": "0x2c57",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎が落ち葉を集めている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2c5f",
+   "addr": "0x2c5f",
+   "ref": "0x2c87",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ボランティアで掃除をしているのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2c8f",
+   "addr": "0x2c8f",
+   "ref": "0x2cb1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の気配がする。不安だ・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2ccb",
+   "addr": "0x2ccb",
+   "ref": "0x2cd0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2cef",
+   "addr": "0x2cef",
+   "ref": "0x2cf3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2cfb",
+   "addr": "0x2cfb",
+   "ref": "0x2d13",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "結構、寒いな・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2d1b",
+   "addr": "0x2d1b",
+   "ref": "0x2d3b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度から、Ｔシャツで来るのは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2d43",
+   "addr": "0x2d43",
+   "ref": "0x2d51",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やめよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2d6b",
+   "addr": "0x2d6b",
+   "ref": "0x2d70",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2d8f",
+   "addr": "0x2d8f",
+   "ref": "0x2d93",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2d9b",
+   "addr": "0x2d9b",
+   "ref": "0x2dbd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "春だなぁ。さっきから、あくびが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2dc5",
+   "addr": "0x2dc5",
+   "ref": "0x2deb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "止まらない。暖かくなってきたなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2df3",
+   "addr": "0x2df3",
+   "ref": "0x2e03",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねむいなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2e1d",
+   "addr": "0x2e1d",
+   "ref": "0x2e22",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2e41",
+   "addr": "0x2e41",
+   "ref": "0x2e45",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2e4d",
+   "addr": "0x2e4d",
+   "ref": "0x2e6f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の夏は猛暑で、みんな結構、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2e77",
+   "addr": "0x2e77",
+   "ref": "0x2e95",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "薄着で、目の保養になるな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2e9d",
+   "addr": "0x2e9d",
+   "ref": "0x2ec5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "でも、日射病になっちゃうかも・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2edf",
+   "addr": "0x2edf",
+   "ref": "0x2ee4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2f03",
+   "addr": "0x2f03",
+   "ref": "0x2f07",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2f0f",
+   "addr": "0x2f0f",
+   "ref": "0x2f37",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "運動の季節だ。ジョギングしている人が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2f3f",
+   "addr": "0x2f3f",
+   "ref": "0x2f65",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いっぱいいる。俺もジョギング仲間に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2f6d",
+   "addr": "0x2f6d",
+   "ref": "0x2f95",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "入ろうかな。新たな出会いがあるかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:2faf",
+   "addr": "0x2faf",
+   "ref": "0x2fb4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2fd3",
+   "addr": "0x2fd3",
+   "ref": "0x2fd7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:2fdf",
+   "addr": "0x2fdf",
+   "ref": "0x3005",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "道行く人、みんなが不思議な目で俺を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:300d",
+   "addr": "0x300d",
+   "ref": "0x3035",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "見ている。やはり、この時期Ｔシャツで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:303d",
+   "addr": "0x303d",
+   "ref": "0x3055",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "出歩くのはやめよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:306f",
+   "addr": "0x306f",
+   "ref": "0x3074",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:30f7",
+   "addr": "0x30f7",
+   "ref": "0x30ff",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAIF",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3203",
+   "addr": "0x3203",
+   "ref": "0x3207",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:320f",
+   "addr": "0x320f",
+   "ref": "0x3229",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "暖かくなってきたなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3231",
+   "addr": "0x3231",
+   "ref": "0x3253",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ただ、のんびり歩くのもたまには",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:325b",
+   "addr": "0x325b",
+   "ref": "0x3269",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3283",
+   "addr": "0x3283",
+   "ref": "0x3288",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:32a7",
+   "addr": "0x32a7",
+   "ref": "0x32ab",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:32b3",
+   "addr": "0x32b3",
+   "ref": "0x32d9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よく見ると、この並木道は虫が多いな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:32e1",
+   "addr": "0x32e1",
+   "ref": "0x32f9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "虫の嫌いな女の子は、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3301",
+   "addr": "0x3301",
+   "ref": "0x3315",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ここは嫌いかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:332f",
+   "addr": "0x332f",
+   "ref": "0x3334",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3353",
+   "addr": "0x3353",
+   "ref": "0x3357",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:335f",
+   "addr": "0x335f",
+   "ref": "0x3387",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎が落ち葉を集めている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:338f",
+   "addr": "0x338f",
+   "ref": "0x33b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ボランティアで掃除をしているのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:33bf",
+   "addr": "0x33bf",
+   "ref": "0x33e1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "悪の気配がする。不安だ・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:33fb",
+   "addr": "0x33fb",
+   "ref": "0x3400",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:341f",
+   "addr": "0x341f",
+   "ref": "0x3423",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:342b",
+   "addr": "0x342b",
+   "ref": "0x3443",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "結構、寒いな・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:344b",
+   "addr": "0x344b",
+   "ref": "0x346b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度から、Ｔシャツで来るのは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3473",
+   "addr": "0x3473",
+   "ref": "0x3481",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やめよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:349b",
+   "addr": "0x349b",
+   "ref": "0x34a0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:34bf",
+   "addr": "0x34bf",
+   "ref": "0x34c3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:34cb",
+   "addr": "0x34cb",
+   "ref": "0x34ed",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "春だなぁ。さっきから、あくびが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:34f5",
+   "addr": "0x34f5",
+   "ref": "0x351b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "止まらない。暖かくなってきたなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3523",
+   "addr": "0x3523",
+   "ref": "0x3533",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ねむいなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:354d",
+   "addr": "0x354d",
+   "ref": "0x3552",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3571",
+   "addr": "0x3571",
+   "ref": "0x3575",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:357d",
+   "addr": "0x357d",
+   "ref": "0x359f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の夏は猛暑で、みんな結構、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:35a7",
+   "addr": "0x35a7",
+   "ref": "0x35c5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "薄着で、目の保養になるな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:35cd",
+   "addr": "0x35cd",
+   "ref": "0x35f5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "でも、日射病になっちゃうかも・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:360f",
+   "addr": "0x360f",
+   "ref": "0x3614",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3633",
+   "addr": "0x3633",
+   "ref": "0x3637",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:363f",
+   "addr": "0x363f",
+   "ref": "0x3667",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "運動の季節だ。ジョギングしている人が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:366f",
+   "addr": "0x366f",
+   "ref": "0x3695",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いっぱいいる。俺もジョギング仲間に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:369d",
+   "addr": "0x369d",
+   "ref": "0x36c5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "入ろうかな。新たな出会いがあるかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:36df",
+   "addr": "0x36df",
+   "ref": "0x36e4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3703",
+   "addr": "0x3703",
+   "ref": "0x3707",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:370f",
+   "addr": "0x370f",
+   "ref": "0x3735",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "道行く人、みんなが不思議な目で俺を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:373d",
+   "addr": "0x373d",
+   "ref": "0x3765",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "見ている。やはり、この時期Ｔシャツで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:376d",
+   "addr": "0x376d",
+   "ref": "0x3785",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "出歩くのはやめよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:379f",
+   "addr": "0x379f",
+   "ref": "0x37a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3827",
+   "addr": "0x3827",
+   "ref": "0x382f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "LAJ3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3933",
+   "addr": "0x3933",
+   "ref": "0x3937",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:393f",
+   "addr": "0x393f",
+   "ref": "0x3963",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お、ゲームセンターの景品に人気の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:396b",
+   "addr": "0x396b",
+   "ref": "0x398f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ポケＱ”のぬいぐるみがあるぞ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3997",
+   "addr": "0x3997",
+   "ref": "0x39ab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "レッツトライだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:39c5",
+   "addr": "0x39c5",
+   "ref": "0x39ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:39e9",
+   "addr": "0x39e9",
+   "ref": "0x39ed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:39f5",
+   "addr": "0x39f5",
+   "ref": "0x3a1b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ゲーセンの”ポケＱ”のぬいぐるみが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3a23",
+   "addr": "0x3a23",
+   "ref": "0x3a4d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "全然減らない。追加で仕入れているのか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3a55",
+   "addr": "0x3a55",
+   "ref": "0x3a7b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それとも、アームが弱すぎるのかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3a95",
+   "addr": "0x3a95",
+   "ref": "0x3a9a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3ab9",
+   "addr": "0x3ab9",
+   "ref": "0x3abd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3ac5",
+   "addr": "0x3ac5",
+   "ref": "0x3aeb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ゲーセンの”ポケＱ”のぬいぐるみに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3af3",
+   "addr": "0x3af3",
+   "ref": "0x3b17",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お金を投下し続けている人がいる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3b1f",
+   "addr": "0x3b1f",
+   "ref": "0x3b3d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "でも、取れていない・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3b57",
+   "addr": "0x3b57",
+   "ref": "0x3b5c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3b7b",
+   "addr": "0x3b7b",
+   "ref": "0x3b7f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3b87",
+   "addr": "0x3b87",
+   "ref": "0x3bad",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎が、ゲーセンの店員と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3bb5",
+   "addr": "0x3bb5",
+   "ref": "0x3bdd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "戦っている。”ポケＱ”のぬいぐるみが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3be5",
+   "addr": "0x3be5",
+   "ref": "0x3bf7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "欲しいのかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3c11",
+   "addr": "0x3c11",
+   "ref": "0x3c16",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3c35",
+   "addr": "0x3c35",
+   "ref": "0x3c39",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3c41",
+   "addr": "0x3c41",
+   "ref": "0x3c5f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人でビリヤードをやろう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3c67",
+   "addr": "0x3c67",
+   "ref": "0x3c7b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この地道な努力が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3c83",
+   "addr": "0x3c83",
+   "ref": "0x3ca1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ＮＯ．１ハスラーへの道だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3cbb",
+   "addr": "0x3cbb",
+   "ref": "0x3cc0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3cdf",
+   "addr": "0x3cdf",
+   "ref": "0x3ce3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3ceb",
+   "addr": "0x3ceb",
+   "ref": "0x3d09",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人でボーリングをやろう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3d11",
+   "addr": "0x3d11",
+   "ref": "0x3d25",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この地道な努力が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3d2d",
+   "addr": "0x3d2d",
+   "ref": "0x3d47",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "プロボウラーへの道だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3d61",
+   "addr": "0x3d61",
+   "ref": "0x3d66",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3d85",
+   "addr": "0x3d85",
+   "ref": "0x3d89",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3d91",
+   "addr": "0x3d91",
+   "ref": "0x3da9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人で映画を見よう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3db1",
+   "addr": "0x3db1",
+   "ref": "0x3dc5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この地道な努力が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3dcd",
+   "addr": "0x3dcd",
+   "ref": "0x3de5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "映画評論家への道だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3dff",
+   "addr": "0x3dff",
+   "ref": "0x3e04",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3e23",
+   "addr": "0x3e23",
+   "ref": "0x3e27",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3e2f",
+   "addr": "0x3e2f",
+   "ref": "0x3e57",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ビルにカラオケボックスも入っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3e5f",
+   "addr": "0x3e5f",
+   "ref": "0x3e85",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この時期、飲む機会も多いし、１人で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3e8d",
+   "addr": "0x3e8d",
+   "ref": "0x3e9d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "練習しよう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:3eb7",
+   "addr": "0x3eb7",
+   "ref": "0x3ebc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:3f3f",
+   "addr": "0x3f3f",
+   "ref": "0x3f47",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "KAI9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:404b",
+   "addr": "0x404b",
+   "ref": "0x404f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4057",
+   "addr": "0x4057",
+   "ref": "0x407f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "多くのカップルがボートに乗っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4087",
+   "addr": "0x4087",
+   "ref": "0x40ab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そのうち、俺も誰かと乗りたいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:40c5",
+   "addr": "0x40c5",
+   "ref": "0x40ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:40e9",
+   "addr": "0x40e9",
+   "ref": "0x40ed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:40f5",
+   "addr": "0x40f5",
+   "ref": "0x4119",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "釣り人が多いな。俺もやろうかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4121",
+   "addr": "0x4121",
+   "ref": "0x4145",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "のんびり時間が過ごせていいかも。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:414d",
+   "addr": "0x414d",
+   "ref": "0x4175",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この前、ワニが釣れたって話もあるし。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:418f",
+   "addr": "0x418f",
+   "ref": "0x4194",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:41b3",
+   "addr": "0x41b3",
+   "ref": "0x41b7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:41bf",
+   "addr": "0x41bf",
+   "ref": "0x41e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "紅葉の季節だ。近々、区役所主催の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:41eb",
+   "addr": "0x41eb",
+   "ref": "0x420f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちびっ子写生大会が有るって話だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4217",
+   "addr": "0x4217",
+   "ref": "0x422f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "俺も参加しようかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4249",
+   "addr": "0x4249",
+   "ref": "0x424e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:426d",
+   "addr": "0x426d",
+   "ref": "0x4271",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4279",
+   "addr": "0x4279",
+   "ref": "0x429f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "何か、寒々しいな。こんな時、１人で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:42a7",
+   "addr": "0x42a7",
+   "ref": "0x42cb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池に来ても、寂しくなるだけだな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:42d3",
+   "addr": "0x42d3",
+   "ref": "0x42ed",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度は、誰かと来よう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4307",
+   "addr": "0x4307",
+   "ref": "0x430c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:432b",
+   "addr": "0x432b",
+   "ref": "0x432f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4337",
+   "addr": "0x4337",
+   "ref": "0x435f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人で何も考えずボートに乗ってみた。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4367",
+   "addr": "0x4367",
+   "ref": "0x4389",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ベタな言い方をすれば「ボートに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4391",
+   "addr": "0x4391",
+   "ref": "0x43b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ぼーっと乗っている」という感じだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:43d1",
+   "addr": "0x43d1",
+   "ref": "0x43d6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:43f5",
+   "addr": "0x43f5",
+   "ref": "0x43f9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4401",
+   "addr": "0x4401",
+   "ref": "0x4421",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池の周りで、屋台が出ている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4429",
+   "addr": "0x4429",
+   "ref": "0x444d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あ、トレジアの広報部の部長が店を",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4455",
+   "addr": "0x4455",
+   "ref": "0x4475",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "出している。アルバイトかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:448f",
+   "addr": "0x448f",
+   "ref": "0x4494",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:44b3",
+   "addr": "0x44b3",
+   "ref": "0x44b7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:44bf",
+   "addr": "0x44bf",
+   "ref": "0x44e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池で、さすらいのヒーロー響史郎が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:44eb",
+   "addr": "0x44eb",
+   "ref": "0x4501",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ワニと戦っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4509",
+   "addr": "0x4509",
+   "ref": "0x4531",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "僕らのヒーローは水中でも戦えるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:454b",
+   "addr": "0x454b",
+   "ref": "0x4550",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:456f",
+   "addr": "0x456f",
+   "ref": "0x4573",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:457b",
+   "addr": "0x457b",
+   "ref": "0x45a1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、凍った",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:45a9",
+   "addr": "0x45a9",
+   "ref": "0x45c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池の上を調査している。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:45cb",
+   "addr": "0x45cb",
+   "ref": "0x45e5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あっ！　落ちた・・・。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:45ff",
+   "addr": "0x45ff",
+   "ref": "0x4604",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4687",
+   "addr": "0x4687",
+   "ref": "0x468f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "LAJ2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4793",
+   "addr": "0x4793",
+   "ref": "0x4797",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:479f",
+   "addr": "0x479f",
+   "ref": "0x47c1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "フレッシュマンキャンペーンだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:47c9",
+   "addr": "0x47c9",
+   "ref": "0x47ef",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "応募券で新入社員グッズがもらえる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:47f7",
+   "addr": "0x47f7",
+   "ref": "0x4817",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "早速、ポテトを食べて応募だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4831",
+   "addr": "0x4831",
+   "ref": "0x4836",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4855",
+   "addr": "0x4855",
+   "ref": "0x4859",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4861",
+   "addr": "0x4861",
+   "ref": "0x487b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "サマーキャンペーンだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4883",
+   "addr": "0x4883",
+   "ref": "0x48ab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "応募券で海で遊べるグッズがもらえる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:48b3",
+   "addr": "0x48b3",
+   "ref": "0x48d5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "早速、コーヒーを飲んで応募だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:48ef",
+   "addr": "0x48ef",
+   "ref": "0x48f4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4913",
+   "addr": "0x4913",
+   "ref": "0x4917",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:491f",
+   "addr": "0x491f",
+   "ref": "0x493b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "秋の行楽キャンペーンだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4943",
+   "addr": "0x4943",
+   "ref": "0x4963",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "応募券で行楽用品がもらえる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:496b",
+   "addr": "0x496b",
+   "ref": "0x4991",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "早速、ハンバーガーを食べて応募だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:49ab",
+   "addr": "0x49ab",
+   "ref": "0x49b0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:49cf",
+   "addr": "0x49cf",
+   "ref": "0x49d3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:49db",
+   "addr": "0x49db",
+   "ref": "0x49f5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スキーキャンペーンだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:49fd",
+   "addr": "0x49fd",
+   "ref": "0x4a21",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "応募券でスキーグッズがもらえる。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4a29",
+   "addr": "0x4a29",
+   "ref": "0x4a49",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "早速、チキンを食べて応募だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4a63",
+   "addr": "0x4a63",
+   "ref": "0x4a68",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4a87",
+   "addr": "0x4a87",
+   "ref": "0x4a8b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4a93",
+   "addr": "0x4a93",
+   "ref": "0x4ab1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "新しいバイトの娘が入った。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4ab9",
+   "addr": "0x4ab9",
+   "ref": "0x4ad7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なかなかかわいい。ちょっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4adf",
+   "addr": "0x4adf",
+   "ref": "0x4aef",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "通おうかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4b09",
+   "addr": "0x4b09",
+   "ref": "0x4b0e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4b2d",
+   "addr": "0x4b2d",
+   "ref": "0x4b31",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4b39",
+   "addr": "0x4b39",
+   "ref": "0x4b5f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この前のバイトの娘はやめたらしい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4b67",
+   "addr": "0x4b67",
+   "ref": "0x4b85",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度はおばさんに代わった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4b8d",
+   "addr": "0x4b8d",
+   "ref": "0x4bab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "・・・。ちょっとさびしい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4bc5",
+   "addr": "0x4bc5",
+   "ref": "0x4bca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4be9",
+   "addr": "0x4be9",
+   "ref": "0x4bed",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4bf5",
+   "addr": "0x4bf5",
+   "ref": "0x4c1b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "店内でヒーローショーをやっている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4c23",
+   "addr": "0x4c23",
+   "ref": "0x4c43",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4c4b",
+   "addr": "0x4c4b",
+   "ref": "0x4c6d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "魔法使いのピエロと戦っている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4c87",
+   "addr": "0x4c87",
+   "ref": "0x4c8c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4cab",
+   "addr": "0x4cab",
+   "ref": "0x4caf",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4cb7",
+   "addr": "0x4cb7",
+   "ref": "0x4cdd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "店内でヒーローショーをやっている。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4ce5",
+   "addr": "0x4ce5",
+   "ref": "0x4d03",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロ響史郎が、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4d0b",
+   "addr": "0x4d0b",
+   "ref": "0x4d31",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "白髪の髭を生やした総統と戦っている",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SANPO:4d4b",
+   "addr": "0x4d4b",
+   "ref": "0x4d50",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SANPO:4e23",
+   "addr": "0x4e23",
+   "ref": "0x4e2d",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "e_chkw",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

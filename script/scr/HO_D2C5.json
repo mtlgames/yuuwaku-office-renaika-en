@@ -1,0 +1,1405 @@
+{
+ "file": "HO_D2C5._SP",
+ "entries": [
+  {
+   "id": "HO_D2C5:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "etc4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0125",
+   "addr": "0x0125",
+   "ref": "0x012d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0135",
+   "addr": "0x0135",
+   "ref": "0x0142",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14149",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:014a",
+   "addr": "0x014a",
+   "ref": "0x0166",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今日はゆっくりしましょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0181",
+   "addr": "0x0181",
+   "ref": "0x0191",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンのことを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:019c",
+   "addr": "0x019c",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もっと知りたいし……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:01d6",
+   "addr": "0x01d6",
+   "ref": "0x01db",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0281",
+   "addr": "0x0281",
+   "ref": "0x0289",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0291",
+   "addr": "0x0291",
+   "ref": "0x029e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14657",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:02a6",
+   "addr": "0x02a6",
+   "ref": "0x02be",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "誕生日がいつなのか、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:02c6",
+   "addr": "0x02c6",
+   "ref": "0x02e2",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "まだ聞いてなかったわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:02ea",
+   "addr": "0x02ea",
+   "ref": "0x0300",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私は４月１５日よ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:031a",
+   "addr": "0x031a",
+   "ref": "0x031f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:039f",
+   "addr": "0x039f",
+   "ref": "0x03a7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:03af",
+   "addr": "0x03af",
+   "ref": "0x03bc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14658",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:03d7",
+   "addr": "0x03d7",
+   "ref": "0x03e5",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:03f0",
+   "addr": "0x03f0",
+   "ref": "0x040a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "星占いとかそういうのを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0412",
+   "addr": "0x0412",
+   "ref": "0x0424",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "信じるタイプ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0527",
+   "addr": "0x0527",
+   "ref": "0x052f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0537",
+   "addr": "0x0537",
+   "ref": "0x0544",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14659",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:054c",
+   "addr": "0x054c",
+   "ref": "0x056c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうなの。じゃ、昔からあった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0574",
+   "addr": "0x0574",
+   "ref": "0x059a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "おまじないや迷信も信じたりしてる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0697",
+   "addr": "0x0697",
+   "ref": "0x069f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:06a7",
+   "addr": "0x06a7",
+   "ref": "0x06b4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14660",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:06bc",
+   "addr": "0x06bc",
+   "ref": "0x06e0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "占いって言えば、今血液型の占いに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:06e8",
+   "addr": "0x06e8",
+   "ref": "0x070e",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "凝ってるのよ。私はＢ型なんだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0729",
+   "addr": "0x0729",
+   "ref": "0x0741",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンは、Ａ型でしょ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0847",
+   "addr": "0x0847",
+   "ref": "0x084f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0857",
+   "addr": "0x0857",
+   "ref": "0x0864",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14661",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:086c",
+   "addr": "0x086c",
+   "ref": "0x0892",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "やっぱりね、き帳面な所があるもの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:089a",
+   "addr": "0x089a",
+   "ref": "0x08ba",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、星座も当てましょうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:08d4",
+   "addr": "0x08d4",
+   "ref": "0x08d9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0959",
+   "addr": "0x0959",
+   "ref": "0x0961",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0969",
+   "addr": "0x0969",
+   "ref": "0x0976",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14662",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:097e",
+   "addr": "0x097e",
+   "ref": "0x09a4",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……そうね、落ち着いた所があるから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:09ac",
+   "addr": "0x09ac",
+   "ref": "0x09d0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "獅子座ってとこかな、当たってる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0acd",
+   "addr": "0x0acd",
+   "ref": "0x0ad5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0add",
+   "addr": "0x0add",
+   "ref": "0x0aea",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14680",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0af2",
+   "addr": "0x0af2",
+   "ref": "0x0b18",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私は、牡羊座よ。牡羊座は、リーダー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0b20",
+   "addr": "0x0b20",
+   "ref": "0x0b42",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "シップがある反面、わがままって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0b4a",
+   "addr": "0x0b4a",
+   "ref": "0x0b72",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "いわれるけど、私は当たってるかなあ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0c6f",
+   "addr": "0x0c6f",
+   "ref": "0x0c77",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0c7f",
+   "addr": "0x0c7f",
+   "ref": "0x0c8c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14663",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0ca7",
+   "addr": "0x0ca7",
+   "ref": "0x0cbf",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンって、人当たりが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0cca",
+   "addr": "0x0cca",
+   "ref": "0x0cea",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "よくて、真面目な感じだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0cf2",
+   "addr": "0x0cf2",
+   "ref": "0x0d08",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "自分でもそう思う？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0e0b",
+   "addr": "0x0e0b",
+   "ref": "0x0e13",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0e1b",
+   "addr": "0x0e1b",
+   "ref": "0x0e28",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14664",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0e30",
+   "addr": "0x0e30",
+   "ref": "0x0e42",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうなの……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0e4a",
+   "addr": "0x0e4a",
+   "ref": "0x0e5e",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、もしかして",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0e7a",
+   "addr": "0x0e7a",
+   "ref": "0x0e84",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0e8f",
+   "addr": "0x0e8f",
+   "ref": "0x0ead",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "仕事が大好きなんじゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0fb0",
+   "addr": "0x0fb0",
+   "ref": "0x0fbb",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "kouka02",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0fd5",
+   "addr": "0x0fd5",
+   "ref": "0x0fdd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:0fe5",
+   "addr": "0x0fe5",
+   "ref": "0x0ff2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14665",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:0ffa",
+   "addr": "0x0ffa",
+   "ref": "0x101a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ふふふ。それじゃ、女の子には",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1022",
+   "addr": "0x1022",
+   "ref": "0x1038",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "モテないぞ。でも、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1054",
+   "addr": "0x1054",
+   "ref": "0x105e",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1069",
+   "addr": "0x1069",
+   "ref": "0x1085",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "とってもやさしいものね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:10a5",
+   "addr": "0x10a5",
+   "ref": "0x10aa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:114d",
+   "addr": "0x114d",
+   "ref": "0x1155",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:115d",
+   "addr": "0x115d",
+   "ref": "0x116a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14666",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1172",
+   "addr": "0x1172",
+   "ref": "0x119a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "きっと、彼女になった人って幸せよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:11a2",
+   "addr": "0x11a2",
+   "ref": "0x11c6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あ、私が今、幸せな気分なのって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:11ce",
+   "addr": "0x11ce",
+   "ref": "0x11e0",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もしかして……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:11fa",
+   "addr": "0x11fa",
+   "ref": "0x11ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:127f",
+   "addr": "0x127f",
+   "ref": "0x1287",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:128f",
+   "addr": "0x128f",
+   "ref": "0x129c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14667",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:12a4",
+   "addr": "0x12a4",
+   "ref": "0x12c8",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうなんだ。割と現実主義なのね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:12d0",
+   "addr": "0x12d0",
+   "ref": "0x12f6",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、血液型はどう？占いじゃないけ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:12fe",
+   "addr": "0x12fe",
+   "ref": "0x1326",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ど、血液型の性格診断ってあるでしょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1423",
+   "addr": "0x1423",
+   "ref": "0x142b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1433",
+   "addr": "0x1433",
+   "ref": "0x1440",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14668",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1448",
+   "addr": "0x1448",
+   "ref": "0x1458",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "私はＢ型よ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1474",
+   "addr": "0x1474",
+   "ref": "0x1482",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンは……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:148d",
+   "addr": "0x148d",
+   "ref": "0x14a3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうね、Ａ型かな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:14ab",
+   "addr": "0x14ab",
+   "ref": "0x14c1",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ねえ、当たってる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:15c4",
+   "addr": "0x15c4",
+   "ref": "0x15cc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:15d4",
+   "addr": "0x15d4",
+   "ref": "0x15e1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14669",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:15e9",
+   "addr": "0x15e9",
+   "ref": "0x1601",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あら、調べてないの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1609",
+   "addr": "0x1609",
+   "ref": "0x1629",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、星座を当てましょうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1631",
+   "addr": "0x1631",
+   "ref": "0x1653",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうねえ、獅子座ってとこかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1750",
+   "addr": "0x1750",
+   "ref": "0x175b",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "kouka02",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1775",
+   "addr": "0x1775",
+   "ref": "0x177d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1785",
+   "addr": "0x1785",
+   "ref": "0x1792",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14670",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:179a",
+   "addr": "0x179a",
+   "ref": "0x17c2",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "星座もわからないなんて、ヘンな人ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:17dc",
+   "addr": "0x17dc",
+   "ref": "0x17e1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1884",
+   "addr": "0x1884",
+   "ref": "0x188c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1894",
+   "addr": "0x1894",
+   "ref": "0x18a1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14671",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:18a9",
+   "addr": "0x18a9",
+   "ref": "0x18cb",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ぜったいＡ型だと思ったけどな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:18d3",
+   "addr": "0x18d3",
+   "ref": "0x18f3",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、星座を当てましょうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:18fb",
+   "addr": "0x18fb",
+   "ref": "0x191d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうねえ、獅子座ってとこかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1a1a",
+   "addr": "0x1a1a",
+   "ref": "0x1a22",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1a2a",
+   "addr": "0x1a2a",
+   "ref": "0x1a37",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14672",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1a3f",
+   "addr": "0x1a3f",
+   "ref": "0x1a5f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "うーん、違っちゃったか……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1a79",
+   "addr": "0x1a79",
+   "ref": "0x1a7e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1afe",
+   "addr": "0x1afe",
+   "ref": "0x1b06",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1b0e",
+   "addr": "0x1b0e",
+   "ref": "0x1b1b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14673",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1b23",
+   "addr": "0x1b23",
+   "ref": "0x1b41",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "星座は誕生日でわかるから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1b49",
+   "addr": "0x1b49",
+   "ref": "0x1b67",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "調べておいた方がいいわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1b81",
+   "addr": "0x1b81",
+   "ref": "0x1b86",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1c06",
+   "addr": "0x1c06",
+   "ref": "0x1c0e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1c16",
+   "addr": "0x1c16",
+   "ref": "0x1c23",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14674",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1c2b",
+   "addr": "0x1c2b",
+   "ref": "0x1c39",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そうよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1c41",
+   "addr": "0x1c41",
+   "ref": "0x1c67",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "星占いもあまりあてにならないわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1c81",
+   "addr": "0x1c81",
+   "ref": "0x1c86",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1d06",
+   "addr": "0x1d06",
+   "ref": "0x1d0e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1d16",
+   "addr": "0x1d16",
+   "ref": "0x1d23",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14675",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1d2b",
+   "addr": "0x1d2b",
+   "ref": "0x1d49",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "そういうふうに見えるわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1d51",
+   "addr": "0x1d51",
+   "ref": "0x1d5f",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もしかして",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1d7b",
+   "addr": "0x1d7b",
+   "ref": "0x1d85",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1d90",
+   "addr": "0x1d90",
+   "ref": "0x1dae",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "仕事が大好きなんじゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1eb1",
+   "addr": "0x1eb1",
+   "ref": "0x1eb9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1ec1",
+   "addr": "0x1ec1",
+   "ref": "0x1ece",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14676",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:1ed6",
+   "addr": "0x1ed6",
+   "ref": "0x1ee8",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "じゃ、仕事は？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:1ef0",
+   "addr": "0x1ef0",
+   "ref": "0x1f12",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "なによりも大好きなんじゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:200f",
+   "addr": "0x200f",
+   "ref": "0x2017",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:201f",
+   "addr": "0x201f",
+   "ref": "0x202c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14677",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:2034",
+   "addr": "0x2034",
+   "ref": "0x204a",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "ふふふ。そうよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2052",
+   "addr": "0x2052",
+   "ref": "0x206c",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "仕事ばっかりしてると、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2074",
+   "addr": "0x2074",
+   "ref": "0x2094",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "女の子に嫌われちゃうものね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:20ae",
+   "addr": "0x20ae",
+   "ref": "0x20b3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:2133",
+   "addr": "0x2133",
+   "ref": "0x213e",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "kouka01",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:2158",
+   "addr": "0x2158",
+   "ref": "0x2160",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2168",
+   "addr": "0x2168",
+   "ref": "0x2175",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14678",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:2190",
+   "addr": "0x2190",
+   "ref": "0x21aa",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "クンってやさしいから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:21b5",
+   "addr": "0x21b5",
+   "ref": "0x21dd",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "きっと、彼女になった人って幸せよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:21fb",
+   "addr": "0x21fb",
+   "ref": "0x2200",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:22a3",
+   "addr": "0x22a3",
+   "ref": "0x22ab",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:22b3",
+   "addr": "0x22b3",
+   "ref": "0x22c0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14679",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:22c8",
+   "addr": "0x22c8",
+   "ref": "0x22ec",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "あ、私が今、幸せな気分なのって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:22f4",
+   "addr": "0x22f4",
+   "ref": "0x2306",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もしかして……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2320",
+   "addr": "0x2320",
+   "ref": "0x2325",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:243a",
+   "addr": "0x243a",
+   "ref": "0x2442",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:24ec",
+   "addr": "0x24ec",
+   "ref": "0x24f4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:24fc",
+   "addr": "0x24fc",
+   "ref": "0x2509",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14150",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_D2C5:2511",
+   "addr": "0x2511",
+   "ref": "0x2531",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "……なかなかステキだったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2539",
+   "addr": "0x2539",
+   "ref": "0x255d",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "もっと一緒にいたいところだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:2565",
+   "addr": "0x2565",
+   "ref": "0x2585",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "今日は、そろそろ帰りましょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_D2C5:259f",
+   "addr": "0x259f",
+   "ref": "0x25a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

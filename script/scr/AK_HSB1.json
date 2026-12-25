@@ -1,0 +1,1965 @@
+{
+ "file": "AK_HSB1._SP",
+ "entries": [
+  {
+   "id": "AK_HSB1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:007e",
+   "addr": "0x007e",
+   "ref": "0x0088",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07043",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:00f8",
+   "addr": "0x00f8",
+   "ref": "0x00fc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0104",
+   "addr": "0x0104",
+   "ref": "0x010e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:012a",
+   "addr": "0x012a",
+   "ref": "0x013a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ですが……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0157",
+   "addr": "0x0157",
+   "ref": "0x015c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:01a4",
+   "addr": "0x01a4",
+   "ref": "0x01ac",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:01b4",
+   "addr": "0x01b4",
+   "ref": "0x01c1",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04469",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:01c9",
+   "addr": "0x01c9",
+   "ref": "0x01dd",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "「じゃじゃーん！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:01e5",
+   "addr": "0x01e5",
+   "ref": "0x0205",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　明けましておめでとうっ！」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:021f",
+   "addr": "0x021f",
+   "ref": "0x0224",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:026c",
+   "addr": "0x026c",
+   "ref": "0x0270",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0278",
+   "addr": "0x0278",
+   "ref": "0x0292",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "その声は……杏子だね！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:029a",
+   "addr": "0x029a",
+   "ref": "0x02b4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明けましておめでとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:02bc",
+   "addr": "0x02bc",
+   "ref": "0x02d0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年もよろしく！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:02ea",
+   "addr": "0x02ea",
+   "ref": "0x02ef",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0337",
+   "addr": "0x0337",
+   "ref": "0x033f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0347",
+   "addr": "0x0347",
+   "ref": "0x0354",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04470",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:035c",
+   "addr": "0x035c",
+   "ref": "0x0380",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "「こちらこそ、どうぞよろしくっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0388",
+   "addr": "0x0388",
+   "ref": "0x0398",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　あのさっ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:03b4",
+   "addr": "0x03b4",
+   "ref": "0x03ba",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03e1",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　一緒に初詣に行こっ！」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0418",
+   "addr": "0x0418",
+   "ref": "0x0434",
+   "box": "select",
+   "speaker": "",
+   "jp": "うん、いいよ。楽しみだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:043c",
+   "addr": "0x043c",
+   "ref": "0x0456",
+   "box": "select",
+   "speaker": "",
+   "jp": "ごめん、予定があるんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:04dd",
+   "addr": "0x04dd",
+   "ref": "0x04e1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:04e9",
+   "addr": "0x04e9",
+   "ref": "0x050f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、いいよ！　すごく楽しみだな！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0529",
+   "addr": "0x0529",
+   "ref": "0x052e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0576",
+   "addr": "0x0576",
+   "ref": "0x057e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0586",
+   "addr": "0x0586",
+   "ref": "0x0593",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04471",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:059b",
+   "addr": "0x059b",
+   "ref": "0x05bf",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "「うん、やっぱり日本古来の伝統は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:05c7",
+   "addr": "0x05c7",
+   "ref": "0x05eb",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　守らないとねっ。あのさ、会社の",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:05f3",
+   "addr": "0x05f3",
+   "ref": "0x0617",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　近くに大きな神社があるでしょ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0631",
+   "addr": "0x0631",
+   "ref": "0x0636",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0667",
+   "addr": "0x0667",
+   "ref": "0x066f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0677",
+   "addr": "0x0677",
+   "ref": "0x0684",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04490",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:068c",
+   "addr": "0x068c",
+   "ref": "0x06b0",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "「あそこはどうかな？　……いい？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:06b8",
+   "addr": "0x06b8",
+   "ref": "0x06de",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　じゃっ、昼に並木道で待ってるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:06e6",
+   "addr": "0x06e6",
+   "ref": "0x06f8",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　あとでねっ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0712",
+   "addr": "0x0712",
+   "ref": "0x0717",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0731",
+   "addr": "0x0731",
+   "ref": "0x073b",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0788",
+   "addr": "0x0788",
+   "ref": "0x078c",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0794",
+   "addr": "0x0794",
+   "ref": "0x07b8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（よし！　今日は予定を変更して、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:07c0",
+   "addr": "0x07c0",
+   "ref": "0x07dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　杏子と初詣に行くぞ！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:07f6",
+   "addr": "0x07f6",
+   "ref": "0x07fb",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:082c",
+   "addr": "0x082c",
+   "ref": "0x0834",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:085d",
+   "addr": "0x085d",
+   "ref": "0x0865",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kaif",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:08e7",
+   "addr": "0x08e7",
+   "ref": "0x08ef",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:08f7",
+   "addr": "0x08f7",
+   "ref": "0x0904",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04475",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:090c",
+   "addr": "0x090c",
+   "ref": "0x0922",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "じゃじゃーんっ！　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:092a",
+   "addr": "0x092a",
+   "ref": "0x0944",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "明けましておめでとっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:094c",
+   "addr": "0x094c",
+   "ref": "0x096e",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "今年もどーぞよろしく。へへっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0988",
+   "addr": "0x0988",
+   "ref": "0x098d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:09be",
+   "addr": "0x09be",
+   "ref": "0x09c6",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0a06",
+   "addr": "0x0a06",
+   "ref": "0x0a0e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0a16",
+   "addr": "0x0a16",
+   "ref": "0x0a23",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04476",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0a2b",
+   "addr": "0x0a2b",
+   "ref": "0x0a49",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "お兄ちゃんは両親のところに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0a51",
+   "addr": "0x0a51",
+   "ref": "0x0a63",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "戻ってるから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0a7f",
+   "addr": "0x0a7f",
+   "ref": "0x0a85",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0a90",
+   "addr": "0x0a90",
+   "ref": "0x0ab2",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "今年１番にあった人なんだよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0ad2",
+   "addr": "0x0ad2",
+   "ref": "0x0ad7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0b08",
+   "addr": "0x0b08",
+   "ref": "0x0b10",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0b18",
+   "addr": "0x0b18",
+   "ref": "0x0b25",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04491",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0b2d",
+   "addr": "0x0b2d",
+   "ref": "0x0b4d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "なんかそれって、うれしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0b55",
+   "addr": "0x0b55",
+   "ref": "0x0b75",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……さて、初詣に行こうかっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0b8f",
+   "addr": "0x0b8f",
+   "ref": "0x0b94",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0bf3",
+   "addr": "0x0bf3",
+   "ref": "0x0bfb",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0c24",
+   "addr": "0x0c24",
+   "ref": "0x0c2e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "n_year",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0c8d",
+   "addr": "0x0c8d",
+   "ref": "0x0c95",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0c9d",
+   "addr": "0x0c9d",
+   "ref": "0x0caa",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04477",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0cb2",
+   "addr": "0x0cb2",
+   "ref": "0x0cda",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "うひゃーっ！　やっぱり人が多いねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0ce2",
+   "addr": "0x0ce2",
+   "ref": "0x0d00",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "この人たちがみーんなお願い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0d08",
+   "addr": "0x0d08",
+   "ref": "0x0d2c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "するんだから、神様もたいへんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0d46",
+   "addr": "0x0d46",
+   "ref": "0x0d4b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0d93",
+   "addr": "0x0d93",
+   "ref": "0x0d97",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0dc1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……ああ、やっぱり晴れ着の人が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0dc9",
+   "addr": "0x0dc9",
+   "ref": "0x0ddd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "けっこういるね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0df7",
+   "addr": "0x0df7",
+   "ref": "0x0dfc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0e2d",
+   "addr": "0x0e2d",
+   "ref": "0x0e35",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0e8c",
+   "addr": "0x0e8c",
+   "ref": "0x0e94",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0e9c",
+   "addr": "0x0e9c",
+   "ref": "0x0ea9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04478",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0eb1",
+   "addr": "0x0eb1",
+   "ref": "0x0eb9",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0ed5",
+   "addr": "0x0ed5",
+   "ref": "0x0ee5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "、私が振り袖",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0ef0",
+   "addr": "0x0ef0",
+   "ref": "0x0f0e",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "来てくるの期待してた……？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0f2c",
+   "addr": "0x0f2c",
+   "ref": "0x0f31",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0f62",
+   "addr": "0x0f62",
+   "ref": "0x0f6a",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0faa",
+   "addr": "0x0faa",
+   "ref": "0x0fb2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0fba",
+   "addr": "0x0fba",
+   "ref": "0x0fc7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04479",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:0fcf",
+   "addr": "0x0fcf",
+   "ref": "0x0ff5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "いいのっ！　こーいうカッコのほうが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:0ffd",
+   "addr": "0x0ffd",
+   "ref": "0x1021",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私らしいし、コケたりしないもん。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:103b",
+   "addr": "0x103b",
+   "ref": "0x1040",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1071",
+   "addr": "0x1071",
+   "ref": "0x1079",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:10b9",
+   "addr": "0x10b9",
+   "ref": "0x10c1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:10c9",
+   "addr": "0x10c9",
+   "ref": "0x10d6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04480",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:10de",
+   "addr": "0x10de",
+   "ref": "0x10fa",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "子どもは風の子ってねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1102",
+   "addr": "0x1102",
+   "ref": "0x1124",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "なーんて、子どもじゃないけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:112c",
+   "addr": "0x112c",
+   "ref": "0x114c",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "へへっ。さ、お参りに行こっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1166",
+   "addr": "0x1166",
+   "ref": "0x116b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:11ca",
+   "addr": "0x11ca",
+   "ref": "0x11d4",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07057",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:11f3",
+   "addr": "0x11f3",
+   "ref": "0x11fd",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "n_year",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1217",
+   "addr": "0x1217",
+   "ref": "0x121f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:128d",
+   "addr": "0x128d",
+   "ref": "0x1295",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:129d",
+   "addr": "0x129d",
+   "ref": "0x12aa",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04481",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:12b2",
+   "addr": "0x12b2",
+   "ref": "0x12d2",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ねえねえ、何をお願いしたの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:12da",
+   "addr": "0x12da",
+   "ref": "0x12ea",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "教えてよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:131b",
+   "addr": "0x131b",
+   "ref": "0x1337",
+   "box": "select",
+   "speaker": "",
+   "jp": "仕事がうまくいくように！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:133f",
+   "addr": "0x133f",
+   "ref": "0x135b",
+   "box": "select",
+   "speaker": "",
+   "jp": "素敵な恋ができるように！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1363",
+   "addr": "0x1363",
+   "ref": "0x137d",
+   "box": "select",
+   "speaker": "",
+   "jp": "恋も仕事もバッチリって",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:13f1",
+   "addr": "0x13f1",
+   "ref": "0x13f5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:13fd",
+   "addr": "0x13fd",
+   "ref": "0x140b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "もちろん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1413",
+   "addr": "0x1413",
+   "ref": "0x142f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "仕事がうまくいくように！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1449",
+   "addr": "0x1449",
+   "ref": "0x144e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:14d0",
+   "addr": "0x14d0",
+   "ref": "0x14d8",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:152f",
+   "addr": "0x152f",
+   "ref": "0x1537",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:153f",
+   "addr": "0x153f",
+   "ref": "0x154c",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04482",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1554",
+   "addr": "0x1554",
+   "ref": "0x157a",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "そっかー、やっぱり仕事バリバリやる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1582",
+   "addr": "0x1582",
+   "ref": "0x15a8",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "男の人はいいねっ。大丈夫、キミなら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:15b0",
+   "addr": "0x15b0",
+   "ref": "0x15d4",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "お願いしなくても叶うんじゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:15ee",
+   "addr": "0x15ee",
+   "ref": "0x15f3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1640",
+   "addr": "0x1640",
+   "ref": "0x1644",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:164c",
+   "addr": "0x164c",
+   "ref": "0x1668",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "素敵な恋ができるように！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1682",
+   "addr": "0x1682",
+   "ref": "0x1687",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1709",
+   "addr": "0x1709",
+   "ref": "0x1711",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1768",
+   "addr": "0x1768",
+   "ref": "0x1770",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1778",
+   "addr": "0x1778",
+   "ref": "0x1785",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04483",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:178d",
+   "addr": "0x178d",
+   "ref": "0x17ad",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "アハハハッ……ごめんごめん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:17b5",
+   "addr": "0x17b5",
+   "ref": "0x17d5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "笑ったりして。でも、そういう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:17dd",
+   "addr": "0x17dd",
+   "ref": "0x17f7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "お願いもステキかなっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1811",
+   "addr": "0x1811",
+   "ref": "0x1816",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1863",
+   "addr": "0x1863",
+   "ref": "0x1867",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:186f",
+   "addr": "0x186f",
+   "ref": "0x187d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "恋も仕事も",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1885",
+   "addr": "0x1885",
+   "ref": "0x18a1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バッチリいくようにって。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:18bb",
+   "addr": "0x18bb",
+   "ref": "0x18c0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1993",
+   "addr": "0x1993",
+   "ref": "0x199b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:19f2",
+   "addr": "0x19f2",
+   "ref": "0x19fa",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1a02",
+   "addr": "0x1a02",
+   "ref": "0x1a0f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04484",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1a17",
+   "addr": "0x1a17",
+   "ref": "0x1a3b",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "うひゃーっ、ゼイタクなお願いっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1a43",
+   "addr": "0x1a43",
+   "ref": "0x1a5f",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "おさい銭いくら入れたの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1a67",
+   "addr": "0x1a67",
+   "ref": "0x1a8b",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……それで叶うかなぁ？　へへっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1aa5",
+   "addr": "0x1aa5",
+   "ref": "0x1aaa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1b83",
+   "addr": "0x1b83",
+   "ref": "0x1b87",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1b8f",
+   "addr": "0x1b8f",
+   "ref": "0x1bb1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "杏子は、どんなお願いをしたの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1bcb",
+   "addr": "0x1bcb",
+   "ref": "0x1bd0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1c01",
+   "addr": "0x1c01",
+   "ref": "0x1c09",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1c60",
+   "addr": "0x1c60",
+   "ref": "0x1c68",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1c70",
+   "addr": "0x1c70",
+   "ref": "0x1c7d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04485",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1c85",
+   "addr": "0x1c85",
+   "ref": "0x1cad",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "えーっ、言わなくちゃダメ？　あのね、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1cb5",
+   "addr": "0x1cb5",
+   "ref": "0x1cd5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……私たち２人、幸せな１年が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1cdd",
+   "addr": "0x1cdd",
+   "ref": "0x1cfb",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "過ごせますようにって……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1d15",
+   "addr": "0x1d15",
+   "ref": "0x1d1a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1d4b",
+   "addr": "0x1d4b",
+   "ref": "0x1d53",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1d5b",
+   "addr": "0x1d5b",
+   "ref": "0x1d68",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04492",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1d70",
+   "addr": "0x1d70",
+   "ref": "0x1d8e",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "うひゃーっ、恥ずかしいっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1d96",
+   "addr": "0x1d96",
+   "ref": "0x1db8",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "でも……ほんとの気持ちだよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1dd2",
+   "addr": "0x1dd2",
+   "ref": "0x1dd7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1e08",
+   "addr": "0x1e08",
+   "ref": "0x1e10",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1e50",
+   "addr": "0x1e50",
+   "ref": "0x1e58",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1e60",
+   "addr": "0x1e60",
+   "ref": "0x1e6d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04486",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1e75",
+   "addr": "0x1e75",
+   "ref": "0x1e99",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "ねえねえ、そろそろお腹すかない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1ea1",
+   "addr": "0x1ea1",
+   "ref": "0x1ec5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "お参りもすんだし、ご飯食べよっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1edf",
+   "addr": "0x1edf",
+   "ref": "0x1ee4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1f2c",
+   "addr": "0x1f2c",
+   "ref": "0x1f34",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1f65",
+   "addr": "0x1f65",
+   "ref": "0x1f6d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:1fdb",
+   "addr": "0x1fdb",
+   "ref": "0x1fe3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:1feb",
+   "addr": "0x1feb",
+   "ref": "0x1ff8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04487",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2000",
+   "addr": "0x2000",
+   "ref": "0x2022",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "お正月特別メニューだったねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:202a",
+   "addr": "0x202a",
+   "ref": "0x204e",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "さすがにおいしいや。元旦が楽しく",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2056",
+   "addr": "0x2056",
+   "ref": "0x207a",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "過ごせて、今年はいい年かもねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2094",
+   "addr": "0x2094",
+   "ref": "0x2099",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:20ca",
+   "addr": "0x20ca",
+   "ref": "0x20d2",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:211a",
+   "addr": "0x211a",
+   "ref": "0x2122",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ak_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2162",
+   "addr": "0x2162",
+   "ref": "0x216a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2172",
+   "addr": "0x2172",
+   "ref": "0x217f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04488",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2187",
+   "addr": "0x2187",
+   "ref": "0x21a5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "さーて、そろそろ帰ろうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:21ad",
+   "addr": "0x21ad",
+   "ref": "0x21cf",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……今年もお互い仲良くやれると",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:21d7",
+   "addr": "0x21d7",
+   "ref": "0x21f7",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "いいねっ。じゃ、おやすみっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2211",
+   "addr": "0x2211",
+   "ref": "0x2216",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2275",
+   "addr": "0x2275",
+   "ref": "0x227d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:22e1",
+   "addr": "0x22e1",
+   "ref": "0x22e5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:22ed",
+   "addr": "0x22ed",
+   "ref": "0x2305",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごめん、今日はもう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:230d",
+   "addr": "0x230d",
+   "ref": "0x2325",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "予定があるから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:233f",
+   "addr": "0x233f",
+   "ref": "0x2344",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2449",
+   "addr": "0x2449",
+   "ref": "0x2451",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2459",
+   "addr": "0x2459",
+   "ref": "0x2466",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04474",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:246e",
+   "addr": "0x246e",
+   "ref": "0x2492",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "「えーっ、そっかあ……。うーん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:249a",
+   "addr": "0x249a",
+   "ref": "0x24bc",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　しょーがないからお兄ちゃんと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:24c4",
+   "addr": "0x24c4",
+   "ref": "0x24e4",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "　行くね。じゃっ、またっ！」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:24fe",
+   "addr": "0x24fe",
+   "ref": "0x2503",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:251d",
+   "addr": "0x251d",
+   "ref": "0x2527",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2574",
+   "addr": "0x2574",
+   "ref": "0x2578",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2580",
+   "addr": "0x2580",
+   "ref": "0x25a8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……他の人から誘いはなさそうだし、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:25b0",
+   "addr": "0x25b0",
+   "ref": "0x25ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　杏子と一緒に初詣に行けば",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:25d6",
+   "addr": "0x25d6",
+   "ref": "0x25fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よかったかな？　まあ、いいや）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2614",
+   "addr": "0x2614",
+   "ref": "0x2619",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:264a",
+   "addr": "0x264a",
+   "ref": "0x264e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_HSB1:2656",
+   "addr": "0x2656",
+   "ref": "0x267c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（さて、今日は予定通りにすごすか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_HSB1:2696",
+   "addr": "0x2696",
+   "ref": "0x269b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

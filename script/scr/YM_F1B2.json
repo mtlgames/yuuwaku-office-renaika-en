@@ -1,0 +1,2115 @@
+{
+ "file": "YM_F1B2._SP",
+ "entries": [
+  {
+   "id": "YM_F1B2:0000",
+   "addr": "0x0000",
+   "ref": "0x0009",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0051",
+   "addr": "0x0051",
+   "ref": "0x0059",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:00c4",
+   "addr": "0x00c4",
+   "ref": "0x00c8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:00d0",
+   "addr": "0x00d0",
+   "ref": "0x00f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日で旅行も３日目だな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:00fa",
+   "addr": "0x00fa",
+   "ref": "0x0118",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　志津香さんは、先に食事に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0120",
+   "addr": "0x0120",
+   "ref": "0x0138",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　行ってるのかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0152",
+   "addr": "0x0152",
+   "ref": "0x0157",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0188",
+   "addr": "0x0188",
+   "ref": "0x0190",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:01b9",
+   "addr": "0x01b9",
+   "ref": "0x01c1",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0220",
+   "addr": "0x0220",
+   "ref": "0x0228",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0230",
+   "addr": "0x0230",
+   "ref": "0x023d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10518",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0245",
+   "addr": "0x0245",
+   "ref": "0x0253",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "おはよう、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:026f",
+   "addr": "0x026f",
+   "ref": "0x0279",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0284",
+   "addr": "0x0284",
+   "ref": "0x02a2",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どう、良く眠れたでしょう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:02c0",
+   "addr": "0x02c0",
+   "ref": "0x02c5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:02f6",
+   "addr": "0x02f6",
+   "ref": "0x02fe",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:033e",
+   "addr": "0x033e",
+   "ref": "0x0346",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:034e",
+   "addr": "0x034e",
+   "ref": "0x035b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10519",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0363",
+   "addr": "0x0363",
+   "ref": "0x0387",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "だって、文句を言ってたわりには、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:038f",
+   "addr": "0x038f",
+   "ref": "0x03b3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "布団に入ったら、とたんにいびきを",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:03bb",
+   "addr": "0x03bb",
+   "ref": "0x03d9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "かいてたじゃない。ふふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:03f3",
+   "addr": "0x03f3",
+   "ref": "0x03f8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0429",
+   "addr": "0x0429",
+   "ref": "0x0431",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0471",
+   "addr": "0x0471",
+   "ref": "0x0479",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0481",
+   "addr": "0x0481",
+   "ref": "0x048e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10520",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0496",
+   "addr": "0x0496",
+   "ref": "0x04ba",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "さっ、約束通り、今日は遊ぶわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:04c2",
+   "addr": "0x04c2",
+   "ref": "0x04e6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それで、今日の予定はどうするの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:04ee",
+   "addr": "0x04ee",
+   "ref": "0x0506",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "何か考えてるかしら？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0537",
+   "addr": "0x0537",
+   "ref": "0x0551",
+   "box": "select",
+   "speaker": "",
+   "jp": "今日はどうしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0559",
+   "addr": "0x0559",
+   "ref": "0x056f",
+   "box": "select",
+   "speaker": "",
+   "jp": "絶対に温泉に行く！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:05e3",
+   "addr": "0x05e3",
+   "ref": "0x05e7",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:05ef",
+   "addr": "0x05ef",
+   "ref": "0x0609",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はどうしようかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0623",
+   "addr": "0x0623",
+   "ref": "0x0628",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:06aa",
+   "addr": "0x06aa",
+   "ref": "0x06b2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0709",
+   "addr": "0x0709",
+   "ref": "0x0711",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0719",
+   "addr": "0x0719",
+   "ref": "0x0726",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10577",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:072e",
+   "addr": "0x072e",
+   "ref": "0x073e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そうね……、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0746",
+   "addr": "0x0746",
+   "ref": "0x0764",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "昨日見られなかった美術館に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:076c",
+   "addr": "0x076c",
+   "ref": "0x077e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "行きましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0798",
+   "addr": "0x0798",
+   "ref": "0x079d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:07e5",
+   "addr": "0x07e5",
+   "ref": "0x07ed",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0816",
+   "addr": "0x0816",
+   "ref": "0x081e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "bij3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0889",
+   "addr": "0x0889",
+   "ref": "0x0891",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0899",
+   "addr": "0x0899",
+   "ref": "0x08a6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10578",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:08ae",
+   "addr": "0x08ae",
+   "ref": "0x08ca",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "やっぱり来てよかったわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:08d2",
+   "addr": "0x08d2",
+   "ref": "0x08f8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "こんなにいい作品ばかりなんだもの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0912",
+   "addr": "0x0912",
+   "ref": "0x0917",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0948",
+   "addr": "0x0948",
+   "ref": "0x0950",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0990",
+   "addr": "0x0990",
+   "ref": "0x0998",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:09a0",
+   "addr": "0x09a0",
+   "ref": "0x09ad",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10579",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:09c8",
+   "addr": "0x09c8",
+   "ref": "0x09e4",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンは興味ないみたいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:09ef",
+   "addr": "0x09ef",
+   "ref": "0x0a15",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "でも、たまにはこういう所も見ないと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0a1d",
+   "addr": "0x0a1d",
+   "ref": "0x0a41",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ね。せっかく旅行に来たんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0a61",
+   "addr": "0x0a61",
+   "ref": "0x0a66",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0a97",
+   "addr": "0x0a97",
+   "ref": "0x0a9f",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0adf",
+   "addr": "0x0adf",
+   "ref": "0x0ae7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0aef",
+   "addr": "0x0aef",
+   "ref": "0x0afc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10580",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0b04",
+   "addr": "0x0b04",
+   "ref": "0x0b2c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "でも、旅行も明日で終わりね……。ねえ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0b34",
+   "addr": "0x0b34",
+   "ref": "0x0b5a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ちょっと早いけど、そろそろホテルに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0b62",
+   "addr": "0x0b62",
+   "ref": "0x0b84",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "戻らない？　部屋で２人っきりで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0b8c",
+   "addr": "0x0b8c",
+   "ref": "0x0ba6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ゆっくりしたいわ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0bc0",
+   "addr": "0x0bc0",
+   "ref": "0x0bc5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0c29",
+   "addr": "0x0c29",
+   "ref": "0x0c2d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0c35",
+   "addr": "0x0c35",
+   "ref": "0x0c5b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なんてったって、絶対に温泉に行く！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0c75",
+   "addr": "0x0c75",
+   "ref": "0x0c7a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0d13",
+   "addr": "0x0d13",
+   "ref": "0x0d1b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0d23",
+   "addr": "0x0d23",
+   "ref": "0x0d30",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10565",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0d38",
+   "addr": "0x0d38",
+   "ref": "0x0d50",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "何、張り切ってるの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0d58",
+   "addr": "0x0d58",
+   "ref": "0x0d7c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "行っておきますけどお、この辺りの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0d84",
+   "addr": "0x0d84",
+   "ref": "0x0da6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "温泉は混浴じゃありませんから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0dc0",
+   "addr": "0x0dc0",
+   "ref": "0x0dc5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0df6",
+   "addr": "0x0df6",
+   "ref": "0x0dfe",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0e06",
+   "addr": "0x0e06",
+   "ref": "0x0e13",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10566",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0e1b",
+   "addr": "0x0e1b",
+   "ref": "0x0e3b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "期待しても無駄ですからねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0e55",
+   "addr": "0x0e55",
+   "ref": "0x0e5a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0e8b",
+   "addr": "0x0e8b",
+   "ref": "0x0e93",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0ed3",
+   "addr": "0x0ed3",
+   "ref": "0x0edb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0ee3",
+   "addr": "0x0ee3",
+   "ref": "0x0ef0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10567",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:0ef8",
+   "addr": "0x0ef8",
+   "ref": "0x0f10",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "本当に残念……。私、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0f2c",
+   "addr": "0x0f2c",
+   "ref": "0x0f36",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0f41",
+   "addr": "0x0f41",
+   "ref": "0x0f65",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "なら、混浴でもよかったんだけど。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0f6d",
+   "addr": "0x0f6d",
+   "ref": "0x0f8f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "残念ね、なーんて。ウフフフッ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:0faf",
+   "addr": "0x0faf",
+   "ref": "0x0fb4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1013",
+   "addr": "0x1013",
+   "ref": "0x101b",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "rfu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:106f",
+   "addr": "0x106f",
+   "ref": "0x1079",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07053",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:10af",
+   "addr": "0x10af",
+   "ref": "0x10b3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:10bb",
+   "addr": "0x10bb",
+   "ref": "0x10e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……いい気分だな。これで混浴だった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:10eb",
+   "addr": "0x10eb",
+   "ref": "0x1111",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　らよかったのに。……うーん、なん",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1119",
+   "addr": "0x1119",
+   "ref": "0x113f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　だか眠くなってきちゃったな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1159",
+   "addr": "0x1159",
+   "ref": "0x115e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:118f",
+   "addr": "0x118f",
+   "ref": "0x1197",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:11df",
+   "addr": "0x11df",
+   "ref": "0x11e3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:11eb",
+   "addr": "0x11eb",
+   "ref": "0x1211",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……あれ？　オレ、温泉に入ってた",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1219",
+   "addr": "0x1219",
+   "ref": "0x123f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　はずなのにな……。どうしてここに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1247",
+   "addr": "0x1247",
+   "ref": "0x125d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　いるんだろう？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1277",
+   "addr": "0x1277",
+   "ref": "0x127c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1296",
+   "addr": "0x1296",
+   "ref": "0x129e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:12f5",
+   "addr": "0x12f5",
+   "ref": "0x12fd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1305",
+   "addr": "0x1305",
+   "ref": "0x1312",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10568",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:131a",
+   "addr": "0x131a",
+   "ref": "0x1324",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あら、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1340",
+   "addr": "0x1340",
+   "ref": "0x134a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1355",
+   "addr": "0x1355",
+   "ref": "0x136d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どう、疲れは取れた？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:138b",
+   "addr": "0x138b",
+   "ref": "0x1390",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:13c1",
+   "addr": "0x13c1",
+   "ref": "0x13c9",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1409",
+   "addr": "0x1409",
+   "ref": "0x1411",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1419",
+   "addr": "0x1419",
+   "ref": "0x1426",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10569",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:142e",
+   "addr": "0x142e",
+   "ref": "0x144c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "だって、湯船につかりながら",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1454",
+   "addr": "0x1454",
+   "ref": "0x1470",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "船をこいでいるんだもの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1478",
+   "addr": "0x1478",
+   "ref": "0x149e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "よっぽど疲れが溜まってたのね……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:14b8",
+   "addr": "0x14b8",
+   "ref": "0x14bd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:14ee",
+   "addr": "0x14ee",
+   "ref": "0x14f6",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1536",
+   "addr": "0x1536",
+   "ref": "0x153e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1546",
+   "addr": "0x1546",
+   "ref": "0x1553",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10570",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:155b",
+   "addr": "0x155b",
+   "ref": "0x1577",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そのまま沈んじゃいそうで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:157f",
+   "addr": "0x157f",
+   "ref": "0x15a3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ヒヤヒヤしたわ。湯船から引っ張り",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:15ab",
+   "addr": "0x15ab",
+   "ref": "0x15cd",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あげるのは大変だったんだから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:15e7",
+   "addr": "0x15e7",
+   "ref": "0x15ec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1634",
+   "addr": "0x1634",
+   "ref": "0x1638",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1640",
+   "addr": "0x1640",
+   "ref": "0x1668",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あ、志津香さんがオレを部屋まで運んで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1670",
+   "addr": "0x1670",
+   "ref": "0x1698",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "くれたんですか。すみません。……って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:16a0",
+   "addr": "0x16a0",
+   "ref": "0x16ba",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ことは……見ましたね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:16d4",
+   "addr": "0x16d4",
+   "ref": "0x16d9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:170a",
+   "addr": "0x170a",
+   "ref": "0x1712",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1769",
+   "addr": "0x1769",
+   "ref": "0x1771",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1779",
+   "addr": "0x1779",
+   "ref": "0x1786",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10571",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:178e",
+   "addr": "0x178e",
+   "ref": "0x17ae",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ばっ、な、何言ってるのよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:17b6",
+   "addr": "0x17b6",
+   "ref": "0x17d6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "み、見てないわよ！　ちゃんと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:17de",
+   "addr": "0x17de",
+   "ref": "0x1802",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "そこは……視線から外してたわよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:181c",
+   "addr": "0x181c",
+   "ref": "0x1821",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1869",
+   "addr": "0x1869",
+   "ref": "0x186d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1875",
+   "addr": "0x1875",
+   "ref": "0x1887",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……そこって？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:18a1",
+   "addr": "0x18a1",
+   "ref": "0x18a6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:18d7",
+   "addr": "0x18d7",
+   "ref": "0x18df",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1936",
+   "addr": "0x1936",
+   "ref": "0x193e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1946",
+   "addr": "0x1946",
+   "ref": "0x1953",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10572",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:195b",
+   "addr": "0x195b",
+   "ref": "0x1971",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "も、もういいわっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1979",
+   "addr": "0x1979",
+   "ref": "0x198d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "い、いいでしょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1995",
+   "addr": "0x1995",
+   "ref": "0x19a5",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……ふーっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:19bf",
+   "addr": "0x19bf",
+   "ref": "0x19c4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:19f5",
+   "addr": "0x19f5",
+   "ref": "0x19fd",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1a3d",
+   "addr": "0x1a3d",
+   "ref": "0x1a45",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1a4d",
+   "addr": "0x1a4d",
+   "ref": "0x1a5a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10573",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1a62",
+   "addr": "0x1a62",
+   "ref": "0x1a88",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……ごめんなさい、混浴だって知って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1a90",
+   "addr": "0x1a90",
+   "ref": "0x1ab8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "いたけど、あなたが気が付かないうちに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1ac0",
+   "addr": "0x1ac0",
+   "ref": "0x1ad8",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "もう入っちゃったの。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1af2",
+   "addr": "0x1af2",
+   "ref": "0x1af7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1b3f",
+   "addr": "0x1b3f",
+   "ref": "0x1b43",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1b4b",
+   "addr": "0x1b4b",
+   "ref": "0x1b6f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃ、さっきこの辺りの温泉は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1b77",
+   "addr": "0x1b77",
+   "ref": "0x1b9d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "混浴じゃないって言ってたのは……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1ba5",
+   "addr": "0x1ba5",
+   "ref": "0x1bc1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オレをだましたんですね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1bdb",
+   "addr": "0x1bdb",
+   "ref": "0x1be0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1c11",
+   "addr": "0x1c11",
+   "ref": "0x1c19",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1c70",
+   "addr": "0x1c70",
+   "ref": "0x1c78",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1c80",
+   "addr": "0x1c80",
+   "ref": "0x1c8d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10574",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1c95",
+   "addr": "0x1c95",
+   "ref": "0x1cb3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あはは、そんな顔しないで。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1cbb",
+   "addr": "0x1cbb",
+   "ref": "0x1ccf",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "あなたもゆっくり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1cd7",
+   "addr": "0x1cd7",
+   "ref": "0x1cf9",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "温泉に入れてよかったでしょう？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1d13",
+   "addr": "0x1d13",
+   "ref": "0x1d18",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1d49",
+   "addr": "0x1d49",
+   "ref": "0x1d51",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1d59",
+   "addr": "0x1d59",
+   "ref": "0x1d66",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10575",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1d6e",
+   "addr": "0x1d6e",
+   "ref": "0x1d8a",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "さっ、ちゃんと着替えて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1d92",
+   "addr": "0x1d92",
+   "ref": "0x1db6",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "冷たい飲み物でも用意しておくわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1dd0",
+   "addr": "0x1dd0",
+   "ref": "0x1dd5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1e06",
+   "addr": "0x1e06",
+   "ref": "0x1e0e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1e4e",
+   "addr": "0x1e4e",
+   "ref": "0x1e56",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1e5e",
+   "addr": "0x1e5e",
+   "ref": "0x1e6b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10576",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1e73",
+   "addr": "0x1e73",
+   "ref": "0x1e91",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "それから、だましたお詫びに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1e99",
+   "addr": "0x1e99",
+   "ref": "0x1eb7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "マッサージしてあげるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1ebf",
+   "addr": "0x1ebf",
+   "ref": "0x1ed7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "私、結構上手なのよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:1ef1",
+   "addr": "0x1ef1",
+   "ref": "0x1ef6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1f65",
+   "addr": "0x1f65",
+   "ref": "0x1f6d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:1f96",
+   "addr": "0x1f96",
+   "ref": "0x1f9e",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2009",
+   "addr": "0x2009",
+   "ref": "0x2011",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2019",
+   "addr": "0x2019",
+   "ref": "0x2026",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10557",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:202e",
+   "addr": "0x202e",
+   "ref": "0x2048",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "今日も楽しかったわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2050",
+   "addr": "0x2050",
+   "ref": "0x2066",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "いつも、こんな風に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:206e",
+   "addr": "0x206e",
+   "ref": "0x2088",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "一緒にいられると……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:20a2",
+   "addr": "0x20a2",
+   "ref": "0x20a7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:20d8",
+   "addr": "0x20d8",
+   "ref": "0x20e0",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2120",
+   "addr": "0x2120",
+   "ref": "0x2128",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2130",
+   "addr": "0x2130",
+   "ref": "0x213d",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10558",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2145",
+   "addr": "0x2145",
+   "ref": "0x2161",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "ううん。何でもない……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2169",
+   "addr": "0x2169",
+   "ref": "0x218d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "何だか、ダメね。あなたといると、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2195",
+   "addr": "0x2195",
+   "ref": "0x21af",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "私が私じゃないみたい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:21c9",
+   "addr": "0x21c9",
+   "ref": "0x21ce",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:21ff",
+   "addr": "0x21ff",
+   "ref": "0x2207",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ys_8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2247",
+   "addr": "0x2247",
+   "ref": "0x224f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2257",
+   "addr": "0x2257",
+   "ref": "0x2264",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10559",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:226c",
+   "addr": "0x226c",
+   "ref": "0x2286",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "私の中であなたの存在が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:228e",
+   "addr": "0x228e",
+   "ref": "0x22b2",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "どんどん大きくなっていくの……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:22cc",
+   "addr": "0x22cc",
+   "ref": "0x22d1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2302",
+   "addr": "0x2302",
+   "ref": "0x230a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2312",
+   "addr": "0x2312",
+   "ref": "0x231f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10560",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2327",
+   "addr": "0x2327",
+   "ref": "0x2341",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "こんな事じゃ、あなたと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2349",
+   "addr": "0x2349",
+   "ref": "0x236f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "対等に付き合っていけないわね……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2389",
+   "addr": "0x2389",
+   "ref": "0x238e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:23d6",
+   "addr": "0x23d6",
+   "ref": "0x23df",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "white",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2427",
+   "addr": "0x2427",
+   "ref": "0x242f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2437",
+   "addr": "0x2437",
+   "ref": "0x2444",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10561",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:244c",
+   "addr": "0x244c",
+   "ref": "0x2472",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……でも、今だけは……、今だけは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:247a",
+   "addr": "0x247a",
+   "ref": "0x24a0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "自分の気持ちに素直になりたい……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:24ba",
+   "addr": "0x24ba",
+   "ref": "0x24bf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2507",
+   "addr": "0x2507",
+   "ref": "0x250f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2517",
+   "addr": "0x2517",
+   "ref": "0x2524",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10918",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:252c",
+   "addr": "0x252c",
+   "ref": "0x253e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "……っん……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:2558",
+   "addr": "0x2558",
+   "ref": "0x255d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:258e",
+   "addr": "0x258e",
+   "ref": "0x2596",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:259e",
+   "addr": "0x259e",
+   "ref": "0x25ab",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10139",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:25b3",
+   "addr": "0x25b3",
+   "ref": "0x25c1",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "…………。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_F1B2:25db",
+   "addr": "0x25db",
+   "ref": "0x25e0",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_F1B2:2628",
+   "addr": "0x2628",
+   "ref": "0x2631",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

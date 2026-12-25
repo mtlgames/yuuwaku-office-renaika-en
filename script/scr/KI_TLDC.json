@@ -1,0 +1,325 @@
+{
+ "file": "KI_TLDC._SP",
+ "entries": [
+  {
+   "id": "KI_TLDC:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0023",
+   "addr": "0x0023",
+   "ref": "0x0049",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よかったら、明日一緒にでかけない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0063",
+   "addr": "0x0063",
+   "ref": "0x0068",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:00e8",
+   "addr": "0x00e8",
+   "ref": "0x00f0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:00f8",
+   "addr": "0x00f8",
+   "ref": "0x0105",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02849",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:010d",
+   "addr": "0x010d",
+   "ref": "0x0131",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "「明日ですか？　……ええ、大丈夫",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0139",
+   "addr": "0x0139",
+   "ref": "0x0161",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　です。特に予定も入っていないので。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0169",
+   "addr": "0x0169",
+   "ref": "0x018d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　ところで、どこへ行きますか？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:01a7",
+   "addr": "0x01a7",
+   "ref": "0x01b1",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_dp",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:01ee",
+   "addr": "0x01ee",
+   "ref": "0x01f6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:01fe",
+   "addr": "0x01fe",
+   "ref": "0x020b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02850",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0213",
+   "addr": "0x0213",
+   "ref": "0x0235",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "「わかりました。遅れないように",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:023d",
+   "addr": "0x023d",
+   "ref": "0x0265",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　行きますね。じゃあ、今夜はこれで。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:026d",
+   "addr": "0x026d",
+   "ref": "0x0287",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　……おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:02a1",
+   "addr": "0x02a1",
+   "ref": "0x02a6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:02c0",
+   "addr": "0x02c0",
+   "ref": "0x02ca",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0317",
+   "addr": "0x0317",
+   "ref": "0x031b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0323",
+   "addr": "0x0323",
+   "ref": "0x0343",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（やった！　明日は霧島さんと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:034b",
+   "addr": "0x034b",
+   "ref": "0x035d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　デートだ！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0377",
+   "addr": "0x0377",
+   "ref": "0x037c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:03dc",
+   "addr": "0x03dc",
+   "ref": "0x03e4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "霧島",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:03ec",
+   "addr": "0x03ec",
+   "ref": "0x03f9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V02851",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0401",
+   "addr": "0x0401",
+   "ref": "0x0425",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "「ごめんなさい、明日はもう予定が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:042d",
+   "addr": "0x042d",
+   "ref": "0x0453",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　入っているんです。また今度誘って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:045b",
+   "addr": "0x045b",
+   "ref": "0x047d",
+   "box": "dialogue",
+   "speaker": "霧島",
+   "jp": "　くださいね。おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0497",
+   "addr": "0x0497",
+   "ref": "0x049c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:04b6",
+   "addr": "0x04b6",
+   "ref": "0x04c0",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:050d",
+   "addr": "0x050d",
+   "ref": "0x0511",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KI_TLDC:0519",
+   "addr": "0x0519",
+   "ref": "0x053d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……デートをＯＫしてもらうのは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0545",
+   "addr": "0x0545",
+   "ref": "0x0569",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　一緒に晩メシ食べて帰れるくらい",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:0571",
+   "addr": "0x0571",
+   "ref": "0x0595",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　親しくなくちゃだめなのかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KI_TLDC:05af",
+   "addr": "0x05af",
+   "ref": "0x05b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "file": "YA_K1E1._SP",
+ "entries": [
+  {
+   "id": "YA_K1E1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syab",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0103",
+   "addr": "0x0103",
+   "ref": "0x0107",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:010f",
+   "addr": "0x010f",
+   "ref": "0x012f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（矢作さんが帰ろうとしている",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0137",
+   "addr": "0x0137",
+   "ref": "0x0153",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　みたいだけど、なんだか",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:015b",
+   "addr": "0x015b",
+   "ref": "0x0171",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　怒ってるな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:01a2",
+   "addr": "0x01a2",
+   "ref": "0x01b4",
+   "box": "select",
+   "speaker": "",
+   "jp": "一緒に帰ろうよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:01bc",
+   "addr": "0x01bc",
+   "ref": "0x01d8",
+   "box": "select",
+   "speaker": "",
+   "jp": "（無視して行っちゃおう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0235",
+   "addr": "0x0235",
+   "ref": "0x0239",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0241",
+   "addr": "0x0241",
+   "ref": "0x0263",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "話があるから、一緒に帰ろうよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:027d",
+   "addr": "0x027d",
+   "ref": "0x0282",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:02fe",
+   "addr": "0x02fe",
+   "ref": "0x0306",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0365",
+   "addr": "0x0365",
+   "ref": "0x036d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0375",
+   "addr": "0x0375",
+   "ref": "0x0382",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00534",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:038a",
+   "addr": "0x038a",
+   "ref": "0x03a2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それで、話ってなに？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:03d3",
+   "addr": "0x03d3",
+   "ref": "0x03ed",
+   "box": "select",
+   "speaker": "",
+   "jp": "矢作さんを傷つけてたね",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:03f5",
+   "addr": "0x03f5",
+   "ref": "0x0411",
+   "box": "select",
+   "speaker": "",
+   "jp": "（話すことはなかったな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0485",
+   "addr": "0x0485",
+   "ref": "0x0489",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0491",
+   "addr": "0x0491",
+   "ref": "0x04b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "矢作さんの心を傷つけてたようだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:04bf",
+   "addr": "0x04bf",
+   "ref": "0x04cd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ごめんっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:04e7",
+   "addr": "0x04e7",
+   "ref": "0x04ec",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:063c",
+   "addr": "0x063c",
+   "ref": "0x0644",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:064c",
+   "addr": "0x064c",
+   "ref": "0x0659",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00535",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0661",
+   "addr": "0x0661",
+   "ref": "0x0685",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……悪いことをしてたって、自覚は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:068d",
+   "addr": "0x068d",
+   "ref": "0x06b5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あるんだね。謝るなら、その前にもっと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:06bd",
+   "addr": "0x06bd",
+   "ref": "0x06dd",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "気をつけて行動してほしいな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:06f7",
+   "addr": "0x06f7",
+   "ref": "0x06fc",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0716",
+   "addr": "0x0716",
+   "ref": "0x071e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0726",
+   "addr": "0x0726",
+   "ref": "0x0733",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00536",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:073b",
+   "addr": "0x073b",
+   "ref": "0x0761",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少し、ひとりで考えたいから、今日は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0769",
+   "addr": "0x0769",
+   "ref": "0x078b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "この辺で。それじゃあ、お先に。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:07a5",
+   "addr": "0x07a5",
+   "ref": "0x07aa",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0809",
+   "addr": "0x0809",
+   "ref": "0x080d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0815",
+   "addr": "0x0815",
+   "ref": "0x0835",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……矢作さんの機嫌、少しは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:083d",
+   "addr": "0x083d",
+   "ref": "0x0855",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よくなったのかな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:086f",
+   "addr": "0x086f",
+   "ref": "0x0874",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:08c1",
+   "addr": "0x08c1",
+   "ref": "0x08c5",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:08cd",
+   "addr": "0x08cd",
+   "ref": "0x08e9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（別に、なにも話すことは",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:08f1",
+   "addr": "0x08f1",
+   "ref": "0x0907",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　なかったな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0921",
+   "addr": "0x0921",
+   "ref": "0x0926",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0a2b",
+   "addr": "0x0a2b",
+   "ref": "0x0a33",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0a3b",
+   "addr": "0x0a3b",
+   "ref": "0x0a48",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00537",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0a50",
+   "addr": "0x0a50",
+   "ref": "0x0a72",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふーん。それじゃあ、お先に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0a7a",
+   "addr": "0x0a7a",
+   "ref": "0x0a8c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "失礼するよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0aa6",
+   "addr": "0x0aa6",
+   "ref": "0x0aab",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0b0a",
+   "addr": "0x0b0a",
+   "ref": "0x0b0e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0b16",
+   "addr": "0x0b16",
+   "ref": "0x0b20",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0b3a",
+   "addr": "0x0b3a",
+   "ref": "0x0b3f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0ba9",
+   "addr": "0x0ba9",
+   "ref": "0x0bad",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0bb5",
+   "addr": "0x0bb5",
+   "ref": "0x0bd5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……無視して行っちゃおう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0bef",
+   "addr": "0x0bef",
+   "ref": "0x0bf4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0cf9",
+   "addr": "0x0cf9",
+   "ref": "0x0d01",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0d09",
+   "addr": "0x0d09",
+   "ref": "0x0d16",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00540",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0d1e",
+   "addr": "0x0d1e",
+   "ref": "0x0d2e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……ふんっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0d48",
+   "addr": "0x0d48",
+   "ref": "0x0d4d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0dac",
+   "addr": "0x0dac",
+   "ref": "0x0db0",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_K1E1:0db8",
+   "addr": "0x0db8",
+   "ref": "0x0dc2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_K1E1:0ddc",
+   "addr": "0x0ddc",
+   "ref": "0x0de1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

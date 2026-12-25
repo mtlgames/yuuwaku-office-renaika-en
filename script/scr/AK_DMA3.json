@@ -1,0 +1,445 @@
+{
+ "file": "AK_DMA3._SP",
+ "entries": [
+  {
+   "id": "AK_DMA3:010e",
+   "addr": "0x010e",
+   "ref": "0x0116",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:01b5",
+   "addr": "0x01b5",
+   "ref": "0x01b9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:01c1",
+   "addr": "0x01c1",
+   "ref": "0x01e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やあ、杏子。もう来てたんだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:01eb",
+   "addr": "0x01eb",
+   "ref": "0x0203",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん、早いなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:021d",
+   "addr": "0x021d",
+   "ref": "0x0222",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:02b5",
+   "addr": "0x02b5",
+   "ref": "0x02bd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:02c5",
+   "addr": "0x02c5",
+   "ref": "0x02d2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04380",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:02da",
+   "addr": "0x02da",
+   "ref": "0x02ea",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "早くはやく！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0305",
+   "addr": "0x0305",
+   "ref": "0x031d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "、誕生日おめでとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0328",
+   "addr": "0x0328",
+   "ref": "0x0348",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "はい、これ、プレゼントだよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0368",
+   "addr": "0x0368",
+   "ref": "0x036d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:03d2",
+   "addr": "0x03d2",
+   "ref": "0x03da",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:03e2",
+   "addr": "0x03e2",
+   "ref": "0x03ef",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04400",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:03f7",
+   "addr": "0x03f7",
+   "ref": "0x0417",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "よろこぶ顔が早く見たいから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:041f",
+   "addr": "0x041f",
+   "ref": "0x0447",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "デートの前だけど、先に渡しておくね！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0461",
+   "addr": "0x0461",
+   "ref": "0x0466",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:04ae",
+   "addr": "0x04ae",
+   "ref": "0x04b2",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:04ba",
+   "addr": "0x04ba",
+   "ref": "0x04ca",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ありがとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:04d2",
+   "addr": "0x04d2",
+   "ref": "0x04fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "杏子からプレゼントをもらえるなんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0502",
+   "addr": "0x0502",
+   "ref": "0x0518",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "すごくうれしいな！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0532",
+   "addr": "0x0532",
+   "ref": "0x0537",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:05ca",
+   "addr": "0x05ca",
+   "ref": "0x05d2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:05da",
+   "addr": "0x05da",
+   "ref": "0x05e7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04381",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:05ef",
+   "addr": "0x05ef",
+   "ref": "0x05fd",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "よかった！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0618",
+   "addr": "0x0618",
+   "ref": "0x0634",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "のよろこぶ顔が見られて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:063f",
+   "addr": "0x063f",
+   "ref": "0x0655",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "私もハッピーだよ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0675",
+   "addr": "0x0675",
+   "ref": "0x067a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:06df",
+   "addr": "0x06df",
+   "ref": "0x06e7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:06ef",
+   "addr": "0x06ef",
+   "ref": "0x06fc",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04385",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:0704",
+   "addr": "0x0704",
+   "ref": "0x0722",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "楽しい１日になりそうだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:072a",
+   "addr": "0x072a",
+   "ref": "0x0742",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "それじゃ、行こうか！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:075c",
+   "addr": "0x075c",
+   "ref": "0x0761",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:085c",
+   "addr": "0x085c",
+   "ref": "0x0864",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:086c",
+   "addr": "0x086c",
+   "ref": "0x0879",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04176",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:0881",
+   "addr": "0x0881",
+   "ref": "0x088d",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "うーん、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:08a9",
+   "addr": "0x08a9",
+   "ref": "0x08b1",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:08bc",
+   "addr": "0x08bc",
+   "ref": "0x08d6",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "こういうところ好きっ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:08de",
+   "addr": "0x08de",
+   "ref": "0x08f8",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "……私、ちょっとなぁ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:092f",
+   "addr": "0x092f",
+   "ref": "0x0934",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:0992",
+   "addr": "0x0992",
+   "ref": "0x099a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "秋月",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:09a2",
+   "addr": "0x09a2",
+   "ref": "0x09af",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V04190",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AK_DMA3:09b7",
+   "addr": "0x09b7",
+   "ref": "0x09d3",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "とにかくさっ、思いっきり",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:09db",
+   "addr": "0x09db",
+   "ref": "0x09f5",
+   "box": "dialogue",
+   "speaker": "秋月",
+   "jp": "遊んでいこうよ、ねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AK_DMA3:0a0f",
+   "addr": "0x0a0f",
+   "ref": "0x0a14",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

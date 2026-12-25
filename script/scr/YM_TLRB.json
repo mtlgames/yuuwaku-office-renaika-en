@@ -1,0 +1,295 @@
+{
+ "file": "YM_TLRB._SP",
+ "entries": [
+  {
+   "id": "YM_TLRB:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0023",
+   "addr": "0x0023",
+   "ref": "0x0043",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度、休みに旅行に行かない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:005d",
+   "addr": "0x005d",
+   "ref": "0x0062",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:00e2",
+   "addr": "0x00e2",
+   "ref": "0x00ea",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:00f2",
+   "addr": "0x00f2",
+   "ref": "0x00ff",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10984",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0107",
+   "addr": "0x0107",
+   "ref": "0x012d",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「そうね……旅行は嫌いじゃないし、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0135",
+   "addr": "0x0135",
+   "ref": "0x0157",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　久しぶりに行ってもいいかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:015f",
+   "addr": "0x015f",
+   "ref": "0x0185",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　いいわよ。それで、どこかしら？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:019f",
+   "addr": "0x019f",
+   "ref": "0x01a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:01d5",
+   "addr": "0x01d5",
+   "ref": "0x01dd",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:020e",
+   "addr": "0x020e",
+   "ref": "0x0216",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:021e",
+   "addr": "0x021e",
+   "ref": "0x022b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10985",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0233",
+   "addr": "0x0233",
+   "ref": "0x0259",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「わかったわ。それでいきましょう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0261",
+   "addr": "0x0261",
+   "ref": "0x027b",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　楽しみにしてるわね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0283",
+   "addr": "0x0283",
+   "ref": "0x02a3",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それじゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:02bd",
+   "addr": "0x02bd",
+   "ref": "0x02c2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:02dc",
+   "addr": "0x02dc",
+   "ref": "0x02e6",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0362",
+   "addr": "0x0362",
+   "ref": "0x036a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0372",
+   "addr": "0x0372",
+   "ref": "0x037f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10986",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0387",
+   "addr": "0x0387",
+   "ref": "0x03ab",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「うーん、残念だけど、もう予定が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:03b3",
+   "addr": "0x03b3",
+   "ref": "0x03d7",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　入ってしまっているの。また今度",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:03df",
+   "addr": "0x03df",
+   "ref": "0x03fb",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　誘ってもらえるかしら」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0415",
+   "addr": "0x0415",
+   "ref": "0x041a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0434",
+   "addr": "0x0434",
+   "ref": "0x043c",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0444",
+   "addr": "0x0444",
+   "ref": "0x0451",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10987",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:0459",
+   "addr": "0x0459",
+   "ref": "0x046f",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「ごめんなさいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:0477",
+   "addr": "0x0477",
+   "ref": "0x0497",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それじゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLRB:04b1",
+   "addr": "0x04b1",
+   "ref": "0x04b6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLRB:04d0",
+   "addr": "0x04d0",
+   "ref": "0x04da",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

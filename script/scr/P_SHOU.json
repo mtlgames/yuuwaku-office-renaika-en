@@ -1,0 +1,805 @@
+{
+ "file": "P_SHOU._SP",
+ "entries": [
+  {
+   "id": "P_SHOU:004a",
+   "addr": "0x004a",
+   "ref": "0x0052",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_am",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0083",
+   "addr": "0x0083",
+   "ref": "0x008d",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:00ac",
+   "addr": "0x00ac",
+   "ref": "0x00d0",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "ＡＭ事業部プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:00d8",
+   "addr": "0x00d8",
+   "ref": "0x0100",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0108",
+   "addr": "0x0108",
+   "ref": "0x0120",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0128",
+   "addr": "0x0128",
+   "ref": "0x0148",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「ＡＭ部の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0150",
+   "addr": "0x0150",
+   "ref": "0x0172",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:017a",
+   "addr": "0x017a",
+   "ref": "0x019c",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0261",
+   "addr": "0x0261",
+   "ref": "0x026c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_goods",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:029d",
+   "addr": "0x029d",
+   "ref": "0x02a7",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:02c6",
+   "addr": "0x02c6",
+   "ref": "0x02ec",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "グッズ事業部プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:02f4",
+   "addr": "0x02f4",
+   "ref": "0x031c",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0324",
+   "addr": "0x0324",
+   "ref": "0x033a",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0342",
+   "addr": "0x0342",
+   "ref": "0x0364",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「グッズ部の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:036c",
+   "addr": "0x036c",
+   "ref": "0x038e",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0396",
+   "addr": "0x0396",
+   "ref": "0x03b8",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:047d",
+   "addr": "0x047d",
+   "ref": "0x0489",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_bisine",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:04ba",
+   "addr": "0x04ba",
+   "ref": "0x04c4",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:04e3",
+   "addr": "0x04e3",
+   "ref": "0x0503",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "営業部プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:050b",
+   "addr": "0x050b",
+   "ref": "0x0533",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:053b",
+   "addr": "0x053b",
+   "ref": "0x0553",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:055b",
+   "addr": "0x055b",
+   "ref": "0x057b",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「営業部の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0583",
+   "addr": "0x0583",
+   "ref": "0x05a5",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:05ad",
+   "addr": "0x05ad",
+   "ref": "0x05cf",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0694",
+   "addr": "0x0694",
+   "ref": "0x06a0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_public",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:06d1",
+   "addr": "0x06d1",
+   "ref": "0x06db",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:06fa",
+   "addr": "0x06fa",
+   "ref": "0x071a",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "広報部プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0722",
+   "addr": "0x0722",
+   "ref": "0x074a",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0752",
+   "addr": "0x0752",
+   "ref": "0x076a",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0772",
+   "addr": "0x0772",
+   "ref": "0x0792",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「広報部の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:079a",
+   "addr": "0x079a",
+   "ref": "0x07bc",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:07c4",
+   "addr": "0x07c4",
+   "ref": "0x07e6",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:08ab",
+   "addr": "0x08ab",
+   "ref": "0x08b7",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_manage",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:08e8",
+   "addr": "0x08e8",
+   "ref": "0x08f2",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0911",
+   "addr": "0x0911",
+   "ref": "0x0937",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "総務部経理課プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:093f",
+   "addr": "0x093f",
+   "ref": "0x0967",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:096f",
+   "addr": "0x096f",
+   "ref": "0x0987",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:098f",
+   "addr": "0x098f",
+   "ref": "0x09af",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「経理課の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:09b7",
+   "addr": "0x09b7",
+   "ref": "0x09d9",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:09e1",
+   "addr": "0x09e1",
+   "ref": "0x0a03",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0ac8",
+   "addr": "0x0ac8",
+   "ref": "0x0ad4",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_secret",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0b05",
+   "addr": "0x0b05",
+   "ref": "0x0b0f",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0b2e",
+   "addr": "0x0b2e",
+   "ref": "0x0b54",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "総務部秘書課プロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0b5c",
+   "addr": "0x0b5c",
+   "ref": "0x0b84",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0b8c",
+   "addr": "0x0b8c",
+   "ref": "0x0ba4",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0bac",
+   "addr": "0x0bac",
+   "ref": "0x0bcc",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「秘書課の宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0bd4",
+   "addr": "0x0bd4",
+   "ref": "0x0bf6",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0bfe",
+   "addr": "0x0bfe",
+   "ref": "0x0c20",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0d3c",
+   "addr": "0x0d3c",
+   "ref": "0x0d45",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_new",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0d76",
+   "addr": "0x0d76",
+   "ref": "0x0d80",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0d9f",
+   "addr": "0x0d9f",
+   "ref": "0x0dc3",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "いままでのプロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0dcb",
+   "addr": "0x0dcb",
+   "ref": "0x0df3",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0dfb",
+   "addr": "0x0dfb",
+   "ref": "0x0e13",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0e1b",
+   "addr": "0x0e1b",
+   "ref": "0x0e3d",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「Ｐ推進部新人賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0e45",
+   "addr": "0x0e45",
+   "ref": "0x0e67",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "そして金一封で５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0e6f",
+   "addr": "0x0e6f",
+   "ref": "0x0e91",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0f55",
+   "addr": "0x0f55",
+   "ref": "0x0f61",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_direct",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0f92",
+   "addr": "0x0f92",
+   "ref": "0x0f9c",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:0fbb",
+   "addr": "0x0fbb",
+   "ref": "0x0fdf",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "いままでのプロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:0fe7",
+   "addr": "0x0fe7",
+   "ref": "0x100f",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1017",
+   "addr": "0x1017",
+   "ref": "0x102f",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1037",
+   "addr": "0x1037",
+   "ref": "0x1059",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「Ｐ推進部部長賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1061",
+   "addr": "0x1061",
+   "ref": "0x1085",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "やった金一封で１０００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:108d",
+   "addr": "0x108d",
+   "ref": "0x10af",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1173",
+   "addr": "0x1173",
+   "ref": "0x117d",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_boss",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:11ae",
+   "addr": "0x11ae",
+   "ref": "0x11b8",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:11d7",
+   "addr": "0x11d7",
+   "ref": "0x11fb",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "いままでのプロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1203",
+   "addr": "0x1203",
+   "ref": "0x122b",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1233",
+   "addr": "0x1233",
+   "ref": "0x124b",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1253",
+   "addr": "0x1253",
+   "ref": "0x1273",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「宝生かおり賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:127b",
+   "addr": "0x127b",
+   "ref": "0x129f",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なんと金一封で１５００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:12a7",
+   "addr": "0x12a7",
+   "ref": "0x12c9",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "よーし、これからもがんばるぞ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:138d",
+   "addr": "0x138d",
+   "ref": "0x1397",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "s_best",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:13c8",
+   "addr": "0x13c8",
+   "ref": "0x13d2",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "v07011",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "P_SHOU:13f1",
+   "addr": "0x13f1",
+   "ref": "0x1415",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "いままでのプロジェクトでの功績が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:141d",
+   "addr": "0x141d",
+   "ref": "0x1445",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "認められて、会社から表彰されることに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:144d",
+   "addr": "0x144d",
+   "ref": "0x1465",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "なった。やったぜ！。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:146d",
+   "addr": "0x146d",
+   "ref": "0x148f",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "「トレジアの宝賞」をもらった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:1497",
+   "addr": "0x1497",
+   "ref": "0x14bb",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "スゴい金一封で２０００００円だ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "P_SHOU:14c3",
+   "addr": "0x14c3",
+   "ref": "0x14e9",
+   "box": "monologue",
+   "speaker": "",
+   "jp": "けっこうオレってすごいじゃないか。",
+   "en": "",
+   "status": ""
+  }
+ ]
+}

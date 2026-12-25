@@ -1,0 +1,525 @@
+{
+ "file": "SHOWPARA._SP",
+ "entries": [
+  {
+   "id": "SHOWPARA:0030",
+   "addr": "0x0030",
+   "ref": "0x003e",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "企画能力：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0084",
+   "addr": "0x0084",
+   "ref": "0x0092",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "営業能力：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:00d8",
+   "addr": "0x00d8",
+   "ref": "0x00e6",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "広報能力：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:012c",
+   "addr": "0x012c",
+   "ref": "0x013a",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "事務能力：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0180",
+   "addr": "0x0180",
+   "ref": "0x018e",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "制作能力：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:01d4",
+   "addr": "0x01d4",
+   "ref": "0x01e2",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "誠実　　：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:01f8",
+   "addr": "0x01f8",
+   "ref": "0x01fd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0235",
+   "addr": "0x0235",
+   "ref": "0x0247",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "矢作　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:028d",
+   "addr": "0x028d",
+   "ref": "0x029f",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "霧島　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:02e5",
+   "addr": "0x02e5",
+   "ref": "0x02f7",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "秋月　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:033d",
+   "addr": "0x033d",
+   "ref": "0x034f",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "阿賀野好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0395",
+   "addr": "0x0395",
+   "ref": "0x03a7",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "神崎　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:03ed",
+   "addr": "0x03ed",
+   "ref": "0x03ff",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "山下　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0445",
+   "addr": "0x0445",
+   "ref": "0x0457",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "姫川　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:049d",
+   "addr": "0x049d",
+   "ref": "0x04af",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "宝生　好感度：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04ca",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0502",
+   "addr": "0x0502",
+   "ref": "0x0518",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "矢作　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:055e",
+   "addr": "0x055e",
+   "ref": "0x0574",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "霧島　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:05ba",
+   "addr": "0x05ba",
+   "ref": "0x05d0",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "秋月　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0616",
+   "addr": "0x0616",
+   "ref": "0x062c",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "阿賀野の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0672",
+   "addr": "0x0672",
+   "ref": "0x0688",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "神崎　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:06ce",
+   "addr": "0x06ce",
+   "ref": "0x06e4",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "山下　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:072a",
+   "addr": "0x072a",
+   "ref": "0x0740",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "姫川　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0786",
+   "addr": "0x0786",
+   "ref": "0x079c",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "宝生　の爆弾変数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:07b2",
+   "addr": "0x07b2",
+   "ref": "0x07b8",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:07c0",
+   "addr": "0x07c0",
+   "ref": "0x07c5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0869",
+   "addr": "0x0869",
+   "ref": "0x087b",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:08c1",
+   "addr": "0x08c1",
+   "ref": "0x08d3",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0919",
+   "addr": "0x0919",
+   "ref": "0x092b",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0971",
+   "addr": "0x0971",
+   "ref": "0x0983",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:09c9",
+   "addr": "0x09c9",
+   "ref": "0x09db",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0a21",
+   "addr": "0x0a21",
+   "ref": "0x0a33",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0a79",
+   "addr": "0x0a79",
+   "ref": "0x0a8b",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0ad1",
+   "addr": "0x0ad1",
+   "ref": "0x0ae3",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "好感度レベル：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0af9",
+   "addr": "0x0af9",
+   "ref": "0x0aff",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0b07",
+   "addr": "0x0b07",
+   "ref": "0x0b0c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0b62",
+   "addr": "0x0b62",
+   "ref": "0x0b7a",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "デート着ファイル名：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0b90",
+   "addr": "0x0b90",
+   "ref": "0x0b96",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "　",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0b9e",
+   "addr": "0x0b9e",
+   "ref": "0x0ba3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0bef",
+   "addr": "0x0bef",
+   "ref": "0x0c09",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ＡＭ部　ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0c4f",
+   "addr": "0x0c4f",
+   "ref": "0x0c69",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "グッズ部ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0caf",
+   "addr": "0x0caf",
+   "ref": "0x0cc9",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "営業部　ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0d0f",
+   "addr": "0x0d0f",
+   "ref": "0x0d29",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "広報部　ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0d6f",
+   "addr": "0x0d6f",
+   "ref": "0x0d89",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "秘書課　ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0dcf",
+   "addr": "0x0dcf",
+   "ref": "0x0de9",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "経理課　ＰＪ成功回数：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0dff",
+   "addr": "0x0dff",
+   "ref": "0x0e04",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0e62",
+   "addr": "0x0e62",
+   "ref": "0x0e76",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ｔｏｄａｙ表示：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0e8c",
+   "addr": "0x0e8c",
+   "ref": "0x0e91",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0ee7",
+   "addr": "0x0ee7",
+   "ref": "0x0efd",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "ｄｏｐｒｏｊ表示：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0f13",
+   "addr": "0x0f13",
+   "ref": "0x0f18",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "SHOWPARA:0f6e",
+   "addr": "0x0f6e",
+   "ref": "0x0f86",
+   "box": "unclassified",
+   "speaker": "",
+   "jp": "Ｐｒｊ＿ｊｓｔ表示：",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "SHOWPARA:0f9c",
+   "addr": "0x0f9c",
+   "ref": "0x0fa1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "file": "YM_TLDB._SP",
+ "entries": [
+  {
+   "id": "YM_TLDB:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0023",
+   "addr": "0x0023",
+   "ref": "0x0047",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "明日、一緒にどこかへでかけない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0061",
+   "addr": "0x0061",
+   "ref": "0x0066",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:00e6",
+   "addr": "0x00e6",
+   "ref": "0x00ee",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:00f6",
+   "addr": "0x00f6",
+   "ref": "0x0103",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10979",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:010b",
+   "addr": "0x010b",
+   "ref": "0x0131",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「あら、それって、デートのお誘い？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0139",
+   "addr": "0x0139",
+   "ref": "0x0159",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　……ん、もちろん、ＯＫよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0161",
+   "addr": "0x0161",
+   "ref": "0x0185",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それで、どこへ行くのかしら？」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:019f",
+   "addr": "0x019f",
+   "ref": "0x01a9",
+   "box": "resource:exec",
+   "speaker": "",
+   "jp": "sel_dp",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:01cf",
+   "addr": "0x01cf",
+   "ref": "0x01d7",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:01df",
+   "addr": "0x01df",
+   "ref": "0x01ec",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10980",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:01f4",
+   "addr": "0x01f4",
+   "ref": "0x021c",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「いいわよ、楽しみにしてるわ。じゃあ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0224",
+   "addr": "0x0224",
+   "ref": "0x0244",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　明日に備えてもう寝ましょ」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:025e",
+   "addr": "0x025e",
+   "ref": "0x0263",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:027d",
+   "addr": "0x027d",
+   "ref": "0x0285",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:028d",
+   "addr": "0x028d",
+   "ref": "0x029a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10988",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:02a2",
+   "addr": "0x02a2",
+   "ref": "0x02bc",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「寝坊しないようにね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:02c4",
+   "addr": "0x02c4",
+   "ref": "0x02e0",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　それじゃお休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:02fa",
+   "addr": "0x02fa",
+   "ref": "0x02ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0319",
+   "addr": "0x0319",
+   "ref": "0x0323",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0370",
+   "addr": "0x0370",
+   "ref": "0x0374",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:037c",
+   "addr": "0x037c",
+   "ref": "0x03a4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やった、明日は志津香さんとデートだ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:03be",
+   "addr": "0x03be",
+   "ref": "0x03c3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0423",
+   "addr": "0x0423",
+   "ref": "0x042b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "山下",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0433",
+   "addr": "0x0433",
+   "ref": "0x0440",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V10981",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0448",
+   "addr": "0x0448",
+   "ref": "0x046e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "「ごめんなさい、明日は予定があるの",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0476",
+   "addr": "0x0476",
+   "ref": "0x049e",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　よ。残念だけどまた今度誘ってくれる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:04a6",
+   "addr": "0x04a6",
+   "ref": "0x04ce",
+   "box": "dialogue",
+   "speaker": "山下",
+   "jp": "　かしら。それじゃあ、お休みなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:04e8",
+   "addr": "0x04e8",
+   "ref": "0x04ed",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:0507",
+   "addr": "0x0507",
+   "ref": "0x0511",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:055e",
+   "addr": "0x055e",
+   "ref": "0x0562",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YM_TLDB:056a",
+   "addr": "0x056a",
+   "ref": "0x058e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（志津香さんとデートできなくて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:0596",
+   "addr": "0x0596",
+   "ref": "0x05be",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　残念だな。また今度、誘ってみよう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YM_TLDB:05d8",
+   "addr": "0x05d8",
+   "ref": "0x05dd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,775 @@
+{
+ "file": "HI_A1C1._SP",
+ "entries": [
+  {
+   "id": "HI_A1C1:00ad",
+   "addr": "0x00ad",
+   "ref": "0x00b5",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jbu5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:016b",
+   "addr": "0x016b",
+   "ref": "0x0173",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:017b",
+   "addr": "0x017b",
+   "ref": "0x0188",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12391",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0190",
+   "addr": "0x0190",
+   "ref": "0x019e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ふう……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:01b8",
+   "addr": "0x01b8",
+   "ref": "0x01bd",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0205",
+   "addr": "0x0205",
+   "ref": "0x0209",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0211",
+   "addr": "0x0211",
+   "ref": "0x022d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "天音ちゃん、元気ないね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0235",
+   "addr": "0x0235",
+   "ref": "0x0259",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どうしたの、ため息なんてついて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0273",
+   "addr": "0x0273",
+   "ref": "0x0278",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:02c0",
+   "addr": "0x02c0",
+   "ref": "0x02c8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:02d0",
+   "addr": "0x02d0",
+   "ref": "0x02dd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12392",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:02e5",
+   "addr": "0x02e5",
+   "ref": "0x02f9",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あ、せんぱぁい。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0301",
+   "addr": "0x0301",
+   "ref": "0x0323",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩、コンピュータ得意ですか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:033d",
+   "addr": "0x033d",
+   "ref": "0x0342",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0373",
+   "addr": "0x0373",
+   "ref": "0x037b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0383",
+   "addr": "0x0383",
+   "ref": "0x0390",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12393",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0398",
+   "addr": "0x0398",
+   "ref": "0x03ae",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "経理部の作業って、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:03b6",
+   "addr": "0x03b6",
+   "ref": "0x03da",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ほとんどコンピュータなんですよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:03e2",
+   "addr": "0x03e2",
+   "ref": "0x03fe",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "私、自信がないんですぅ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0418",
+   "addr": "0x0418",
+   "ref": "0x041d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0465",
+   "addr": "0x0465",
+   "ref": "0x0469",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0471",
+   "addr": "0x0471",
+   "ref": "0x048f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰だって、最初はそうだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:04a9",
+   "addr": "0x04a9",
+   "ref": "0x04ae",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:04f6",
+   "addr": "0x04f6",
+   "ref": "0x04fe",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0506",
+   "addr": "0x0506",
+   "ref": "0x0513",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12394",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:051b",
+   "addr": "0x051b",
+   "ref": "0x053d",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "そーかもしれないけど、早く覚え",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0545",
+   "addr": "0x0545",
+   "ref": "0x056b",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "なくっちゃ、仕事にならないんです。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0573",
+   "addr": "0x0573",
+   "ref": "0x0595",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "先輩、お願い。教えてください！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:05af",
+   "addr": "0x05af",
+   "ref": "0x05b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:05fc",
+   "addr": "0x05fc",
+   "ref": "0x0600",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0608",
+   "addr": "0x0608",
+   "ref": "0x0624",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そんなにあせらなくても、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:062c",
+   "addr": "0x062c",
+   "ref": "0x0644",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "仕事しながら少しずつ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:064c",
+   "addr": "0x064c",
+   "ref": "0x0666",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "覚えればいいと思うよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0680",
+   "addr": "0x0680",
+   "ref": "0x0685",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:06b6",
+   "addr": "0x06b6",
+   "ref": "0x06ba",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06ea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "天音ちゃん、真面目だから大丈夫だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0704",
+   "addr": "0x0704",
+   "ref": "0x0709",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0751",
+   "addr": "0x0751",
+   "ref": "0x0759",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0761",
+   "addr": "0x0761",
+   "ref": "0x076e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12395",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0776",
+   "addr": "0x0776",
+   "ref": "0x0788",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "そーですよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:07a2",
+   "addr": "0x07a2",
+   "ref": "0x07a7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0823",
+   "addr": "0x0823",
+   "ref": "0x082b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0833",
+   "addr": "0x0833",
+   "ref": "0x0840",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12398",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0848",
+   "addr": "0x0848",
+   "ref": "0x0866",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ありがとうございまぁーす。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:086e",
+   "addr": "0x086e",
+   "ref": "0x087e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "さすが先輩！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0898",
+   "addr": "0x0898",
+   "ref": "0x089d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0919",
+   "addr": "0x0919",
+   "ref": "0x0921",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0929",
+   "addr": "0x0929",
+   "ref": "0x0936",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12399",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:093e",
+   "addr": "0x093e",
+   "ref": "0x094e",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "あのぉ……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0956",
+   "addr": "0x0956",
+   "ref": "0x0970",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "これからもいろんなこと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0978",
+   "addr": "0x0978",
+   "ref": "0x0996",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "相談にのってもらえますぅ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:09b0",
+   "addr": "0x09b0",
+   "ref": "0x09b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:09fd",
+   "addr": "0x09fd",
+   "ref": "0x0a01",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0a09",
+   "addr": "0x0a09",
+   "ref": "0x0a1b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、いいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0a35",
+   "addr": "0x0a35",
+   "ref": "0x0a3a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0acd",
+   "addr": "0x0acd",
+   "ref": "0x0ad5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0add",
+   "addr": "0x0add",
+   "ref": "0x0aea",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12400",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0af2",
+   "addr": "0x0af2",
+   "ref": "0x0b14",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、先輩の自宅の電話番号",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0b1c",
+   "addr": "0x0b1c",
+   "ref": "0x0b38",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "教えてください。会社じゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0b40",
+   "addr": "0x0b40",
+   "ref": "0x0b62",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "話しにくいこともあるから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0b7c",
+   "addr": "0x0b7c",
+   "ref": "0x0b81",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0bc9",
+   "addr": "0x0bc9",
+   "ref": "0x0bcd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0bd5",
+   "addr": "0x0bd5",
+   "ref": "0x0be1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いいよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0be9",
+   "addr": "0x0be9",
+   "ref": "0x0bf9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "はい、これ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0c01",
+   "addr": "0x0c01",
+   "ref": "0x0c1f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "独り暮らしだから直通だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0c39",
+   "addr": "0x0c39",
+   "ref": "0x0c3e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0c86",
+   "addr": "0x0c86",
+   "ref": "0x0c8e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0c96",
+   "addr": "0x0c96",
+   "ref": "0x0ca3",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12401",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0cab",
+   "addr": "0x0cab",
+   "ref": "0x0cbf",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "それじゃ、私も。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0cc7",
+   "addr": "0x0cc7",
+   "ref": "0x0ced",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "直通じゃないけど、自宅の番号です。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0d07",
+   "addr": "0x0d07",
+   "ref": "0x0d0c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0d3d",
+   "addr": "0x0d3d",
+   "ref": "0x0d45",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "姫川",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0d4d",
+   "addr": "0x0d4d",
+   "ref": "0x0d5a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V12403",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HI_A1C1:0d62",
+   "addr": "0x0d62",
+   "ref": "0x0d82",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "ヒマだったら電話くださいね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0d8a",
+   "addr": "0x0d8a",
+   "ref": "0x0daa",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "家族には、会社のお兄さんから",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0db2",
+   "addr": "0x0db2",
+   "ref": "0x0dd8",
+   "box": "dialogue",
+   "speaker": "姫川",
+   "jp": "電話があるって言っておきますから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HI_A1C1:0df2",
+   "addr": "0x0df2",
+   "ref": "0x0df7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

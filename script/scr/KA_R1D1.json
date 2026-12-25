@@ -1,0 +1,1905 @@
+{
+ "file": "KA_R1D1._SP",
+ "entries": [
+  {
+   "id": "KA_R1D1:005c",
+   "addr": "0x005c",
+   "ref": "0x0064",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jit0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:00cf",
+   "addr": "0x00cf",
+   "ref": "0x00d3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:00db",
+   "addr": "0x00db",
+   "ref": "0x00fd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……今日は社員旅行だったな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0105",
+   "addr": "0x0105",
+   "ref": "0x0125",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　集合場所の駅前に向かうか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:013f",
+   "addr": "0x013f",
+   "ref": "0x0144",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0175",
+   "addr": "0x0175",
+   "ref": "0x017d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:01a6",
+   "addr": "0x01a6",
+   "ref": "0x01ae",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "den0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:020d",
+   "addr": "0x020d",
+   "ref": "0x0215",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:021d",
+   "addr": "0x021d",
+   "ref": "0x022a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08466",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0245",
+   "addr": "0x0245",
+   "ref": "0x0261",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、おはよ。はいはい、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:026c",
+   "addr": "0x026c",
+   "ref": "0x028c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "間に合ってるから大丈夫だよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0294",
+   "addr": "0x0294",
+   "ref": "0x02b6",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……出発みたいだし、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:02d6",
+   "addr": "0x02d6",
+   "ref": "0x02db",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:033a",
+   "addr": "0x033a",
+   "ref": "0x0344",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07056",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0363",
+   "addr": "0x0363",
+   "ref": "0x036b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0394",
+   "addr": "0x0394",
+   "ref": "0x039c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:03fb",
+   "addr": "0x03fb",
+   "ref": "0x0403",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:040b",
+   "addr": "0x040b",
+   "ref": "0x0418",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08467",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0420",
+   "addr": "0x0420",
+   "ref": "0x0442",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……このホテル、想像してたより",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:044a",
+   "addr": "0x044a",
+   "ref": "0x046c",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ゴージャスでびっくりだったね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0474",
+   "addr": "0x0474",
+   "ref": "0x049a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んっと、その辺、探検してみよっか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:04b4",
+   "addr": "0x04b4",
+   "ref": "0x04b9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0501",
+   "addr": "0x0501",
+   "ref": "0x0509",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0532",
+   "addr": "0x0532",
+   "ref": "0x053a",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0582",
+   "addr": "0x0582",
+   "ref": "0x058a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0592",
+   "addr": "0x0592",
+   "ref": "0x059f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08468",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:05a7",
+   "addr": "0x05a7",
+   "ref": "0x05cb",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "遊びがいのありそうなところだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:05d3",
+   "addr": "0x05d3",
+   "ref": "0x05fb",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "明日は、昼くらいには自由になるかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0603",
+   "addr": "0x0603",
+   "ref": "0x0621",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "合流できたら、一緒に遊ぼ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:063b",
+   "addr": "0x063b",
+   "ref": "0x0640",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0671",
+   "addr": "0x0671",
+   "ref": "0x0679",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0681",
+   "addr": "0x0681",
+   "ref": "0x068e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08469",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0696",
+   "addr": "0x0696",
+   "ref": "0x06ba",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、今日はちょっと疲れたかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:06c2",
+   "addr": "0x06c2",
+   "ref": "0x06e4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "もう部屋に行くよ。じゃ、また。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:06ec",
+   "addr": "0x06ec",
+   "ref": "0x06fa",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "おやすみ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0714",
+   "addr": "0x0714",
+   "ref": "0x0719",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0778",
+   "addr": "0x0778",
+   "ref": "0x0780",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:07c8",
+   "addr": "0x07c8",
+   "ref": "0x07cc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:07d4",
+   "addr": "0x07d4",
+   "ref": "0x07f4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（よし、今日はもう寝よう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:080e",
+   "addr": "0x080e",
+   "ref": "0x0813",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0844",
+   "addr": "0x0844",
+   "ref": "0x084c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0894",
+   "addr": "0x0894",
+   "ref": "0x0898",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:08a0",
+   "addr": "0x08a0",
+   "ref": "0x08c4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……社員旅行中だったな。よし、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:08cc",
+   "addr": "0x08cc",
+   "ref": "0x08ec",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　神崎さんを探しに行こう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0906",
+   "addr": "0x0906",
+   "ref": "0x090b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:093c",
+   "addr": "0x093c",
+   "ref": "0x0944",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "kai4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:098c",
+   "addr": "0x098c",
+   "ref": "0x0990",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0998",
+   "addr": "0x0998",
+   "ref": "0x09b0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（レストランか……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:09b8",
+   "addr": "0x09b8",
+   "ref": "0x09da",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　神崎さん、ここにいるかな？）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:09f4",
+   "addr": "0x09f4",
+   "ref": "0x09f9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0a36",
+   "addr": "0x0a36",
+   "ref": "0x0a3e",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0a95",
+   "addr": "0x0a95",
+   "ref": "0x0a9d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0aa5",
+   "addr": "0x0aa5",
+   "ref": "0x0ab2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08508",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0aba",
+   "addr": "0x0aba",
+   "ref": "0x0ac2",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0ade",
+   "addr": "0x0ade",
+   "ref": "0x0af4",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン。今、コーヒー",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0aff",
+   "addr": "0x0aff",
+   "ref": "0x0b23",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "飲んでたところ。広報部の連中とも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0b2b",
+   "addr": "0x0b2b",
+   "ref": "0x0b4f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "別れて、自由行動ってところかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0b6f",
+   "addr": "0x0b6f",
+   "ref": "0x0b74",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0ba5",
+   "addr": "0x0ba5",
+   "ref": "0x0bad",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0bb5",
+   "addr": "0x0bb5",
+   "ref": "0x0bc2",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08475",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0bca",
+   "addr": "0x0bca",
+   "ref": "0x0bec",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "近くに、売店があるみたいだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0bf4",
+   "addr": "0x0bf4",
+   "ref": "0x0c18",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……一応、旅行に来てるんだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0c20",
+   "addr": "0x0c20",
+   "ref": "0x0c48",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "おみやげでも見つくろっていかないか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0c62",
+   "addr": "0x0c62",
+   "ref": "0x0c67",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0c98",
+   "addr": "0x0c98",
+   "ref": "0x0ca0",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "mat1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0ce8",
+   "addr": "0x0ce8",
+   "ref": "0x0cf0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0cf8",
+   "addr": "0x0cf8",
+   "ref": "0x0d05",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08476",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0d0d",
+   "addr": "0x0d0d",
+   "ref": "0x0d31",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "親とか、友だちにさ、何かおみやげ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0d39",
+   "addr": "0x0d39",
+   "ref": "0x0d61",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "買っていった方がいいと思うんだよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0d69",
+   "addr": "0x0d69",
+   "ref": "0x0d7f",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……何がいいかな？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0db0",
+   "addr": "0x0db0",
+   "ref": "0x0dcc",
+   "box": "select",
+   "speaker": "",
+   "jp": "名物とかが無難じゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0dd4",
+   "addr": "0x0dd4",
+   "ref": "0x0df0",
+   "box": "select",
+   "speaker": "",
+   "jp": "このファンシーグッズ！！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0eb5",
+   "addr": "0x0eb5",
+   "ref": "0x0eb9",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0ec1",
+   "addr": "0x0ec1",
+   "ref": "0x0ee1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やっぱり、名物の食べ物とかが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0ee9",
+   "addr": "0x0ee9",
+   "ref": "0x0efb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "無難じゃない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0f15",
+   "addr": "0x0f15",
+   "ref": "0x0f1a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0f62",
+   "addr": "0x0f62",
+   "ref": "0x0f6a",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0f72",
+   "addr": "0x0f72",
+   "ref": "0x0f7f",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08477",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:0f87",
+   "addr": "0x0f87",
+   "ref": "0x0fad",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……ま、常識的に言ってそうだよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0fb5",
+   "addr": "0x0fb5",
+   "ref": "0x0fdd",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "変なマスコットとか、奇をてらうことも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:0fe5",
+   "addr": "0x0fe5",
+   "ref": "0x100d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "考えたんだけど、やめた方がいいかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1027",
+   "addr": "0x1027",
+   "ref": "0x102c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:105d",
+   "addr": "0x105d",
+   "ref": "0x1065",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:106d",
+   "addr": "0x106d",
+   "ref": "0x107a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08478",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1082",
+   "addr": "0x1082",
+   "ref": "0x10a8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "名物にうまいものなし、とか言うけど",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:10b0",
+   "addr": "0x10b0",
+   "ref": "0x10d6",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "部屋にお茶菓子で置いてあって、これ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:10de",
+   "addr": "0x10de",
+   "ref": "0x1102",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "意外とおいしかったんだよ。ふふ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:111c",
+   "addr": "0x111c",
+   "ref": "0x1121",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:11a8",
+   "addr": "0x11a8",
+   "ref": "0x11ac",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:11b4",
+   "addr": "0x11b4",
+   "ref": "0x11ce",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "このファンシーグッズ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:11d6",
+   "addr": "0x11d6",
+   "ref": "0x11ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "このセンスはすごい！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1208",
+   "addr": "0x1208",
+   "ref": "0x120d",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1255",
+   "addr": "0x1255",
+   "ref": "0x125d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1265",
+   "addr": "0x1265",
+   "ref": "0x1272",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08479",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:127a",
+   "addr": "0x127a",
+   "ref": "0x1282",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:129e",
+   "addr": "0x129e",
+   "ref": "0x12ae",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、本気で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:12b9",
+   "addr": "0x12b9",
+   "ref": "0x12df",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "言ってる？　まあ、そういう私も実は",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:12e7",
+   "addr": "0x12e7",
+   "ref": "0x1303",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "これ、気に入ってるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1323",
+   "addr": "0x1323",
+   "ref": "0x1328",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1359",
+   "addr": "0x1359",
+   "ref": "0x1361",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:13a1",
+   "addr": "0x13a1",
+   "ref": "0x13a9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:13b1",
+   "addr": "0x13b1",
+   "ref": "0x13be",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08480",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:13c6",
+   "addr": "0x13c6",
+   "ref": "0x13ec",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ヘンなところで趣味が一致しちゃった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:13f4",
+   "addr": "0x13f4",
+   "ref": "0x1404",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "みたいだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1420",
+   "addr": "0x1420",
+   "ref": "0x142e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンって、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1439",
+   "addr": "0x1439",
+   "ref": "0x1457",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "やっぱ何かおもしろいなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1477",
+   "addr": "0x1477",
+   "ref": "0x147c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:14ad",
+   "addr": "0x14ad",
+   "ref": "0x14b5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:14bd",
+   "addr": "0x14bd",
+   "ref": "0x14ca",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08481",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:14d2",
+   "addr": "0x14d2",
+   "ref": "0x14fa",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ふふ。何だか、ちょっと気に入ったぞ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1502",
+   "addr": "0x1502",
+   "ref": "0x1512",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "キミのこと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:152c",
+   "addr": "0x152c",
+   "ref": "0x1531",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1562",
+   "addr": "0x1562",
+   "ref": "0x156a",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:15aa",
+   "addr": "0x15aa",
+   "ref": "0x15b2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:15ba",
+   "addr": "0x15ba",
+   "ref": "0x15c7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08482",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:15cf",
+   "addr": "0x15cf",
+   "ref": "0x15ef",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "さて、じゃお勘定をすませて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:15f7",
+   "addr": "0x15f7",
+   "ref": "0x1613",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "改めてお茶でも飲もうか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:161b",
+   "addr": "0x161b",
+   "ref": "0x163b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……たまにはごちそうするよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1655",
+   "addr": "0x1655",
+   "ref": "0x165a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:16d6",
+   "addr": "0x16d6",
+   "ref": "0x16de",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn8",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1749",
+   "addr": "0x1749",
+   "ref": "0x174d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1755",
+   "addr": "0x1755",
+   "ref": "0x177d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（明日は帰るだけだな。もう、社員旅行",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1785",
+   "addr": "0x1785",
+   "ref": "0x17ab",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　はおしまいか。あっという間だった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:17b3",
+   "addr": "0x17b3",
+   "ref": "0x17d3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　な……。今日はもう寝るか）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:17ed",
+   "addr": "0x17ed",
+   "ref": "0x17f2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1823",
+   "addr": "0x1823",
+   "ref": "0x182c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "black",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:188b",
+   "addr": "0x188b",
+   "ref": "0x1893",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:189b",
+   "addr": "0x189b",
+   "ref": "0x18a8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08502",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:18b0",
+   "addr": "0x18b0",
+   "ref": "0x18b8",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:18d4",
+   "addr": "0x18d4",
+   "ref": "0x18de",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:18e9",
+   "addr": "0x18e9",
+   "ref": "0x1907",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "もう時間だよ、遅刻するよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:190f",
+   "addr": "0x190f",
+   "ref": "0x1931",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "起きないと大変なことになるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1951",
+   "addr": "0x1951",
+   "ref": "0x1956",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:199e",
+   "addr": "0x199e",
+   "ref": "0x19a7",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_n0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:19d0",
+   "addr": "0x19d0",
+   "ref": "0x19d8",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn9",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1a20",
+   "addr": "0x1a20",
+   "ref": "0x1a24",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1a2c",
+   "addr": "0x1a2c",
+   "ref": "0x1a48",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（あれ？神崎さんがなんで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1a50",
+   "addr": "0x1a50",
+   "ref": "0x1a76",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　ここに？　うーん、なんにも、思い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1a7e",
+   "addr": "0x1a7e",
+   "ref": "0x1a96",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　当たらないな……）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1ab0",
+   "addr": "0x1ab0",
+   "ref": "0x1ab5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1afd",
+   "addr": "0x1afd",
+   "ref": "0x1b05",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1b0d",
+   "addr": "0x1b0d",
+   "ref": "0x1b1a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08503",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1b35",
+   "addr": "0x1b35",
+   "ref": "0x1b4b",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クン、お・は・よ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1b56",
+   "addr": "0x1b56",
+   "ref": "0x1b7e",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "やっと起きたか。そろそろ集合の時間に",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1b86",
+   "addr": "0x1b86",
+   "ref": "0x1baa",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "なるから、はい、しっかり起きて。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1bca",
+   "addr": "0x1bca",
+   "ref": "0x1bcf",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1c00",
+   "addr": "0x1c00",
+   "ref": "0x1c08",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1c48",
+   "addr": "0x1c48",
+   "ref": "0x1c50",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1c58",
+   "addr": "0x1c58",
+   "ref": "0x1c65",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08504",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1c6d",
+   "addr": "0x1c6d",
+   "ref": "0x1c95",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "それから、部屋はきちんとドアを閉める",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1c9d",
+   "addr": "0x1c9d",
+   "ref": "0x1cc3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ように。忍び込んだ人間の忠告です。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1ccb",
+   "addr": "0x1ccb",
+   "ref": "0x1ce7",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……じゃ、先行ってるよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1d01",
+   "addr": "0x1d01",
+   "ref": "0x1d06",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1d65",
+   "addr": "0x1d65",
+   "ref": "0x1d69",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1d71",
+   "addr": "0x1d71",
+   "ref": "0x1d91",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（神崎さんに起こしてもらえる",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1d99",
+   "addr": "0x1d99",
+   "ref": "0x1dbd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　なんて、ハッピーだな！　よし、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1dc5",
+   "addr": "0x1dc5",
+   "ref": "0x1de9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　急いで帰りのしたくをしよう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1e03",
+   "addr": "0x1e03",
+   "ref": "0x1e08",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1e39",
+   "addr": "0x1e39",
+   "ref": "0x1e41",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "kz_2",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1e6a",
+   "addr": "0x1e6a",
+   "ref": "0x1e72",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "inn5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1ed1",
+   "addr": "0x1ed1",
+   "ref": "0x1ed9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1ee1",
+   "addr": "0x1ee1",
+   "ref": "0x1eee",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08510",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1ef6",
+   "addr": "0x1ef6",
+   "ref": "0x1f18",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "んー、なかなか楽しい社員旅行で",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1f20",
+   "addr": "0x1f20",
+   "ref": "0x1f44",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "よかったな。私、あんまり団体行動",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1f4c",
+   "addr": "0x1f4c",
+   "ref": "0x1f70",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "得意じゃないから心配してたんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1f8a",
+   "addr": "0x1f8a",
+   "ref": "0x1f8f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1fc0",
+   "addr": "0x1fc0",
+   "ref": "0x1fc8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:1fd0",
+   "addr": "0x1fd0",
+   "ref": "0x1fdd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08505",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:1ff8",
+   "addr": "0x1ff8",
+   "ref": "0x2014",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "クンに感謝しとかないと。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:201f",
+   "addr": "0x201f",
+   "ref": "0x203d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "……あ、そろそろ出発かな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:2045",
+   "addr": "0x2045",
+   "ref": "0x2059",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、行こうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:2079",
+   "addr": "0x2079",
+   "ref": "0x207e",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:20c6",
+   "addr": "0x20c6",
+   "ref": "0x20d0",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07056",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:20ef",
+   "addr": "0x20ef",
+   "ref": "0x20f7",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "den3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:2179",
+   "addr": "0x2179",
+   "ref": "0x2181",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:2189",
+   "addr": "0x2189",
+   "ref": "0x2196",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08506",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:219e",
+   "addr": "0x219e",
+   "ref": "0x21c0",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ふぅ。やっと自分の場所に帰って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:21c8",
+   "addr": "0x21c8",
+   "ref": "0x21ee",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "こられたって感じかな。今日はお互い",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:21f6",
+   "addr": "0x21f6",
+   "ref": "0x220a",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "ゆっくり休もう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:2224",
+   "addr": "0x2224",
+   "ref": "0x2229",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:225a",
+   "addr": "0x225a",
+   "ref": "0x2262",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "神崎",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:226a",
+   "addr": "0x226a",
+   "ref": "0x2277",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V08507",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:227f",
+   "addr": "0x227f",
+   "ref": "0x229d",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "じゃ、そろそろ帰ろうかな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:22a5",
+   "addr": "0x22a5",
+   "ref": "0x22b3",
+   "box": "dialogue",
+   "speaker": "神崎",
+   "jp": "おやすみ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:22cd",
+   "addr": "0x22cd",
+   "ref": "0x22d2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:2331",
+   "addr": "0x2331",
+   "ref": "0x2335",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:233d",
+   "addr": "0x233d",
+   "ref": "0x235b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（……神崎さんのいう通り、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:2363",
+   "addr": "0x2363",
+   "ref": "0x2385",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　今日は早く家に戻って寝よう）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "KA_R1D1:239f",
+   "addr": "0x239f",
+   "ref": "0x23a4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "KA_R1D1:23d5",
+   "addr": "0x23d5",
+   "ref": "0x23dd",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo0",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

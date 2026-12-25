@@ -1,0 +1,105 @@
+{
+ "file": "HO_TLRD._SP",
+ "entries": [
+  {
+   "id": "HO_TLRD:0017",
+   "addr": "0x0017",
+   "ref": "0x001b",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLRD:0023",
+   "addr": "0x0023",
+   "ref": "0x0047",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今度、休みに旅行に行きませんか？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLRD:0061",
+   "addr": "0x0061",
+   "ref": "0x0066",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLRD:00ae",
+   "addr": "0x00ae",
+   "ref": "0x00b6",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "宝生",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLRD:00be",
+   "addr": "0x00be",
+   "ref": "0x00cb",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V14872",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLRD:00d3",
+   "addr": "0x00d3",
+   "ref": "0x00fb",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "「悪いけど、予定が入っててダメだわ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLRD:0103",
+   "addr": "0x0103",
+   "ref": "0x0127",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　でも、誘ってくれてありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLRD:012f",
+   "addr": "0x012f",
+   "ref": "0x014b",
+   "box": "dialogue",
+   "speaker": "宝生",
+   "jp": "　じゃ、おやすみなさい」",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "HO_TLRD:0165",
+   "addr": "0x0165",
+   "ref": "0x016a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "HO_TLRD:0184",
+   "addr": "0x0184",
+   "ref": "0x018e",
+   "box": "resource:playvoice",
+   "speaker": "",
+   "jp": "V07047",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

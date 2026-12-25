@@ -1,0 +1,545 @@
+{
+ "file": "AG_PCB3._SP",
+ "entries": [
+  {
+   "id": "AG_PCB3:0119",
+   "addr": "0x0119",
+   "ref": "0x0121",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "syac",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:018c",
+   "addr": "0x018c",
+   "ref": "0x0190",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0198",
+   "addr": "0x0198",
+   "ref": "0x01c0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（今日は奈緒ちゃんの誕生日だな……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:01c8",
+   "addr": "0x01c8",
+   "ref": "0x01f0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　よし、帰りにプレゼントを渡そう！）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:020a",
+   "addr": "0x020a",
+   "ref": "0x020f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0240",
+   "addr": "0x0240",
+   "ref": "0x0248",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti0",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0290",
+   "addr": "0x0290",
+   "ref": "0x0294",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:029c",
+   "addr": "0x029c",
+   "ref": "0x02bc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（電話で奈緒ちゃんに連絡して",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:02c4",
+   "addr": "0x02c4",
+   "ref": "0x02e0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　おいたけど……遅いな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:02fa",
+   "addr": "0x02fa",
+   "ref": "0x02ff",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:039e",
+   "addr": "0x039e",
+   "ref": "0x03a8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:03b0",
+   "addr": "0x03b0",
+   "ref": "0x03bd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06297",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:03c5",
+   "addr": "0x03c5",
+   "ref": "0x03d3",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "やっほー、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:03ef",
+   "addr": "0x03ef",
+   "ref": "0x03f5",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0400",
+   "addr": "0x0400",
+   "ref": "0x0428",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ふふん、今日がなんの日か、分かってて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0430",
+   "addr": "0x0430",
+   "ref": "0x044c",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "呼び出したんでしょうね！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:046c",
+   "addr": "0x046c",
+   "ref": "0x0471",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:04b9",
+   "addr": "0x04b9",
+   "ref": "0x04bd",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:04c5",
+   "addr": "0x04c5",
+   "ref": "0x04dd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お誕生日おめでとう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:04e5",
+   "addr": "0x04e5",
+   "ref": "0x0509",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これ、プレゼントなんだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0523",
+   "addr": "0x0523",
+   "ref": "0x0528",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:05bb",
+   "addr": "0x05bb",
+   "ref": "0x05c5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:05cd",
+   "addr": "0x05cd",
+   "ref": "0x05da",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06288",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:05e2",
+   "addr": "0x05e2",
+   "ref": "0x0608",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ふふーん。あたしの誕生日をちゃんと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0610",
+   "addr": "0x0610",
+   "ref": "0x0624",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "憶えてるなんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0640",
+   "addr": "0x0640",
+   "ref": "0x064e",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "にしては、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0659",
+   "addr": "0x0659",
+   "ref": "0x0667",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "感心感心。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0687",
+   "addr": "0x0687",
+   "ref": "0x068c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0708",
+   "addr": "0x0708",
+   "ref": "0x0712",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:071a",
+   "addr": "0x071a",
+   "ref": "0x0727",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06291",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:072f",
+   "addr": "0x072f",
+   "ref": "0x0757",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "うーん、いまいちのプレゼントだけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:075f",
+   "addr": "0x075f",
+   "ref": "0x077f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "もらっておくよ。ありがとう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:07b0",
+   "addr": "0x07b0",
+   "ref": "0x07b5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:07fd",
+   "addr": "0x07fd",
+   "ref": "0x0801",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0809",
+   "addr": "0x0809",
+   "ref": "0x082b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃあ、一緒に晩メシ食べて",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0833",
+   "addr": "0x0833",
+   "ref": "0x0841",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "帰ろうか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:085b",
+   "addr": "0x085b",
+   "ref": "0x0860",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:08f3",
+   "addr": "0x08f3",
+   "ref": "0x08fd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0905",
+   "addr": "0x0905",
+   "ref": "0x0912",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06295",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:091a",
+   "addr": "0x091a",
+   "ref": "0x0924",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "うん！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:093e",
+   "addr": "0x093e",
+   "ref": "0x0943",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:098b",
+   "addr": "0x098b",
+   "ref": "0x0993",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:09f2",
+   "addr": "0x09f2",
+   "ref": "0x09fc",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0a04",
+   "addr": "0x0a04",
+   "ref": "0x0a11",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06317",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0a19",
+   "addr": "0x0a19",
+   "ref": "0x0a2b",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ごちそうさま！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0a33",
+   "addr": "0x0a33",
+   "ref": "0x0a47",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "アンタにしては、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0a4f",
+   "addr": "0x0a4f",
+   "ref": "0x0a6b",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ふんぱつしたじゃないっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0a85",
+   "addr": "0x0a85",
+   "ref": "0x0a8a",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0abb",
+   "addr": "0x0abb",
+   "ref": "0x0ac3",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti5",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0b0b",
+   "addr": "0x0b0b",
+   "ref": "0x0b15",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0b1d",
+   "addr": "0x0b1d",
+   "ref": "0x0b2a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06318",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_PCB3:0b32",
+   "addr": "0x0b32",
+   "ref": "0x0b44",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "それじゃあね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0b4c",
+   "addr": "0x0b4c",
+   "ref": "0x0b68",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "おやすみっ、バイバーイ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_PCB3:0b82",
+   "addr": "0x0b82",
+   "ref": "0x0b87",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

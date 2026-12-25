@@ -1,0 +1,1385 @@
+{
+ "file": "YA_D1S2._SP",
+ "entries": [
+  {
+   "id": "YA_D1S2:0000",
+   "addr": "0x0000",
+   "ref": "0x0008",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "wai1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0045",
+   "addr": "0x0045",
+   "ref": "0x004d",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:00a4",
+   "addr": "0x00a4",
+   "ref": "0x00a8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:00b0",
+   "addr": "0x00b0",
+   "ref": "0x00d6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やあ、恵ちゃん。もう来てたんだね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:00de",
+   "addr": "0x00de",
+   "ref": "0x00f6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ずいぶん、早いなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0110",
+   "addr": "0x0110",
+   "ref": "0x0115",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:015d",
+   "addr": "0x015d",
+   "ref": "0x0165",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:016d",
+   "addr": "0x016d",
+   "ref": "0x017a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00629",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0182",
+   "addr": "0x0182",
+   "ref": "0x018e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うんっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:01aa",
+   "addr": "0x01aa",
+   "ref": "0x01b6",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンに、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:01c1",
+   "addr": "0x01c1",
+   "ref": "0x01e7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "少しでも早く会いたかったから……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:01ef",
+   "addr": "0x01ef",
+   "ref": "0x020b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "それじゃあ、行こうかっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:022b",
+   "addr": "0x022b",
+   "ref": "0x0230",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0261",
+   "addr": "0x0261",
+   "ref": "0x0269",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sea1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:029a",
+   "addr": "0x029a",
+   "ref": "0x02a2",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0305",
+   "addr": "0x0305",
+   "ref": "0x030d",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0315",
+   "addr": "0x0315",
+   "ref": "0x0322",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00597",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:033d",
+   "addr": "0x033d",
+   "ref": "0x034d",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンがこんな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0358",
+   "addr": "0x0358",
+   "ref": "0x037c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ステキなところを知ってるなんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0384",
+   "addr": "0x0384",
+   "ref": "0x03a2",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "思わなかったなっ。ふふっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:03c2",
+   "addr": "0x03c2",
+   "ref": "0x03c7",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:03f8",
+   "addr": "0x03f8",
+   "ref": "0x0400",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0429",
+   "addr": "0x0429",
+   "ref": "0x0431",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0439",
+   "addr": "0x0439",
+   "ref": "0x0446",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00622",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:044e",
+   "addr": "0x044e",
+   "ref": "0x0460",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "まあ、どこでも",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:047c",
+   "addr": "0x047c",
+   "ref": "0x0486",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンと",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0491",
+   "addr": "0x0491",
+   "ref": "0x04af",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "一緒なら、楽しいけどねっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:04cd",
+   "addr": "0x04cd",
+   "ref": "0x04d2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:051a",
+   "addr": "0x051a",
+   "ref": "0x051e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0526",
+   "addr": "0x0526",
+   "ref": "0x054c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それじゃあ、車で少し移動しようよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0554",
+   "addr": "0x0554",
+   "ref": "0x057a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "もっといい景色のところがあるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0594",
+   "addr": "0x0594",
+   "ref": "0x0599",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:05ca",
+   "addr": "0x05ca",
+   "ref": "0x05d2",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "sea3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0603",
+   "addr": "0x0603",
+   "ref": "0x060b",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:064b",
+   "addr": "0x064b",
+   "ref": "0x064f",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0657",
+   "addr": "0x0657",
+   "ref": "0x0677",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どう？　少し道を外れただけで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:067f",
+   "addr": "0x067f",
+   "ref": "0x06a3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これだけの景色が見られるんだよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:06ab",
+   "addr": "0x06ab",
+   "ref": "0x06c7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "知る人ぞ知る名所なんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:06e1",
+   "addr": "0x06e1",
+   "ref": "0x06e6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:072e",
+   "addr": "0x072e",
+   "ref": "0x0736",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:073e",
+   "addr": "0x073e",
+   "ref": "0x074b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00135",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0753",
+   "addr": "0x0753",
+   "ref": "0x0777",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "……こんな、いい景色を見てると、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:077f",
+   "addr": "0x077f",
+   "ref": "0x07a7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "前に旅行した時のこと、思い出すなあ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:07c1",
+   "addr": "0x07c1",
+   "ref": "0x07c6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:07f7",
+   "addr": "0x07f7",
+   "ref": "0x07ff",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0828",
+   "addr": "0x0828",
+   "ref": "0x0830",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0838",
+   "addr": "0x0838",
+   "ref": "0x0845",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00136",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:084d",
+   "addr": "0x084d",
+   "ref": "0x0875",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "友だちの佳澄と２人でね、卒業旅行した",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:087d",
+   "addr": "0x087d",
+   "ref": "0x0899",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ことがあるんだ。その時、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:08a1",
+   "addr": "0x08a1",
+   "ref": "0x08c5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "旅行先で好きな人ができてね……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:08df",
+   "addr": "0x08df",
+   "ref": "0x08e4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:08fe",
+   "addr": "0x08fe",
+   "ref": "0x0906",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:090e",
+   "addr": "0x090e",
+   "ref": "0x091b",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00137",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0923",
+   "addr": "0x0923",
+   "ref": "0x094b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "旅行先ではけっこう盛り上がってたんだ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0953",
+   "addr": "0x0953",
+   "ref": "0x0979",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "けど……帰ってから、相手の人がね、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0981",
+   "addr": "0x0981",
+   "ref": "0x09a7",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "なんだか冷めちゃったみたいで……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:09c1",
+   "addr": "0x09c1",
+   "ref": "0x09c6",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:09f7",
+   "addr": "0x09f7",
+   "ref": "0x09ff",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0a28",
+   "addr": "0x0a28",
+   "ref": "0x0a30",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0a38",
+   "addr": "0x0a38",
+   "ref": "0x0a45",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00138",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0a4d",
+   "addr": "0x0a4d",
+   "ref": "0x0a5f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "やだな、なんで",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0a7b",
+   "addr": "0x0a7b",
+   "ref": "0x0a8b",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンにこんな",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0a96",
+   "addr": "0x0a96",
+   "ref": "0x0abc",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "話ししてるんだろう。前に好きな人が",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0ac4",
+   "addr": "0x0ac4",
+   "ref": "0x0aec",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "いたなんて、私のこと、嫌いになった？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0b23",
+   "addr": "0x0b23",
+   "ref": "0x0b3b",
+   "box": "select",
+   "speaker": "",
+   "jp": "今、好きな人いるの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0b43",
+   "addr": "0x0b43",
+   "ref": "0x0b59",
+   "box": "select",
+   "speaker": "",
+   "jp": "どこまでいったの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0b61",
+   "addr": "0x0b61",
+   "ref": "0x0b73",
+   "box": "select",
+   "speaker": "",
+   "jp": "嫌いになったよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0be7",
+   "addr": "0x0be7",
+   "ref": "0x0beb",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0bf3",
+   "addr": "0x0bf3",
+   "ref": "0x0c09",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そんなことないよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0c11",
+   "addr": "0x0c11",
+   "ref": "0x0c33",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "それより、今好きな人はいるの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0c4d",
+   "addr": "0x0c4d",
+   "ref": "0x0c52",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0d57",
+   "addr": "0x0d57",
+   "ref": "0x0d61",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ya_sp4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0d7b",
+   "addr": "0x0d7b",
+   "ref": "0x0d85",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_sp4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0df3",
+   "addr": "0x0df3",
+   "ref": "0x0dfb",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0e03",
+   "addr": "0x0e03",
+   "ref": "0x0e10",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00139",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0e18",
+   "addr": "0x0e18",
+   "ref": "0x0e3e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "うふふっ。それはね、な・い・しょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0e46",
+   "addr": "0x0e46",
+   "ref": "0x0e6c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私って、わりと身近にいる人のこと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0e74",
+   "addr": "0x0e74",
+   "ref": "0x0e94",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "好きになりやすいのかも……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0eae",
+   "addr": "0x0eae",
+   "ref": "0x0eb3",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0ecd",
+   "addr": "0x0ecd",
+   "ref": "0x0ed5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0edd",
+   "addr": "0x0edd",
+   "ref": "0x0eea",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00140",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0ef2",
+   "addr": "0x0ef2",
+   "ref": "0x0f14",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あ、なんでもないっ。ねえ、もう",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0f1c",
+   "addr": "0x0f1c",
+   "ref": "0x0f42",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そろそろ帰ろうよ。早く乗らないと、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0f4a",
+   "addr": "0x0f4a",
+   "ref": "0x0f70",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "私が運転してひとりで帰っちゃうぞ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:0f8a",
+   "addr": "0x0f8a",
+   "ref": "0x0f8f",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:0fee",
+   "addr": "0x0fee",
+   "ref": "0x0ff6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:105a",
+   "addr": "0x105a",
+   "ref": "0x105e",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1066",
+   "addr": "0x1066",
+   "ref": "0x1086",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "その人と、どこまでいったの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:10a0",
+   "addr": "0x10a0",
+   "ref": "0x10a5",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:11aa",
+   "addr": "0x11aa",
+   "ref": "0x11b2",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:11ba",
+   "addr": "0x11ba",
+   "ref": "0x11c7",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00141",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:11cf",
+   "addr": "0x11cf",
+   "ref": "0x11f3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "そうねえ、お祭りを見に行ったり、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:11fb",
+   "addr": "0x11fb",
+   "ref": "0x1215",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "遺跡を見学したり……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:121d",
+   "addr": "0x121d",
+   "ref": "0x1235",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "あ、海にも行ったよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:124f",
+   "addr": "0x124f",
+   "ref": "0x1254",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:129c",
+   "addr": "0x129c",
+   "ref": "0x12a6",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "ya_sp4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:12c0",
+   "addr": "0x12c0",
+   "ref": "0x12ca",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_sp4",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:130a",
+   "addr": "0x130a",
+   "ref": "0x1312",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:131a",
+   "addr": "0x131a",
+   "ref": "0x1327",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00142",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:132f",
+   "addr": "0x132f",
+   "ref": "0x133f",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "くすくすっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:135b",
+   "addr": "0x135b",
+   "ref": "0x1365",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンが",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1370",
+   "addr": "0x1370",
+   "ref": "0x138c",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "考えてるようなとこへは、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1394",
+   "addr": "0x1394",
+   "ref": "0x13ac",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "行ってないよーだっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:13cc",
+   "addr": "0x13cc",
+   "ref": "0x13d1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1419",
+   "addr": "0x1419",
+   "ref": "0x141d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1425",
+   "addr": "0x1425",
+   "ref": "0x1447",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "どこまでって、そういう意味じゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:144f",
+   "addr": "0x144f",
+   "ref": "0x1475",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なかったんだけど……まあ、いいか。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:148f",
+   "addr": "0x148f",
+   "ref": "0x1494",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:14dc",
+   "addr": "0x14dc",
+   "ref": "0x14e4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:14ec",
+   "addr": "0x14ec",
+   "ref": "0x14f9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00143",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1501",
+   "addr": "0x1501",
+   "ref": "0x1523",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "ふふっ。どこだか知らないけど、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:152b",
+   "addr": "0x152b",
+   "ref": "0x1541",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今度連れてってね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:155b",
+   "addr": "0x155b",
+   "ref": "0x1560",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:157a",
+   "addr": "0x157a",
+   "ref": "0x1582",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:158a",
+   "addr": "0x158a",
+   "ref": "0x1597",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00144",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:159f",
+   "addr": "0x159f",
+   "ref": "0x15c5",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "今日は遅くならないうちに、そろそろ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:15cd",
+   "addr": "0x15cd",
+   "ref": "0x15f3",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "帰ろうよ。早く乗らないと、私が運転",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:15fb",
+   "addr": "0x15fb",
+   "ref": "0x1619",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "してひとりで帰っちゃうぞ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1633",
+   "addr": "0x1633",
+   "ref": "0x1638",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1697",
+   "addr": "0x1697",
+   "ref": "0x169f",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1703",
+   "addr": "0x1703",
+   "ref": "0x1707",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:170f",
+   "addr": "0x170f",
+   "ref": "0x1727",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うん、嫌いになった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1741",
+   "addr": "0x1741",
+   "ref": "0x1746",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1834",
+   "addr": "0x1834",
+   "ref": "0x183c",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1893",
+   "addr": "0x1893",
+   "ref": "0x189b",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:18a3",
+   "addr": "0x18a3",
+   "ref": "0x18b0",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00145",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:18b8",
+   "addr": "0x18b8",
+   "ref": "0x18d4",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "えっ……、ほ、ほんとに？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:18dc",
+   "addr": "0x18dc",
+   "ref": "0x1900",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "やっと安心してなんでも話せる人と",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1908",
+   "addr": "0x1908",
+   "ref": "0x1928",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "出会えたと思ってたのに……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1942",
+   "addr": "0x1942",
+   "ref": "0x1947",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1978",
+   "addr": "0x1978",
+   "ref": "0x1980",
+   "box": "resource:shcha",
+   "speaker": "",
+   "jp": "ya_3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:19a9",
+   "addr": "0x19a9",
+   "ref": "0x19b1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "矢作",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:19b9",
+   "addr": "0x19b9",
+   "ref": "0x19c6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V00146",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:19e1",
+   "addr": "0x19e1",
+   "ref": "0x19ff",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "クンって、そういう人だった",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1a0a",
+   "addr": "0x1a0a",
+   "ref": "0x1a30",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "んだ。今日はともかく帰るよ。送って",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1a38",
+   "addr": "0x1a38",
+   "ref": "0x1a5e",
+   "box": "dialogue",
+   "speaker": "矢作",
+   "jp": "くれるくらいはしてくれるんでしょ？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "YA_D1S2:1a7e",
+   "addr": "0x1a7e",
+   "ref": "0x1a83",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "YA_D1S2:1ae2",
+   "addr": "0x1ae2",
+   "ref": "0x1aea",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

@@ -1,0 +1,1295 @@
+{
+ "file": "AG_D2C1._SP",
+ "entries": [
+  {
+   "id": "AG_D2C1:0097",
+   "addr": "0x0097",
+   "ref": "0x00a1",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:00a9",
+   "addr": "0x00a9",
+   "ref": "0x00b6",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06102",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:00be",
+   "addr": "0x00be",
+   "ref": "0x00dc",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "楽しい時はあっという間ね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:00e4",
+   "addr": "0x00e4",
+   "ref": "0x0106",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "言っとくけどっ！　アンタと一緒",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:010e",
+   "addr": "0x010e",
+   "ref": "0x0132",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "だからってわけじゃないからねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:014c",
+   "addr": "0x014c",
+   "ref": "0x0151",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:016b",
+   "addr": "0x016b",
+   "ref": "0x0175",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:017d",
+   "addr": "0x017d",
+   "ref": "0x018a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06080",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0192",
+   "addr": "0x0192",
+   "ref": "0x01b2",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "それより、お腹すいちゃった。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:01ba",
+   "addr": "0x01ba",
+   "ref": "0x01d2",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "なんか食べに行こっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:01ec",
+   "addr": "0x01ec",
+   "ref": "0x01f1",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0239",
+   "addr": "0x0239",
+   "ref": "0x023d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0245",
+   "addr": "0x0245",
+   "ref": "0x0263",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そうだね、なにが食べたい？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:027d",
+   "addr": "0x027d",
+   "ref": "0x0282",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:02ca",
+   "addr": "0x02ca",
+   "ref": "0x02d4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:02dc",
+   "addr": "0x02dc",
+   "ref": "0x02e9",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06166",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:02f1",
+   "addr": "0x02f1",
+   "ref": "0x02ff",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "お寿司っ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0307",
+   "addr": "0x0307",
+   "ref": "0x0321",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "もっちろん、特上ねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0352",
+   "addr": "0x0352",
+   "ref": "0x036e",
+   "box": "select",
+   "speaker": "",
+   "jp": "特上寿司を食べに行こう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0376",
+   "addr": "0x0376",
+   "ref": "0x038c",
+   "box": "select",
+   "speaker": "",
+   "jp": "他のものにしない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0394",
+   "addr": "0x0394",
+   "ref": "0x03ac",
+   "box": "select",
+   "speaker": "",
+   "jp": "おいしい店知ってるよ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0409",
+   "addr": "0x0409",
+   "ref": "0x040d",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0415",
+   "addr": "0x0415",
+   "ref": "0x0437",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よし、特上寿司を食べに行こう！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0451",
+   "addr": "0x0451",
+   "ref": "0x0456",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:04ef",
+   "addr": "0x04ef",
+   "ref": "0x04f9",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0501",
+   "addr": "0x0501",
+   "ref": "0x050e",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06167",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0516",
+   "addr": "0x0516",
+   "ref": "0x053a",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "死にそうな顔して言わないでよっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0542",
+   "addr": "0x0542",
+   "ref": "0x0566",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "嘘よ、嘘、冗談に決ってるでしょ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:056e",
+   "addr": "0x056e",
+   "ref": "0x0590",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "アンタって給料低そうだもんね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:05aa",
+   "addr": "0x05aa",
+   "ref": "0x05af",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:05c9",
+   "addr": "0x05c9",
+   "ref": "0x05d3",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:05db",
+   "addr": "0x05db",
+   "ref": "0x05e8",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06168",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:05f0",
+   "addr": "0x05f0",
+   "ref": "0x0612",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "いいわよ、アンタに任せるから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:061a",
+   "addr": "0x061a",
+   "ref": "0x0640",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "そのかわり、美味しいお店じゃなきゃ",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0648",
+   "addr": "0x0648",
+   "ref": "0x065c",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "イヤだからねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0676",
+   "addr": "0x0676",
+   "ref": "0x067b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:06df",
+   "addr": "0x06df",
+   "ref": "0x06e3",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:06eb",
+   "addr": "0x06eb",
+   "ref": "0x0711",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "寿司は高いから、他のものにしない？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:072b",
+   "addr": "0x072b",
+   "ref": "0x0730",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0814",
+   "addr": "0x0814",
+   "ref": "0x081e",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0826",
+   "addr": "0x0826",
+   "ref": "0x0833",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06169",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:083b",
+   "addr": "0x083b",
+   "ref": "0x084f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "情けないわねっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0857",
+   "addr": "0x0857",
+   "ref": "0x0877",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "おごってくれるって言うから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:087f",
+   "addr": "0x087f",
+   "ref": "0x0895",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "期待してたのにっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:08af",
+   "addr": "0x08af",
+   "ref": "0x08b4",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:08fc",
+   "addr": "0x08fc",
+   "ref": "0x0900",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0908",
+   "addr": "0x0908",
+   "ref": "0x092c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "じゃ、おいしいお好み焼き食べる？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0946",
+   "addr": "0x0946",
+   "ref": "0x094b",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:09de",
+   "addr": "0x09de",
+   "ref": "0x09e8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:09f0",
+   "addr": "0x09f0",
+   "ref": "0x09fd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06170",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0a05",
+   "addr": "0x0a05",
+   "ref": "0x0a15",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "お好み焼き？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0a1d",
+   "addr": "0x0a1d",
+   "ref": "0x0a39",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ふざけんじゃないわよっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0a41",
+   "addr": "0x0a41",
+   "ref": "0x0a4d",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ケチっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0a67",
+   "addr": "0x0a67",
+   "ref": "0x0a6c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0ab4",
+   "addr": "0x0ab4",
+   "ref": "0x0ab8",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0ac0",
+   "addr": "0x0ac0",
+   "ref": "0x0ace",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "嘘だよっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0ad6",
+   "addr": "0x0ad6",
+   "ref": "0x0aea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "いい店あるんだ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0af2",
+   "addr": "0x0af2",
+   "ref": "0x0b04",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "そこへ行こう。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0b1e",
+   "addr": "0x0b1e",
+   "ref": "0x0b23",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0bb6",
+   "addr": "0x0bb6",
+   "ref": "0x0bc0",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0bc8",
+   "addr": "0x0bc8",
+   "ref": "0x0bd5",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06171",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0bdd",
+   "addr": "0x0bdd",
+   "ref": "0x0bf1",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "本当でしょうね？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0bf9",
+   "addr": "0x0bf9",
+   "ref": "0x0c1b",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ま、いいわ、信用してあげるっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0c23",
+   "addr": "0x0c23",
+   "ref": "0x0c35",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "行きましょっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0c4f",
+   "addr": "0x0c4f",
+   "ref": "0x0c54",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0cb8",
+   "addr": "0x0cb8",
+   "ref": "0x0cbc",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0cc4",
+   "addr": "0x0cc4",
+   "ref": "0x0ce8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "おいしい店知ってるんだけど……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0d02",
+   "addr": "0x0d02",
+   "ref": "0x0d07",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0deb",
+   "addr": "0x0deb",
+   "ref": "0x0df5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0dfd",
+   "addr": "0x0dfd",
+   "ref": "0x0e0a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06172",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0e12",
+   "addr": "0x0e12",
+   "ref": "0x0e1e",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "本当に？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0e26",
+   "addr": "0x0e26",
+   "ref": "0x0e48",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "どうせ、グルメガイドかなんかに",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0e50",
+   "addr": "0x0e50",
+   "ref": "0x0e66",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "載ってる店でしょ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0e80",
+   "addr": "0x0e80",
+   "ref": "0x0e85",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0eea",
+   "addr": "0x0eea",
+   "ref": "0x0ef4",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0efc",
+   "addr": "0x0efc",
+   "ref": "0x0f09",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06173",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:0f11",
+   "addr": "0x0f11",
+   "ref": "0x0f31",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "ま、おごってもらうんだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0f39",
+   "addr": "0x0f39",
+   "ref": "0x0f51",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "文句は言わないわよ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0f59",
+   "addr": "0x0f59",
+   "ref": "0x0f7d",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "そこでいいわ。早く行きましょっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:0f97",
+   "addr": "0x0f97",
+   "ref": "0x0f9c",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1054",
+   "addr": "0x1054",
+   "ref": "0x105c",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "cti3",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:10bb",
+   "addr": "0x10bb",
+   "ref": "0x10c5",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:10cd",
+   "addr": "0x10cd",
+   "ref": "0x10da",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06174",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:10e2",
+   "addr": "0x10e2",
+   "ref": "0x10f6",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "おいしかったっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:10fe",
+   "addr": "0x10fe",
+   "ref": "0x1118",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "もう、お腹いっぱいっ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1132",
+   "addr": "0x1132",
+   "ref": "0x1137",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:117f",
+   "addr": "0x117f",
+   "ref": "0x1183",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:118b",
+   "addr": "0x118b",
+   "ref": "0x1199",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "満足した？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:11b3",
+   "addr": "0x11b3",
+   "ref": "0x11b8",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:124b",
+   "addr": "0x124b",
+   "ref": "0x1255",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:125d",
+   "addr": "0x125d",
+   "ref": "0x126a",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06175",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1272",
+   "addr": "0x1272",
+   "ref": "0x1294",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "合格かな。やっぱりお寿司じゃ、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:129c",
+   "addr": "0x129c",
+   "ref": "0x12ba",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "こうはいかなかったもんね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:12d4",
+   "addr": "0x12d4",
+   "ref": "0x12d9",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:12f3",
+   "addr": "0x12f3",
+   "ref": "0x12fd",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1305",
+   "addr": "0x1305",
+   "ref": "0x1312",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06176",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:131a",
+   "addr": "0x131a",
+   "ref": "0x1340",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "でも、本当におごってくれるなんて、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1348",
+   "addr": "0x1348",
+   "ref": "0x136c",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "けっこうアンタって律義な人よね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1374",
+   "addr": "0x1374",
+   "ref": "0x1390",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "人は見かけによらないな。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:13aa",
+   "addr": "0x13aa",
+   "ref": "0x13af",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:13f7",
+   "addr": "0x13f7",
+   "ref": "0x13fb",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1403",
+   "addr": "0x1403",
+   "ref": "0x1423",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "（このコ、笑うとかわいいな）",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:143d",
+   "addr": "0x143d",
+   "ref": "0x1442",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:14d5",
+   "addr": "0x14d5",
+   "ref": "0x14df",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:14e7",
+   "addr": "0x14e7",
+   "ref": "0x14f4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06178",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:14fc",
+   "addr": "0x14fc",
+   "ref": "0x1514",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "あれ？　こんな時間？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:151c",
+   "addr": "0x151c",
+   "ref": "0x1534",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "今日は、もう帰るね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:153c",
+   "addr": "0x153c",
+   "ref": "0x1556",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "あんまり時間ないから。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1570",
+   "addr": "0x1570",
+   "ref": "0x1575",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:15bd",
+   "addr": "0x15bd",
+   "ref": "0x15c1",
+   "box": "empty",
+   "speaker": "",
+   "jp": "",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:15c9",
+   "addr": "0x15c9",
+   "ref": "0x15e3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "え、もう帰っちゃうの？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:15fd",
+   "addr": "0x15fd",
+   "ref": "0x1602",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:164a",
+   "addr": "0x164a",
+   "ref": "0x1654",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:165c",
+   "addr": "0x165c",
+   "ref": "0x1669",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06179",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1671",
+   "addr": "0x1671",
+   "ref": "0x167f",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "うん……。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1687",
+   "addr": "0x1687",
+   "ref": "0x16a7",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "親父がさ、うるさいんだよね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:16af",
+   "addr": "0x16af",
+   "ref": "0x16d3",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "また、誘ってくれてもいいからね。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:16ed",
+   "addr": "0x16ed",
+   "ref": "0x16f2",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1785",
+   "addr": "0x1785",
+   "ref": "0x178f",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1797",
+   "addr": "0x1797",
+   "ref": "0x17a4",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06180",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:17ac",
+   "addr": "0x17ac",
+   "ref": "0x17c6",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "何よっ、不満だっての？",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:17ce",
+   "addr": "0x17ce",
+   "ref": "0x17f6",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "私から誘っていいって言ってんだから、",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:17fe",
+   "addr": "0x17fe",
+   "ref": "0x181a",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "また、誘えばいいのよっ！",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:1834",
+   "addr": "0x1834",
+   "ref": "0x1839",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:189e",
+   "addr": "0x189e",
+   "ref": "0x18a8",
+   "box": "speaker",
+   "speaker": "",
+   "jp": "阿賀野",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:18b0",
+   "addr": "0x18b0",
+   "ref": "0x18bd",
+   "box": "voice",
+   "speaker": "",
+   "jp": "%v:V06181",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:18c5",
+   "addr": "0x18c5",
+   "ref": "0x18e3",
+   "box": "dialogue",
+   "speaker": "阿賀野",
+   "jp": "それじゃあね、バイバーイ。",
+   "en": "",
+   "status": ""
+  },
+  {
+   "id": "AG_D2C1:18fd",
+   "addr": "0x18fd",
+   "ref": "0x1902",
+   "box": "cls",
+   "speaker": "",
+   "jp": "[cls]",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "AG_D2C1:1978",
+   "addr": "0x1978",
+   "ref": "0x1980",
+   "box": "resource:loadbg",
+   "speaker": "",
+   "jp": "jyo1",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}
