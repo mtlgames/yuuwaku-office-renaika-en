@@ -1,0 +1,606 @@
+{
+ "entries": [
+  {
+   "id": "BUY:005f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やっぱりやめておこう",
+   "en": "On second thought, I'll pass."
+  },
+  {
+   "id": "BUY:00e5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "赤いスカーフ：プレゼント高級スカーフ４０００円",
+   "en": "Red Scarf: Gift[n]A high-class scarf[n]4,000 yen"
+  },
+  {
+   "id": "BUY:018c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バッグ：プレゼントＯＲＩＥのデザインしたバッグ２００００円",
+   "en": "Bag: Gift[n]A bag designed by ORIE[n]20,000 yen"
+  },
+  {
+   "id": "BUY:023f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ブランドスーツ：プレゼント伊国の有名ブランドのスーツ。６００００円",
+   "en": "Designer Suit: Gift[n]A suit by a famous Italian brand[n]60,000 yen"
+  },
+  {
+   "id": "BUY:02fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誘惑ドレス：プレゼントＨぽく過激。大胆カットで男心ゲット２５００００円",
+   "en": "Temptation Dress: Gift[n]Sexy and extreme. Bold cut wins men's hearts[n]250,000 yen"
+  },
+  {
+   "id": "BUY:03b9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "シルバーリング：プレゼント銀の指輪。若い娘に人気１００００円",
+   "en": "Silver Ring: Gift[n]A silver ring. Popular with young women[n]10,000 yen"
+  },
+  {
+   "id": "BUY:046e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "アクアマリング：プレゼントアクアマリンがついたリング５００００円",
+   "en": "Aquamaring: Gift[n]A ring set with an aquamarine[n]50,000 yen"
+  },
+  {
+   "id": "BUY:0527",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "オープンハート：プレゼントかわいいハート型のペンダント１０００００円",
+   "en": "Open Heart: Gift[n]A cute heart-shaped pendant[n]100,000 yen"
+  },
+  {
+   "id": "BUY:05e4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ダイヤの指輪：プレゼントブランド品で、高価。効果あり５０００００円",
+   "en": "Diamond Ring: Gift[n]Designer brand, expensive. It works[n]500,000 yen"
+  },
+  {
+   "id": "BUY:069f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スポーツタオル：プレゼントピカＱのキャラクターがついたタオル５０００円",
+   "en": "Sports Towel: Gift[n]A towel with the PikaQ character on it[n]5,000 yen"
+  },
+  {
+   "id": "BUY:075e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ムシムシロック：プレゼント音に反応して、踊る虫のおもちゃ２５００円",
+   "en": "Mushi Mushi Rock: Gift[n]A toy bug that dances to sound[n]2,500 yen"
+  },
+  {
+   "id": "BUY:0819",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誘惑パーティー７：プレゼント意中の相手にアタック！恋愛格闘ゲーム５８００円",
+   "en": "Temptation Party 7: Gift[n]Go after your crush! A romance fighting game[n]5,800 yen"
+  },
+  {
+   "id": "BUY:08dc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "村雨画集：プレゼントミステリアス画家村雨貴雄の風景画集７０００円",
+   "en": "Murasame Art Book: Gift[n]Landscapes by mystery painter Takao Murasame[n]7,000 yen"
+  },
+  {
+   "id": "BUY:0995",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ＳＱＥＥＤ３：プレゼントＳＱＥＥＤの最新アルバム。ポップス系３２００円",
+   "en": "SQEED 3: Gift[n]The latest album by SQEED. Pop[n]3,200 yen"
+  },
+  {
+   "id": "BUY:0a54",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "燃えろヒーロー：プレゼント響史郎がロックに初挑戦、自費で発売３２００円",
+   "en": "Burn, Hero!: Gift[n]Shiro Hibiki's first try at rock, self-released[n]3,200 yen"
+  },
+  {
+   "id": "BUY:0b13",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ジャズコレ：プレゼントジャズの名曲を集めたＣＤアルバム３２００円",
+   "en": "Jazz Collection: Gift[n]A CD album of classic jazz numbers[n]3,200 yen"
+  },
+  {
+   "id": "BUY:0bcc",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "パンジー：プレゼントパンジーの鉢植え４０００円",
+   "en": "Pansies: Gift[n]A pot of pansies[n]4,000 yen"
+  },
+  {
+   "id": "BUY:0c73",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バラの花束：プレゼント赤いバラ。派手８０００円",
+   "en": "Rose Bouquet: Gift[n]Red roses. Showy[n]8,000 yen"
+  },
+  {
+   "id": "BUY:0d1a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１輪の花：プレゼントものすごく貴重な花。高い９８００００円",
+   "en": "Single Flower: Gift[n]An extremely rare flower. Pricey[n]980,000 yen"
+  },
+  {
+   "id": "BUY:0dcd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "宇宙ドリンクＡ：プレゼント某国開発の健康清涼飲料水。宇宙の味３０００００円",
+   "en": "Space Drink A: Gift[n]A certain nation's health drink. Tastes of space[n]300,000 yen"
+  },
+  {
+   "id": "BUY:0e90",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "カニ玉四川風：プレゼント辛い味付けの中華料理。上海ガニ使用２００００円",
+   "en": "Sichuan Crab Omelet: Gift[n]Spicy Chinese dish made with Shanghai crab[n]20,000 yen"
+  },
+  {
+   "id": "BUY:0f4f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お化けの人形：プレゼント限定版で稲山ジュンの怖いＣＤ付き６０００円",
+   "en": "Ghost Doll: Gift[n]Limited edition, with a scary Jun Inayama CD[n]6,000 yen"
+  },
+  {
+   "id": "BUY:100a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "アクセサリー：プレゼント熱帯魚のアクセサリー。彩り鮮やか９０００円",
+   "en": "Accessory: Gift[n]A brightly colored tropical fish accessory[n]9,000 yen"
+  },
+  {
+   "id": "BUY:10c5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "馬のぬいぐるみ：プレゼント無敗の５冠馬ソウカイテイオーの商品１５０００円",
+   "en": "Plush Horse: Gift[n]Goods of Sokai Teio, unbeaten five-crown horse[n]15,000 yen"
+  },
+  {
+   "id": "BUY:1186",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ロイヤルカリン：プレゼントトレジアにもないレアカリンちゃん人形１８００００円",
+   "en": "Royal Karin: Gift[n]A rare Karin-chan doll even Treasia doesn't have[n]180,000 yen"
+  },
+  {
+   "id": "BUY:124b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "甘党ようかん：プレゼント稲屋の普通より１０倍甘いようかん３００円",
+   "en": "Sweet Tooth Yokan: Gift[n]Inaya's yokan, ten times sweeter than usual[n]300 yen"
+  },
+  {
+   "id": "BUY:1304",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "バーガーチップ：プレゼント激辛ハンバーガー風味のスナック菓子３００円",
+   "en": "Burger Chips: Gift[n]A snack that tastes like a super-spicy burger[n]300 yen"
+  },
+  {
+   "id": "BUY:13c1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "高級ネクタイ：アイテムブランドのもの。どこでも売っている８０００円",
+   "en": "Luxury Necktie: Item[n]A brand-name tie. Sold everywhere[n]8,000 yen"
+  },
+  {
+   "id": "BUY:147c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "好感触スーツ：アイテム面接で絶対勝てるリクルートスーツ１２００００円",
+   "en": "Good Impression Suit: Item[n]The job-hunting suit that wins any interview[n]120,000 yen"
+  },
+  {
+   "id": "BUY:1539",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ペアウォッチ：アイテム２対の腕時計。右手と左手に装備できる１０００００円",
+   "en": "Pair Watches: Item[n]Two watches. Equip one on each wrist[n]100,000 yen"
+  },
+  {
+   "id": "BUY:15fa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "モバイルリング：アイテム小さなボディに最新の情報機器が搭載２０００００円",
+   "en": "Mobile Ring: Item[n]The latest information device in a tiny body[n]200,000 yen"
+  },
+  {
+   "id": "BUY:16bb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "砂のつまった袋：アイテムただ突くだけで鍛練できるスポーツ用品８０００円",
+   "en": "Bag Full of Sand: Item[n]Sports gear. Just punch it to get in shape[n]8,000 yen"
+  },
+  {
+   "id": "BUY:177a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ロイヤルツアー：アイテム世界一周の観光旅行ボードゲーム５００００円",
+   "en": "Royal Tour: Item[n]A board game of sightseeing around the world[n]50,000 yen"
+  },
+  {
+   "id": "BUY:1835",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "金のツアパー：アイテム純金でできたボードゲーム。限定版１８００００円",
+   "en": "Golden Tourper: Item[n]A board game in pure gold. Limited edition[n]180,000 yen"
+  },
+  {
+   "id": "BUY:18f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "百科事典：アイテム最新情報がはいった百科事典全３０巻１５００００円",
+   "en": "Encyclopedia: Item[n]All the latest information in 30 volumes[n]150,000 yen"
+  },
+  {
+   "id": "BUY:19ad",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なれる八方美人：アイテム誰にでも愛されるためのマニュアル本６０００円",
+   "en": "Be Loved by Everyone: Item[n]A manual for being loved by one and all[n]6,000 yen"
+  },
+  {
+   "id": "BUY:1a6a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "小さな鉢植え：アイテム小さな花が咲いている鉢植え５０００円",
+   "en": "Small Potted Plant: Item[n]A potted plant with small flowers in bloom[n]5,000 yen"
+  },
+  {
+   "id": "BUY:1b1d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "大きな鉢植え：アイテムおしゃれな花。センスが良くなる１００００円",
+   "en": "Large Potted Plant: Item[n]Stylish flowers. Improves your taste[n]10,000 yen"
+  },
+  {
+   "id": "BUY:1bd6",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ルームフラワー：アイテム部屋いっぱいに花を敷くサービス４００００円",
+   "en": "Room Flowers: Item[n]A service that carpets your room in flowers[n]40,000 yen"
+  },
+  {
+   "id": "BUY:1c91",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "チノビタンＣ：アイテム頭がすっきりし、回転が良くなる４０００円",
+   "en": "Chinobitan C: Item[n]Clears your head and sharpens your wits[n]4,000 yen"
+  },
+  {
+   "id": "BUY:1d48",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "シャコビタンＤ：アイテム疲れ知らずで、付き合いが良くなる４０００円",
+   "en": "Shakobitan D: Item[n]Never get tired, and be better company[n]4,000 yen"
+  },
+  {
+   "id": "BUY:1e03",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ウンケル帝王液：アイテム元気が出て、運動したくなる４０００円",
+   "en": "Unkel Emperor Tonic: Item[n]Perks you up and makes you want to exercise[n]4,000 yen"
+  },
+  {
+   "id": "BUY:1eb8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "カルシーム剤：アイテム怒りを抑え、人に優しくなる８０００円",
+   "en": "Calseam Tablets: Item[n]Curbs anger and makes you kinder to others[n]8,000 yen"
+  },
+  {
+   "id": "BUY:1f6b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "パワーエキス：アイテム非常に高価なエキス。効果が高い１６６６０００円",
+   "en": "Power Extract: Item[n]An extremely expensive extract. Very potent[n]1,666,000 yen"
+  },
+  {
+   "id": "BUY:2028",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "やさいセット：アイテム無農薬野菜。泥付きで体によさそう４０００円",
+   "en": "Vegetable Set: Item[n]Pesticide-free, soil still on. Looks healthy[n]4,000 yen"
+  },
+  {
+   "id": "BUY:20e1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "エビ：アイテムむさぼりついて食べるとおいしいエビ８０００円",
+   "en": "Shrimp: Item[n]Shrimp that taste best when you tear into them[n]8,000 yen"
+  },
+  {
+   "id": "BUY:2194",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ブランド松坂牛：アイテムアリシア天城ブランドの付いた牛肉１２０００円",
+   "en": "Premium Matsusaka Beef: Item[n]Beef bearing the Alicia Amagi brand[n]12,000 yen"
+  },
+  {
+   "id": "BUY:2251",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "未来食：アイテム科学の力でおいしく体にいい食品。５１８０００円",
+   "en": "Future Food: Item[n]Tasty, healthy food by the power of science[n]518,000 yen"
+  },
+  {
+   "id": "BUY:2308",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "世界満願全席：アイテム世界の名料理。食べ過ぎで肥満に注意１５０００００円",
+   "en": "World Imperial Feast: Item[n]The world's great dishes. Beware of obesity[n]1,500,000 yen"
+  },
+  {
+   "id": "BUY:23c9",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "フグちゃん：アイテム河豚の人形。感触がよく、気持ちいい８０００円",
+   "en": "Fugu-chan: Item[n]A blowfish doll. Feels nice to the touch[n]8,000 yen"
+  },
+  {
+   "id": "BUY:2482",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "セクシーデビル：アイテムビニールのパンチ人形、ストレス発散用１８００００円",
+   "en": "Sexy Devil: Item[n]A vinyl punching doll for stress relief[n]180,000 yen"
+  },
+  {
+   "id": "BUY:2545",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "東京トレジャー：アイテム明日のサクセスを夢見る若者の情報誌３００円",
+   "en": "Tokyo Treasure: Item[n]A magazine for youths who dream of success[n]300 yen"
+  },
+  {
+   "id": "BUY:2600",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ゆうわく特選：アイテムストレス発散にもってこいの情報誌６００円",
+   "en": "Temptation Select: Item[n]A magazine that's perfect for stress relief[n]600 yen"
+  },
+  {
+   "id": "BUY:26b7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "大盛りスナック：アイテム５人で食べれる。食べ過ぎは体に毒５００円",
+   "en": "Jumbo Snack Pack: Item[n]Feeds five. Overeating is bad for you[n]500 yen"
+  },
+  {
+   "id": "BUY:2770",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お菓子の山：アイテム山盛りのお菓子。ムネヤケするかも１０００円",
+   "en": "Mountain of Sweets: Item[n]A heap of sweets. May cause heartburn[n]1,000 yen"
+  },
+  {
+   "id": "BUY:29fe",
+   "box": "yesno",
+   "speaker": "",
+   "jp": "これを買おうか",
+   "en": "Should I buy this?"
+  },
+  {
+   "id": "BUY:2ab0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ありゃ、お金が足りない",
+   "en": "Oops, I don't have enough money."
+  },
+  {
+   "id": "BUY:2c11",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ありゃ、もう持てないや",
+   "en": "Oops, I can't carry any more."
+  },
+  {
+   "id": "BUY:2d21",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっとはカッコ良くみえるかな。",
+   "en": "Maybe this'll make me look a little cooler."
+  },
+  {
+   "id": "BUY:2db2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なんだか社会人っぽさが出るかな。",
+   "en": "Maybe this'll make me look more like a working man."
+  },
+  {
+   "id": "BUY:2e89",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーローみたいでカッコいいぞ。",
+   "en": "Cool, I look like a hero."
+  },
+  {
+   "id": "BUY:2f18",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なかなかセンスがいいぞ。",
+   "en": "Now that's pretty good taste."
+  },
+  {
+   "id": "BUY:2fc4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これでちょっとは強くなるかな。",
+   "en": "Maybe this'll make me a little stronger."
+  },
+  {
+   "id": "BUY:3053",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "面白そうだけど頭も使いそうだ。",
+   "en": "Looks fun, but it'll take some brains too."
+  },
+  {
+   "id": "BUY:30e2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "友達を呼んで盛り上がろうかな。",
+   "en": "Maybe I'll invite some friends over and have a blast."
+  },
+  {
+   "id": "BUY:3194",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ぐおおおっさすがに重たいっ！でもこれだけ読めば頭もバッチリだ。",
+   "en": "Hnnngh, this really is heavy! But if I read all of it, my brain will be all set."
+  },
+  {
+   "id": "BUY:3272",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "これで誠意がにじみでるかな。",
+   "en": "Maybe this'll let my sincerity shine through."
+  },
+  {
+   "id": "BUY:32ff",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "みていると心がなごむなあ。",
+   "en": "Just looking at it soothes the heart."
+  },
+  {
+   "id": "BUY:338a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "部屋にかざるといいカンジだ。",
+   "en": "It looks nice in my room."
+  },
+  {
+   "id": "BUY:3417",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "心まできれいになりそう。",
+   "en": "I feel like even my heart will turn beautiful."
+  },
+  {
+   "id": "BUY:34c3",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あたまがさえてくるぞ。",
+   "en": "My head's getting clearer."
+  },
+  {
+   "id": "BUY:354a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "だれかと話したくてウズウズするぞ。",
+   "en": "I'm itching to talk to somebody."
+  },
+  {
+   "id": "BUY:35dd",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ああっなんだか走りまわりたい！",
+   "en": "Aah, I suddenly want to run all over the place!"
+  },
+  {
+   "id": "BUY:368f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "心が落ち着いてぼーっとしてくるぞ。あー、お花畑がとってもきれいだあ。",
+   "en": "My heart's so calm, I'm starting to space out. Aah, what a pretty field of flowers."
+  },
+  {
+   "id": "BUY:3773",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "からだ中から力がわいてくる！ああっ鼻血が止まらない！",
+   "en": "I can feel the power welling up all through me! Aah, my nose won't stop bleeding!"
+  },
+  {
+   "id": "BUY:3919",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっとだけ体が良くなった気がする。",
+   "en": "I feel just a little bit healthier."
+  },
+  {
+   "id": "BUY:39d1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "このキチン質が体に良いんだよな。みんなもカラごと食え、カラごと。",
+   "en": "The chitin is what's good for you. Eat them shell and all, everybody. Shell and all."
+  },
+  {
+   "id": "BUY:3ab1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "生が一番美味いんだよな。",
+   "en": "Raw is the tastiest way to eat it."
+  },
+  {
+   "id": "BUY:3b5d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "科学調味料がピリピリして刺激的だ。",
+   "en": "The chemical seasoning tingles. How stimulating."
+  },
+  {
+   "id": "BUY:3c13",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "美味いっ美味いぞお！。食べ過ぎておなかが苦しいぞ。",
+   "en": "Delicious! It's so delicious! I ate too much, and now my stomach hurts."
+  },
+  {
+   "id": "BUY:3ce5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "あっあああっ！　なんだか気持ちいい！",
+   "en": "Ah, aaah! This feels kind of nice!"
+  },
+  {
+   "id": "BUY:3dc0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ううっデビルッ、デビルー！はあはあ・・・・・。",
+   "en": "Ooh, Devil! Deviiil! *pant, pant*..."
+  },
+  {
+   "id": "BUY:3eb1",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "なになに・・・成程これはタメになる！",
+   "en": "Let's see here... I see, this is really useful!"
+  },
+  {
+   "id": "BUY:3f69",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "え、ウソー！。ホントにー？ウへへへへへ。",
+   "en": "What, no way! Seriously? Heh heh heh heh heh."
+  },
+  {
+   "id": "BUY:4077",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うっぷ。こりゃひでえ味。馬場の奴にも教えてやろう。",
+   "en": "Urp. This tastes awful. I'll have to tell Baba about it."
+  },
+  {
+   "id": "BUY:4149",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "うっぷ。不味くて食べきれない。カードだけ取って捨てちゃおう。",
+   "en": "Urp. It's too gross to finish. I'll just take the card and throw the rest away."
+  }
+ ]
+}

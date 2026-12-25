@@ -7,8 +7,7 @@ import re
 import subprocess
 import sys
 
-import font
-import scr
+import pages
 from check_rom import ROOT
 
 BOXES = ROOT / "docs/boxes.tsv"
@@ -25,22 +24,28 @@ def boxes():
 
 def strings():
     """Every string that gets translated."""
-    for path in [*sorted((ROOT / "script/scr").glob("*.json")), ROOT / "script/ini.json"]:
-        yield from (e for e in json.loads(path.read_text(encoding="utf-8"))["entries"] if not e["status"])
+    yield from pages.load()
+    yield from json.loads((ROOT / "script/ini.json").read_text(encoding="utf-8"))["entries"]
 
 
-def lines(text):
-    return [CONTROL.sub("", line) for line in re.split(r"\[n\]|\n", text.replace("[cls]", ""))]
+def lines(text, limit=0):
+    """Rows as the box shows them; text windows (with a limit) wrap at spaces."""
+    text = CONTROL.sub("", text.replace("[cls]", ""))
+    return pages.rows(text, limit) if limit else text.split("[n]")
+
+
+def wraps(box, limits):
+    return limits.get(box, 0) if box in pages.CALLS - {"select"} or box in ("dialogue", "yesno") else 0
 
 
 def problems(entries, limits):
     """One message per English line that is too wide or holds a character the font lacks."""
     out = []
     for e in entries:
-        for line in lines(e["en"]):
+        for line in lines(e["en"], wraps(e["box"], limits)):
             if e["box"] == "card_name":
                 continue  # drawn by the console's memory card screen, not by the game
-            if (px := font.width(line)) > limits.get(e["box"], 0):
+            if (px := pages.width(line)) > limits.get(e["box"], 0):
                 out.append(f'{e["id"]} {e["box"]}: {px} px, box holds {limits.get(e["box"], 0)}: {line}')
     return out
 
@@ -48,9 +53,10 @@ def problems(entries, limits):
 def main():
     entries = list(strings())
     TEXT.parent.mkdir(parents=True, exist_ok=True)
-    TEXT.write_text("".join("\t".join((e["id"], e["box"], *("\\n".join(lines(e[k])) for k in ("jp", "en")))) + "\n"
-                            for e in entries), encoding="utf-8")
-    bad = problems(entries, boxes())
+    limits = boxes()
+    TEXT.write_text("".join("\t".join((e["id"], e["box"], e["jp"], "\\n".join(lines(e["en"], wraps(e["box"], limits)))))
+                            + "\n" for e in entries), encoding="utf-8")
+    bad = problems(entries, limits)
     print("\n".join(bad[:40]) or f"{len(entries)} strings: every English line fits its box")
     gate = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/sk.py"), "boxes.py",
                            str(TEXT), str(BOXES), "--root", str(ROOT)]).returncode

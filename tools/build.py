@@ -4,7 +4,7 @@
     python -X utf8 tools/build.py --marker           every untranslated string becomes "<id> The quick brown fox..."
     python -X utf8 tools/build.py --marker --stress  ... and every dialogue line fills the box (buffer test)
     python -X utf8 tools/build.py --rulers           every string exactly as wide as docs/boxes.tsv says its box is
-    python -X utf8 tools/build.py --set ID=TEXT      override single strings (torture lines)
+    python -X utf8 tools/build.py --set ID=TEXT      override single units (script/pages), or strings with --marker
 Test builds go to build/marker.bin unless --out says otherwise.
 """
 import argparse
@@ -17,7 +17,11 @@ from pathlib import Path
 
 import check_rom
 import font
+import gfx
+import icons
+import pages
 import scr
+import tim
 import unpack
 import widths
 import yk
@@ -98,38 +102,103 @@ def english(entry, mark, stress, rulers, overrides):
         return ""
     if rulers and entry["box"] in rulers:
         return ruler(rulers[entry["box"]])
-    return entry["en"] or (marker(entry, stress) if mark else "")
+    return marker(entry, stress) if mark else ""
+
+
+def packed(raw, original):
+    """raw compressed like the packed file `original`, cached by content."""
+    path = CACHE / hashlib.sha1(raw).hexdigest()
+    if not path.is_file():
+        tmp = path.with_suffix(f".{hashlib.sha1(original).hexdigest()[:8]}")
+        tmp.write_bytes(yk.lz(raw, original[4:8]))
+        tmp.replace(path)
+    return path.read_bytes()
+
+
+def draw_group(group):
+    """{(archive, name): packed picture} of one gfx/<group>.tsv, or of the icon sheets."""
+    out = {}
+    if group == "icons":
+        sheets, table = icons.english()
+        new = {f"ICON0{n}": icons.packed(tim.entry("TIMSYS", f"ICON0{n}"), px) for n, px in sheets.items()} | {"PARTSTBL": table}
+        for name, raw in new.items():
+            out["TIMSYS", name] = packed(raw, tim.stored("TIMSYS", name))
+        return out
+    rows = gfx.spec(group)
+    pictures = gfx.Pictures(rows)
+    for image in dict.fromkeys(r.image for r in rows):
+        arc, name = image.split("/")
+        out[arc, name] = packed(tim.put(tim.entry(arc, name), pictures.draw(image)), tim.stored(arc, name))
+    return out
+
+
+def build_graphics(work):
+    """{archive file: path} with every redrawn picture."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    new = {}
+    with ProcessPoolExecutor() as pool:
+        for done in pool.map(draw_group, [*gfx.groups(), "icons"]):
+            new |= done
+    out = {}
+    for arc in sorted({a for a, _ in new}):
+        sec, entries = yk.read_arch_entries((FILES / f"{arc}.ARC").read_bytes())
+        entries = [(n, d, new.pop((arc, n.split(".")[0]), b)) for n, d, b in entries]
+        out[f"{arc}.ARC"] = work / f"{arc}.ARC"
+        out[f"{arc}.ARC"].write_bytes(yk.write_arch(entries, sec))
+    assert not new, f"no such pictures: {list(new)}"
+    return out
 
 
 def pack_script(job):
-    """(packed original, {offset: bytes}) -> packed script with the new strings, cached by content."""
-    packed, repl = job
-    raw = scr.rebuild_scrp(yk.unlz(packed), repl)
-    path = CACHE / hashlib.sha1(raw).hexdigest()
-    if not path.is_file():
-        tmp = path.with_suffix(f".{hashlib.sha1(packed).hexdigest()[:8]}")
-        tmp.write_bytes(yk.lz(raw, packed[4:8]))
-        tmp.replace(path)
-    return path.read_bytes()
+    """(packed original, stem, its strings, {offset: bytes} or {unit key: English}, box limits) -> packed script with
+    the new strings, cached by content. With limits, the second form: whole boxes (tools/pages.py)."""
+    blob, stem, entries, text, limits = job
+    raw = yk.unlz(blob)
+    strings, calls = pages.splices(stem, raw, entries, text, limits) if limits else (text, {})
+    if not strings and not calls:
+        return blob
+    return packed(scr.rebuild_scrp(raw, strings, calls), blob)
 
 
 def build_scripts(out, mark=False, stress=False, rulers=None, overrides=None):
     CACHE.mkdir(parents=True, exist_ok=True)
     overrides = dict(overrides or {})
     sec, entries = yk.read_arch_entries((FILES / "SCRIPT.ARC").read_bytes())
+    limits, units = None, {}
+    if not mark and not rulers:  # the translation: units, not strings
+        limits = widths.boxes()
+        units = pages.english() | {pages.key(u): overrides.pop(u["id"]) for u in pages.load() if u["id"] in overrides}
     jobs = {}
     for i, (name, _date, blob) in enumerate(entries):
-        doc = json.loads((ROOT / f"script/scr/{name[:-4]}.json").read_text(encoding="utf-8"))
-        repl = {int(e["addr"], 16): scr.encode_str(t) for e in doc["entries"]
-                if (t := english(e, mark, stress, rulers, overrides))}
-        for e in doc["entries"]:
+        stem = name[:-4]
+        doc = json.loads((ROOT / f"script/scr/{stem}.json").read_text(encoding="utf-8"))["entries"]
+        if limits:
+            if not scr.left_out(stem):
+                jobs[i] = (blob, stem, doc, units, limits)
+            continue
+        repl = {int(e["addr"], 16): scr.encode_str(t) for e in doc if (t := english(e, mark, stress, rulers, overrides))}
+        for e in doc:
             overrides.pop(e["id"], None)
         if repl:
-            jobs[i] = (blob, repl)
+            jobs[i] = (blob, stem, doc, repl, None)
     assert not overrides, f"unknown ids: {list(overrides)}"
     with ProcessPoolExecutor() as pool:
         done = dict(zip(jobs, pool.map(pack_script, jobs.values(), chunksize=8)))
     out.write_bytes(yk.write_arch([(n, d, done.get(i, b)) for i, (n, d, b) in enumerate(entries)], sec))
+    return out
+
+
+def build_ini(out):
+    """YUUWAKU.INI with the English memory card title: full width, the console's own screen draws it."""
+    (entry,) = json.loads((ROOT / "script/ini.json").read_text(encoding="utf-8"))["entries"]
+    data = (FILES / "YUUWAKU.INI").read_bytes()
+    if entry["en"]:
+        wide = "".join("　" if c == " " else chr(ord(c) + 0xFEE0) for c in entry["en"])
+        assert len(wide) <= 32, "a memory card title holds 32 characters"
+        old = scr.encode_str(entry["jp"])
+        assert data.count(old) == 1
+        data = data.replace(old, scr.encode_str(wide))
+    out.write_bytes(data)
     return out
 
 
@@ -142,7 +211,8 @@ def build(out_bin=OUT, **kw):
     return pack_disc(out_bin, {
         "SLPS_014.60": build_exe(work / "SLPS_014.60"),
         "SCRIPT.ARC": build_scripts(work / "SCRIPT.ARC", **kw),
-    })
+        "YUUWAKU.INI": build_ini(work / "YUUWAKU.INI"),
+    } | build_graphics(work))
 
 
 def main():

@@ -129,10 +129,64 @@ def parse_tables_raw(rest: bytes):
     return out
 
 
-def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> bytes:
+NAMES = ("name", "surename", "nickname")  # single strings; every other SVAR in a message is an array
+LOCALS = ("local_a", "local_b")  # a script's own strings 0 and 1 (op 73)
+
+
+def push_args(args, preset=False) -> tuple[list, dict[int, str]]:
+    """Instructions that push string arguments, as [(op, operands)], and {index: variable its 71 loads}.
+
+    args: [(joined, [bytes | variable name, ...])]. A joined argument is a heap string the script frees after the call;
+    a plain one is a single literal. A 22's operand is relative: how many bytes its string lies before it.
+    An array element's index is in register 0 before the call when
+    preset, else 0: it is loaded first, and the text is then joined in register 2.
+    """
+    out, svars = [], {}
+
+    def literal(reg, raw):
+        raw += b"\0"
+        out.append((0x10, struct.pack("<H", len(raw)) + raw))
+        out.append((0x22, (reg, len(raw))))
+
+    for joined, parts in args:
+        if not joined:
+            assert len(parts) < 2 and all(isinstance(p, bytes) for p in parts), parts
+            literal(0, b"".join(parts))
+        else:
+            arrays = {p for p in parts if isinstance(p, str) and p not in NAMES + LOCALS}
+            to = 0
+            if arrays:
+                (array,), to = arrays, 2
+                if not preset:
+                    out.append((0x21, bytes(5)))
+                svars[len(out)] = array
+                out.append((0x71, bytes(3)))
+            out.append((0x21, bytes([to]) + bytes(4)))
+            for p in parts or [b""]:
+                if isinstance(p, bytes):
+                    literal(1, p)
+                    out.append((0x78, bytes([to, 1])))
+                elif p in arrays:
+                    out.append((0x78, bytes([to, 0x80])))
+                else:
+                    out.append((0x21, b"\1" + bytes(4)))
+                    if p in LOCALS:
+                        out.append((0x73, bytes([LOCALS.index(p), 1])))
+                    else:
+                        svars[len(out)] = p
+                        out.append((0x71, b"\0\0\1"))
+                    out.append((0x78, bytes([to, 0x81])))
+            out.append((0x28, bytes([to])))
+            continue
+        out.append((0x28, b"\0"))
+    return out, svars
+
+
+def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None, calls: dict | None = None) -> bytes:
     """Rebuild a decompressed SCRP script, optionally replacing 0x10 string bodies.
 
-    `replacements`: {old_op10_pc: new_body_bytes_without_nul}.
+    `replacements`: {old_op10_pc: new_body_bytes_without_nul}. `calls`: {start_pc: (end_pc, args for push_args)}, the
+    instructions from start to end are replaced by ones that push those arguments (tools/pages.py).
     Rewrites all 0x22 string pointers, 0x11/0x12/0x13/0x15 jump targets, and NVAR/SVAR/FUNC offsets.
     """
     assert scr[:4] == b"SCRP" and scr[8:12] == b"CODE", scr[:16]
@@ -149,8 +203,23 @@ def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> by
     offset_map = {}
     new_pc = 0
     prepared = []
+    new_svars = {}  # name -> new operand offsets of the 71s in replaced calls
+    skip_to = 0
     for pc, op, a in ins:
+        if pc < skip_to:
+            continue
         offset_map[pc] = new_pc
+        if calls and pc in calls:
+            skip_to, args = calls[pc]
+            pushed, svars = push_args(args, preset=op == 0x71)
+            for i, (op2, a2) in enumerate(pushed):
+                if op2 == 0x22:
+                    a2 = bytes(a2[:1]) + struct.pack("<I", new_pc - a2[1])
+                if i in svars:
+                    new_svars.setdefault(svars[i], []).append(new_pc + 1)
+                prepared.append((None, op2, a2))
+                new_pc += 1 + len(a2)
+            continue
         if op == 0x10 and pc in repl:
             raw = repl[pc] + b"\0"
             assert len(raw) <= 0xFFFF, f"string too long at {pc:#x}: {len(raw)}"
@@ -162,9 +231,11 @@ def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> by
 
     # Emit rewritten code.
     new_code = bytearray()
-    for _pc, op, a in prepared:
+    for pc, op, a in prepared:
         new_code.append(op)
-        if op == 0x22:
+        if pc is None:
+            new_code += a
+        elif op == 0x22:
             reg = a[0]
             old_target = struct.unpack_from("<I", a, 1)[0]
             new_code.append(reg)
@@ -197,12 +268,14 @@ def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> by
         body = bytearray()
         for nm, refs in items:
             body += nm.encode("cp932") + b"\0"
-            for r in refs:
-                body += struct.pack("<I", offset_map[r - 1] + 1)
+            refs = [offset_map[r - 1] + 1 for r in refs if r - 1 in offset_map]
+            for r in sorted(refs + new_svars.pop(nm, [])) if tag == "SVAR" else refs:
+                body += struct.pack("<I", r)
             body += b"\0\0\0\0"
         body += trail
         size = len(body) + (8 if tag == "NVAR" else 0)
         new_rest += tag.encode("ascii") + struct.pack("<I", size) + body
+    assert not new_svars, f"variables this script does not use: {list(new_svars)}"
     new_rest += b"TERM"
 
     payload = b"CODE" + struct.pack("<I", 6 + len(new_code)) + hdr6 + bytes(new_code) + bytes(new_rest)
@@ -212,6 +285,13 @@ def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> by
 # Developer menus and tests: run by nothing, or only behind the native debugmode(), which always returns 0 (0x800187E4).
 DEBUG_SCRIPTS = set("""_DEBUG _CHKCHAR _FUNCTST _INITVAR _RUNSCR INITVAR K_TEST T_SHOW NU_TEST T_TUIKA CHA_ANIM ROL_TEST
 SE_TEST TXT_TEST CSRTST PROFILE WORKS SHOWPARA P_DEBUG E_DEBUG E_CHECK E_CHKN SAVE_DAT""".split())
+
+
+def left_out(stem):
+    """Scripts that stay byte for byte Japanese: developer screens, and Nao Agano's route (docs/decisions.md D10)."""
+    return stem in DEBUG_SCRIPTS or stem == "AG" or stem.startswith("AG_")
+
+
 # Strings stored in a script-local array: what the script does with it
 LOCAL_ARRAYS = {"SANPO": "scene", "SCHOOL": "school"}
 

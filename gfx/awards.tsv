@@ -1,0 +1,99 @@
+# Certificates and trophies. The second picture of each pair is the same card without (or with) the hero.
+TIMBG/S_AM2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_AM2	text	78,24,82,18	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=17	AM Gem
+TIMBG/S_AM2	erase	80,60,80,32	mask=dark:150 grow=0	-
+TIMBG/S_AM2	erase	80,60,80,32	mask=color:B4B4B4:50 grow=0	-
+TIMBG/S_AM2	erase	80,60,80,32	mask=color:DCDCDC:28 grow=0	-
+TIMBG/S_AM2	erase	80,93,82,14	mask=dark:150 grow=0	-
+TIMBG/S_AM2	erase	80,93,82,14	mask=color:B4B4B4:50 grow=0	-
+TIMBG/S_AM2	erase	80,93,82,14	mask=color:DCDCDC:28 grow=0	-
+TIMBG/S_AM2	erase	106,107,41,10	mask=dark:225 grow=0 by=fill:FFFFFF	-
+TIMBG/S_AM2	text	74,61,90,32	font=ArchivoNarrow size=8 wght=600 fill=202020 ss=4 lead=8	With your support, this|project was a success.|We honor your work and|hope for more to come.
+TIMBG/S_AM2	text	74,98,71,20	font=ArchivoNarrow size=8 wght=500 fill=606060 ss=1 lead=9 align=r	President, Treasia|Kaori Hosho
+TIMBG/S_AM	like	-	-	S_AM2
+TIMBG/S_GOODS2	like	-	-	S_AM2
+TIMBG/S_GOODS2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_GOODS2	text	73,24,94,18	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=17	Goods Gem
+TIMBG/S_GOODS	like	-	-	S_GOODS2
+TIMBG/S_BISIN2	like	-	-	S_AM2
+TIMBG/S_BISIN2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_BISIN2	text	73,24,94,18	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=17	Sales Gem
+TIMBG/S_BISINE	like	-	-	S_BISIN2
+TIMBG/S_PUBLI2	like	-	-	S_AM2
+TIMBG/S_PUBLI2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_PUBLI2	erase	74,37,92,22	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_PUBLI2	text	73,25,94,32	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=14 lead=13 valign=b	Public|Relations Gem
+TIMBG/S_PUBLIC	like	-	-	S_PUBLI2
+TIMBG/S_MANAG2	like	-	-	S_AM2
+TIMBG/S_MANAG2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_MANAG2	erase	74,37,92,22	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_MANAG2	text	73,25,94,32	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=14 lead=13 valign=b	Accounting|Gem
+TIMBG/S_MANAGE	like	-	-	S_MANAG2
+TIMBG/S_SECRE2	like	-	-	S_AM2
+TIMBG/S_SECRE2	erase	79,24,80,20	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_SECRE2	erase	74,37,92,22	mask=all grow=0 by=fill:FFFFFF	-
+TIMBG/S_SECRE2	text	73,25,94,32	font=Fredoka wght=600 fill=8C7820-D2BE46 edge=FFFFFF:1 size=14 lead=13 valign=b	Secretarial|Section Gem
+TIMBG/S_SECRET	like	-	-	S_SECRE2
+TIMBG/S_NEW2	erase	0,0,320,19	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_NEW2	erase	0,19,65,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_NEW2	erase	173,19,147,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_NEW2	erase	65,19,108,111	mask=all grow=0 by=green:S_DIREC2,S_BOSS2,S_BEST2	-
+TIMBG/S_NEW2	keep	-	poly=75,136;75,33;162,33;162,136	-
+TIMBG/S_NEW2	erase	77,34,84,48	mask=pale:138:64 grow=0 by=unblend:FFFFFF:0.48	-
+TIMBG/S_NEW2	erase	77,34,84,48	mask=color:875F30:75 grow=0 by=median:7	-
+TIMBG/S_NEW2	erase	92,103,53,28	mask=dark:175 grow=1 by=rows	-
+TIMBG/S_NEW2	text	92,103,53,11	font=ArchivoNarrow size=8 wght=600 fill=101010 ss=1	Department
+TIMBG/S_NEW2	text	87,115,63,12	font=ArchivoNarrow size=9 wght=700 fill=101010 ss=1	Rookie Award
+TIMBG/S_NEW2	text	166,12,150,74	font=Anton size=27 lead=33 fill=FFFFFF	Department|Rookie Award
+TIMBG/S_NEW	like	158,88,46,66	-	S_NEW2
+TIMBG/S_DIREC2	erase	0,0,320,19	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_DIREC2	erase	0,19,65,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_DIREC2	erase	173,19,147,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_DIREC2	erase	65,19,108,111	mask=all grow=0 by=green:S_NEW2,S_BOSS2,S_BEST2	-
+TIMBG/S_DIREC2	keep	-	poly=75,136;75,33;162,33;162,136	-
+TIMBG/S_DIREC2	erase	77,34,84,64	mask=pale:138:64 grow=0 by=unblend:FFFFFF:0.48	-
+TIMBG/S_DIREC2	erase	77,34,84,64	mask=color:875F30:75 grow=0 by=median:7	-
+TIMBG/S_DIREC2	erase	85,102,66,30	mask=dark:175 grow=1 by=rows	-
+TIMBG/S_DIREC2	text	85,102,66,11	font=ArchivoNarrow size=8 wght=600 fill=101010 ss=1	Department
+TIMBG/S_DIREC2	text	80,114,76,12	font=ArchivoNarrow size=9 wght=700 fill=101010 ss=1	Chief's Award
+TIMBG/S_DIREC2	text	166,12,150,74	font=Anton size=27 lead=33 fill=FFFFFF	Department|Chief's Award
+TIMBG/S_DIRECT	like	158,88,46,66	-	S_DIREC2
+TIMBG/S_BOSS2	erase	0,0,320,19	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_BOSS2	erase	0,19,65,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_BOSS2	erase	173,19,147,150	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_BOSS2	erase	65,19,108,111	mask=all grow=0 by=green:S_NEW2,S_DIREC2,S_BEST2	-
+TIMBG/S_BOSS2	keep	-	poly=71,136;71,41;84,41;87,31;97,25;118,24;137,25;147,31;149,41;163,41;163,136	-
+TIMBG/S_BOSS2	erase	74,27,87,80	mask=pale:122:50 grow=0 by=unblend:FFFFFF:0.39	-
+TIMBG/S_BOSS2	erase	74,27,87,80	mask=all grow=0 by=median:9	-
+TIMBG/S_BOSS2	keep	-	poly=110,33;123,33;130,42;128,66;124,70;124,95;131,103;103,103;110,95;108,70;104,64;104,42	-
+TIMBG/S_BOSS2	erase	84,107,66,24	mask=all grow=0 by=fill:C4C2AC	-
+TIMBG/S_BOSS2	text	86,108,63,11	font=ArchivoNarrow size=8 wght=600 fill=101010 ss=1	Department
+TIMBG/S_BOSS2	text	84,120,66,11	font=ArchivoNarrow size=8 wght=700 fill=101010 ss=1	Kaori Hosho Award
+TIMBG/S_BOSS2	text	166,12,150,74	font=Anton size=27 lead=33 fill=FFFFFF	Kaori Hosho|Award
+TIMBG/S_BOSS	like	158,88,46,66	pair=S_AM:S_AM2	S_BOSS2
+TIMBG/S_BEST2	erase	10,28,56,74	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_BEST2	erase	172,28,140,74	mask=all grow=0 by=from:S_AM2	-
+TIMBG/S_BEST2	erase	66,30,18,70	mask=light:190 grow=2	-
+TIMBG/S_BEST2	erase	66,30,18,70	mask=color:5090E0:120 grow=2	-
+TIMBG/S_BEST2	erase	66,30,18,70	mask=color:D89000:110 grow=2	-
+TIMBG/S_BEST2	erase	66,30,18,70	mask=color:90C0F0:90 grow=2	-
+TIMBG/S_BEST2	erase	154,30,18,70	mask=light:190 grow=2	-
+TIMBG/S_BEST2	erase	154,30,18,70	mask=color:5090E0:120 grow=2	-
+TIMBG/S_BEST2	erase	154,30,18,70	mask=color:D89000:110 grow=2	-
+TIMBG/S_BEST2	erase	154,30,18,70	mask=color:90C0F0:90 grow=2	-
+TIMBG/S_BEST2	erase	84,34,70,62	mask=light:190 grow=1	-
+TIMBG/S_BEST2	erase	84,34,70,62	mask=color:5090E0:120 grow=1	-
+TIMBG/S_BEST2	erase	84,34,70,62	mask=color:D89000:110 grow=1	-
+TIMBG/S_BEST2	erase	84,34,70,62	mask=color:90C0F0:90 grow=1	-
+TIMBG/S_BEST2	text	14,34,296,62	font=Anton size=46 xscale=1.12 fill=4A90D8-E8A010 edge=FFFFFF:2 shadow=205020:2,2	Treasia Gem
+TIMBG/S_BEST	like	158,88,46,66	-	S_BEST2
+TIMBG/S_EIKEN	erase	0,10,320,84	mask=color:F80000:130 grow=2	-
+TIMBG/S_EIKEN	erase	128,90,22,52	mask=color:0050C0:120 grow=1	-
+TIMBG/S_EIKEN	text	6,10,308,86	font=Anton size=34 lead=40 xscale=1.3 fill=F80000	Eiken|Special Grade
+TIMBG/S_EIKEN	text	116,100,40,30	font=Fredoka size=11 wght=600 fill=0050C0 edge=FFFFFF:1 lead=11 rot=12	blah|blah
+TIMBG/S_HISYO	erase	8,14,306,78	mask=color:F80000:130 grow=1	-
+TIMBG/S_HISYO	text	6,10,308,86	font=Anton size=34 lead=40 xscale=1.3 fill=F80000	Secretary|Special Grade
+TIMBG/S_JKING	erase	14,14,296,80	mask=color:00FFD8:120 grow=2	-
+TIMBG/S_JKING	text	6,10,308,86	font=Anton size=52 xscale=1.3 fill=00FFD8	Gym King
+TIMBG/S_ESTE	erase	10,16,300,80	mask=color:F80000:140 grow=2	-
+TIMBG/S_ESTE	text	6,12,308,86	font=Anton size=52 xscale=1.2 fill=F80000	Bright Eyes

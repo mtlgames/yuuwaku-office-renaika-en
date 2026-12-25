@@ -1,7 +1,16 @@
-"""check.py: the repo's one-command check (tests; the text lint joins in phase 6). The pre-commit hook runs this."""
+"""check.py: the repo's one-command check: tests, text lint, line widths, graphics tools. The pre-commit hook runs this."""
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.exit(subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"], cwd=ROOT).returncode)
+CHECKS = ["-m pytest -q tests", "tools/batches.py lint", "tools/widths.py", "tools/gfx.py --selftest", "tools/tim.py --selftest",
+          "tools/icons.py draw"]
+running = [(c, subprocess.Popen([sys.executable, "-X", "utf8", *c.split()], cwd=ROOT, text=True, encoding="utf-8",
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)) for c in CHECKS]
+bad = 0
+for command, process in running:
+    out = process.communicate()[0].strip()
+    bad += process.returncode != 0
+    print(f"{'ok  ' if process.returncode == 0 else 'FAIL'} {command}: {out if process.returncode else out[-200:]}")
+sys.exit(bad != 0)

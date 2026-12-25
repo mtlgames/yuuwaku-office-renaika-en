@@ -1,0 +1,46 @@
+{
+ "entries": [
+  {
+   "id": "CARDCHK:00a1",
+   "box": "yesno",
+   "speaker": "",
+   "jp": "メモリーカードがフォーマット / されていません / フォーマットしますか？",
+   "en": "The memory card is not formatted. Format it?"
+  },
+  {
+   "id": "CARDCHK:017f",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "フォーマット中です",
+   "en": "Formatting..."
+  },
+  {
+   "id": "CARDCHK:0217",
+   "box": "yesno",
+   "speaker": "",
+   "jp": "メモリーカードにセーブデータ / が、ありません / セーブデータを作りますか？",
+   "en": "There is no save data on the memory card. Create save data?"
+  },
+  {
+   "id": "CARDCHK:02f9",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブデータを作成中です",
+   "en": "Creating save data..."
+  },
+  {
+   "id": "CARDCHK:0544",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "フォーマットに失敗しました",
+   "en": "Formatting failed."
+  },
+  {
+   "id": "CARDCHK:06d0",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "セーブデータの作成に / 失敗しました",
+   "en": "Failed to create save data."
+  }
+ ]
+}

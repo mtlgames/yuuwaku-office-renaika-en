@@ -73,6 +73,34 @@ W_CELLS     equ 0x58
 .org 0x80020D10                 ; ... and is 19 cells wide (was 18)
     addiu   a3, zero, 19
 
+.org 0x80016214                 ; message: one argument per line, an empty one takes no line (tools/pages.py)
+    lw      a0, 0(s1)
+    jal     msg_line
+    addiu   s0, s0, 1
+    sltu    v0, s0, s3
+    bnez    v0, 0x80016214
+    addiu   s1, s1, 4
+    b       0x80016264
+    addiu   a1, zero, 0x2CE
+.org 0x80016370                 ; monologue: the same
+    lw      a0, 0(s0)
+    jal     msg_line
+    addiu   s1, s1, 1
+    sltu    v0, s1, s2
+    bnez    v0, 0x80016370
+    addiu   s0, s0, 4
+    b       0x800163C0
+    addiu   a1, zero, 0x2CE
+.org 0x80016498                 ; monologue0: the same
+    lw      a0, 0(s0)
+    jal     msg_line
+    addiu   s1, s1, 1
+    sltu    v0, s1, s2
+    bnez    v0, 0x80016498
+    addiu   s0, s0, 4
+    b       0x800164E8
+    addiu   a1, zero, 0x2CE
+
 .org 0x80020FC4                 ; list lines
     jal     str_list
 .org 0x80024C0C                 ; speaker name
@@ -523,6 +551,32 @@ inpname_alloc:
     addiu   sp, sp, 0x18
     j       VRAM_ALLOC
     move    a0, s0
+
+; message, monologue: "%m" (new line, or wait on row 3) and the string to the text window; nothing for "". a0 = string
+msg_line:
+    addiu   sp, sp, -0x18
+    lbu     v0, 0(a0)
+    sw      ra, 0x10(sp)
+    beqz    v0, @@ret
+    sw      a0, 0x14(sp)
+    lui     a3, 0x8009
+    jal     @@send
+    addiu   a3, a3, -0x7F40     ; "%m"
+    jal     @@send
+    lw      a3, 0x14(sp)
+@@ret:
+    lw      ra, 0x10(sp)
+    nop
+    jr      ra
+    addiu   sp, sp, 0x18
+@@send:
+    lui     a0, 0x8009
+    lw      a0, -0x7354(a0)     ; window object, its first word = message handler
+    li      a1, 0x2CE
+    lw      v0, 0(a0)
+    nop
+    jr      v0
+    move    a2, zero
 
 .if org() > OLDDRAW_END
     .error "string code runs into live code"

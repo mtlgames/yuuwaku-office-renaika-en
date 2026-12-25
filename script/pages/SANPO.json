@@ -1,0 +1,592 @@
+{
+ "entries": [
+  {
+   "id": "SANPO:0023",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "散歩はどこに行こうかな",
+   "en": "Where should I go for my walk?"
+  },
+  {
+   "id": "SANPO:01b8",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "児童公園でも行って見ようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the kids' park. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:023f",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "喫茶店でも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the coffee shop. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:02c4",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "競馬場でも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the racetrack. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:0349",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "神社でも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the shrine. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:03cc",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "並木道でも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the tree-lined avenue. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:0451",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "レジャービルでも行って見ようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the leisure building. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:04dc",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "池でも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the pond. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:055d",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "ファーストフードでも行ってみようか / お金をつかう気もないし / だれかに会えるかも知れないな",
+   "en": "Maybe I'll go to the fast food place. I don't feel like spending money, and I might run into someone."
+  },
+  {
+   "id": "SANPO:0661",
+   "box": "yesno",
+   "speaker": "",
+   "jp": "[sanposcene]に行こうかな",
+   "en": "Should I go to the [sanposcene]?"
+  },
+  {
+   "id": "SANPO:06da",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "やめた、考え直そう。",
+   "en": "No, let me think again."
+  },
+  {
+   "id": "SANPO:0760",
+   "box": "monologue0",
+   "speaker": "",
+   "jp": "今日は[sanposcene]に行こう",
+   "en": "Today I'll go to the [sanposcene]."
+  },
+  {
+   "id": "SANPO:0b34",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "児童公園",
+   "en": "Kids' Park"
+  },
+  {
+   "id": "SANPO:0b54",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "喫茶店",
+   "en": "Coffee Shop"
+  },
+  {
+   "id": "SANPO:0b72",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "競馬場",
+   "en": "Racetrack"
+  },
+  {
+   "id": "SANPO:0b90",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "神社",
+   "en": "Shrine"
+  },
+  {
+   "id": "SANPO:0bac",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "並木道",
+   "en": "Avenue"
+  },
+  {
+   "id": "SANPO:0be8",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "レジャー[n]ビル前",
+   "en": "Leisure[n]Building"
+  },
+  {
+   "id": "SANPO:0c0f",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "池",
+   "en": "Pond"
+  },
+  {
+   "id": "SANPO:0c29",
+   "box": "svar:scene",
+   "speaker": "",
+   "jp": "ファースト[n]フード",
+   "en": "Fast Food[n]Place"
+  },
+  {
+   "id": "SANPO:0d88",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が悪の怪人「スギノキカフン」と戦っている。・・・春だなぁ。",
+   "en": "Shiro Hibiki, the Wandering Hero, is fighting the evil monster \"Cedar Pollen\". ...Ah, spring."
+  },
+  {
+   "id": "SANPO:0e40",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は暑いな。子供達も噴水の中に入って水浴びしているよ。ちょっと、うらやましいな・・・。",
+   "en": "It's hot today. The kids are splashing around in the fountain. I'm a little jealous..."
+  },
+  {
+   "id": "SANPO:0efe",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "公園で秋祭りの準備をしている。いつやるのかな？楽しみだ。",
+   "en": "They're getting the park ready for the autumn festival. I wonder when it is? I can't wait."
+  },
+  {
+   "id": "SANPO:0f9c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "児童公園で無許可のフリーマーケットをやっている。掘り出し物ないかな？",
+   "en": "There's an unlicensed flea market in the kids' park. Any hidden treasures, I wonder?"
+  },
+  {
+   "id": "SANPO:1046",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年もヒーロー響史郎が怪人と戦っている。ずいぶん暖かくなったなぁ。",
+   "en": "Shiro Hibiki the hero is fighting a monster again this year. It's gotten a lot warmer."
+  },
+  {
+   "id": "SANPO:10ee",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年は、海パンを用意してみたけど、さすがに噴水で水浴びはできないな。今度は、涼しいところに行きたいな。",
+   "en": "I brought swim trunks this year, but I can't really splash around in a fountain. Next time I want to go somewhere cool."
+  },
+  {
+   "id": "SANPO:11ba",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スポーツの秋だな。運動でもしよう。とりあえず、競歩で、公園１０周を３セットだ。",
+   "en": "Autumn is the season for sports. Time for some exercise. For starters, race walking: ten laps of the park, three sets."
+  },
+  {
+   "id": "SANPO:126e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お金をかけずにのんびりできるけれど、何もすることがないな・・・。せめて、リフレッシュできるといいけど",
+   "en": "It's a nice way to relax for free, but there's nothing to do here... I hope I can at least refresh myself."
+  },
+  {
+   "id": "SANPO:14a8",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ちょっと、お腹が空いたな。ここの”ご飯サンド”はご飯をパンではさんだボリューム満点のメニューだ。",
+   "en": "I'm a little hungry. The \"Rice Sandwich\" here is a hugely filling dish: rice between two slices of bread."
+  },
+  {
+   "id": "SANPO:156e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、マスターから、何か紙切れを受け取っている。・・・夏だなぁ。",
+   "en": "Shiro Hibiki, the Wandering Hero, is being handed some slip of paper by the owner. ...It must be summer."
+  },
+  {
+   "id": "SANPO:162a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ミートソース”を頼んでみた。焼き肉にソースがかかった料理だ。焼き肉のタレで食べた方がおいしそうだ",
+   "en": "I tried the \"Meat Sauce\". It's grilled meat with sauce poured on it. I think barbecue sauce would've been tastier."
+  },
+  {
+   "id": "SANPO:16f2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ライスカレー”を頼んでみた。やっぱり、カレーの上にご飯がのっていた。",
+   "en": "I tried the \"Rice Curry\". Sure enough, the rice was on top of the curry."
+  },
+  {
+   "id": "SANPO:179e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”ピラフセット”を頼んでみた。コーヒーとライスがセットでついてきたボリューム満点だが、おかずがない。",
+   "en": "I tried the \"Pilaf Set\". It came with coffee and a side of rice. Very filling, but there's nothing to go with it."
+  },
+  {
+   "id": "SANPO:1868",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "”アメリカンコーヒー”を頼んでみた。英語をしゃべりながら、マスターが、ついでいる。笑い方が乾いている。",
+   "en": "I tried the \"American Coffee\". The owner speaks English while he pours it. His laugh is rather dry."
+  },
+  {
+   "id": "SANPO:1934",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、ヒーローカレーを食べている。食欲の秋だ。",
+   "en": "Shiro Hibiki, the Wandering Hero, is eating a Hero Curry. Autumn, the season of hearty appetites."
+  },
+  {
+   "id": "SANPO:19de",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "誰もつっこまないが、ここのメニューは少しおかしい。今、気になっているのは”お好み飲茶ランチセット”だ。",
+   "en": "Nobody ever points it out, but the menu here is a bit odd. Right now I'm curious about the \"Okonomi Dim Sum Lunch Set\"."
+  },
+  {
+   "id": "SANPO:1c1a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日は、Ｇ－１だ。今まで学生で、馬券は買えなかったけど、ちょっと挑戦してみようかな。",
+   "en": "There's a G1 race today. I couldn't buy betting tickets as a student, but maybe I'll give it a try."
+  },
+  {
+   "id": "SANPO:1cd4",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日はナイター競馬をやっている。開催まで、時間はあるから、ゆっくりと考えよう。",
+   "en": "There's night racing on today. It's a while until it starts, so I'll take my time and think it over."
+  },
+  {
+   "id": "SANPO:1d88",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ジョッキーの名前にさすらいのヒーロー響史郎の名前が入っている。悪の気配がする。少し気になるな・・・",
+   "en": "Shiro Hibiki, the Wandering Hero, is on the list of jockeys. I sense evil afoot. It bothers me a little..."
+  },
+  {
+   "id": "SANPO:1e50",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の１年を決める大勝負のレースだ。競馬新聞で勉強した成果を出すぞ！とりあえず１－２に１００円！",
+   "en": "This is the big race that decides my whole year. Time to put all that racing paper study to use! 100 yen on 1-2!"
+  },
+  {
+   "id": "SANPO:1f16",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "Ｇ－１レースをやっている。予想屋の親父が１－２を、美人の予想屋は１－４をすすめている。１－４だな。",
+   "en": "A G1 race is on. The old tipster says 1-2, and the beautiful lady tipster says 1-4. 1-4 it is."
+  },
+  {
+   "id": "SANPO:1fde",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "間違えて買った馬券が大当たりだ！でも、損得は無し。ツいているのかなぁ？",
+   "en": "The ticket I bought by mistake is a big winner! But I only broke even overall. Does that count as lucky?"
+  },
+  {
+   "id": "SANPO:208a",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、馬券を買っている。悪の気配がする。少し気になるな・・・",
+   "en": "Shiro Hibiki, the Wandering Hero, is buying a betting ticket. I sense evil afoot. It bothers me a little..."
+  },
+  {
+   "id": "SANPO:2142",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今日も１年を決める大勝負のレースだ。今までの成果を試すぞ！とりあえず３－４に２００円！",
+   "en": "Another big race today that decides my whole year. Time to test all I've learned! For starters, 200 yen on 3-4!"
+  },
+  {
+   "id": "SANPO:236e",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "会社に入って、何もかも新しいことばかりだ。とりあえず、ビジネスマンは体が資本。健康について拝んでいこう。",
+   "en": "Everything's been new since I joined the company. A businessman's body is his capital, so I'll pray for good health."
+  },
+  {
+   "id": "SANPO:243c",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の夏は暑そうだから、夏バテしないように、健康について、拝んでいこう。",
+   "en": "It looks like it'll be a hot summer this year. I'll pray for good health, so the heat doesn't wear me out."
+  },
+  {
+   "id": "SANPO:24ea",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "食欲の秋だ。おいしいものがいっぱいあるから、食べ過ぎに注意して、健康について拝んでいこう。",
+   "en": "Autumn, the season of hearty appetites. So much good food around! I'll try not to overeat, and pray for good health."
+  },
+  {
+   "id": "SANPO:25aa",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この時期、何かと飲む機会が多いからなとにかく、健康第一。拝んでいこう。",
+   "en": "There are lots of chances to go drinking at this time of year. Health comes first, though. I'll say a prayer for it."
+  },
+  {
+   "id": "SANPO:2656",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "社会に出て、２年目の春が来た。２年目のジンクスで体に故障が出ないように健康について拝もう。",
+   "en": "My second spring as a working man. I'll pray for good health, so the second-year jinx doesn't break my body down."
+  },
+  {
+   "id": "SANPO:2716",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この頃、雨が多くてジメジメしているな病気にならないように気をつけなきゃ。健康について、拝んでいこう。",
+   "en": "It's been so rainy and damp lately. I have to be careful not to get sick. I'll pray for good health."
+  },
+  {
+   "id": "SANPO:27e0",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が悪の怪人「コガラシ」と戦っている。こんな時は、健康について拝もう。",
+   "en": "Shiro Hibiki, the Wandering Hero, is fighting the evil monster \"Icy Wind\". At times like this, I pray for good health."
+  },
+  {
+   "id": "SANPO:28a2",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "受験シーズンが近いな。この神社は、学問の神様がまつられているらしい。健康について拝んで御利益があるかな",
+   "en": "Exam season is near. They say this shrine is home to the god of learning. Will it do any good to pray for health here?"
+  },
+  {
+   "id": "SANPO:2adf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "暖かくなってきたなぁ。ただ、のんびり歩くのもたまにはいいよね。",
+   "en": "It's gotten warmer. It's nice to just stroll along slowly once in a while."
+  },
+  {
+   "id": "SANPO:2b83",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "よく見ると、この並木道は虫が多いな虫の嫌いな女の子は、ここは嫌いかも。",
+   "en": "Looking closely, there are a lot of bugs on this tree-lined avenue. Girls who hate bugs might not like it here."
+  },
+  {
+   "id": "SANPO:2c2f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎が落ち葉を集めている。ボランティアで掃除をしているのかな？悪の気配がする。不安だ・・・。",
+   "en": "The hero Shiro Hibiki is gathering fallen leaves. Is he cleaning up as a volunteer? I sense evil afoot. I'm worried..."
+  },
+  {
+   "id": "SANPO:2cfb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "結構、寒いな・・・。今度から、Ｔシャツで来るのはやめよう。",
+   "en": "It's pretty cold... I'd better stop coming here in a T-shirt."
+  },
+  {
+   "id": "SANPO:2d9b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "春だなぁ。さっきから、あくびが止まらない。暖かくなってきたなぁ。ねむいなぁ。",
+   "en": "It's spring. I haven't been able to stop yawning. It's gotten so warm. I'm so sleepy."
+  },
+  {
+   "id": "SANPO:2e4d",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "今年の夏は猛暑で、みんな結構、薄着で、目の保養になるな。でも、日射病になっちゃうかも・・・。",
+   "en": "This summer's scorching, and everyone's dressed lightly. A feast for the eyes! But I might get sunstroke..."
+  },
+  {
+   "id": "SANPO:2f0f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "運動の季節だ。ジョギングしている人がいっぱいいる。俺もジョギング仲間に入ろうかな。新たな出会いがあるかも。",
+   "en": "It's the season for sports. There are lots of people out jogging. Maybe I'll join them. I might meet someone new."
+  },
+  {
+   "id": "SANPO:2fdf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "道行く人、みんなが不思議な目で俺を見ている。やはり、この時期Ｔシャツで出歩くのはやめよう。",
+   "en": "Everyone passing by is giving me strange looks. I really should stop going out in a T-shirt at this time of year."
+  },
+  {
+   "id": "SANPO:393f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "お、ゲームセンターの景品に人気の”ポケＱ”のぬいぐるみがあるぞ。レッツトライだ！",
+   "en": "Oh, the arcade has those popular \"Poke-Q\" plushies as prizes. Let's try!"
+  },
+  {
+   "id": "SANPO:39f5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ゲーセンの”ポケＱ”のぬいぐるみが全然減らない。追加で仕入れているのか？それとも、アームが弱すぎるのかな。",
+   "en": "The pile of \"Poke-Q\" plushies at the arcade never shrinks. Do they keep restocking it? Or is the claw just too weak?"
+  },
+  {
+   "id": "SANPO:3ac5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ゲーセンの”ポケＱ”のぬいぐるみにお金を投下し続けている人がいる。でも、取れていない・・・。",
+   "en": "Someone keeps pouring money into the machine with the \"Poke-Q\" plushies at the arcade. But they haven't won one..."
+  },
+  {
+   "id": "SANPO:3b87",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ヒーロー響史郎が、ゲーセンの店員と戦っている。”ポケＱ”のぬいぐるみが欲しいのかな？",
+   "en": "The hero Shiro Hibiki is fighting with an arcade attendant. Does he want a \"Poke-Q\" plushie?"
+  },
+  {
+   "id": "SANPO:3c41",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人でビリヤードをやろう。この地道な努力がＮＯ．１ハスラーへの道だ。",
+   "en": "I'll shoot some pool by myself. This steady effort is the road to becoming the No. 1 hustler."
+  },
+  {
+   "id": "SANPO:3ceb",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人でボーリングをやろう。この地道な努力がプロボウラーへの道だ。",
+   "en": "I'll go bowling by myself. This steady effort is the road to becoming a pro bowler."
+  },
+  {
+   "id": "SANPO:3d91",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人で映画を見よう。この地道な努力が映画評論家への道だ。",
+   "en": "I'll watch a movie by myself. This steady effort is the road to becoming a film critic."
+  },
+  {
+   "id": "SANPO:3e2f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "ビルにカラオケボックスも入っている。この時期、飲む機会も多いし、１人で練習しよう。",
+   "en": "There's a karaoke place in the building too. This is the season for drinking parties, so I'll practice by myself."
+  },
+  {
+   "id": "SANPO:4057",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "多くのカップルがボートに乗っている。そのうち、俺も誰かと乗りたいな。",
+   "en": "Lots of couples are out in the boats. I'd like to ride in one with somebody someday too."
+  },
+  {
+   "id": "SANPO:40f5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "釣り人が多いな。俺もやろうかな。のんびり時間が過ごせていいかも。この前、ワニが釣れたって話もあるし。",
+   "en": "Lots of people are fishing. Maybe I should too. It'd be a relaxing way to spend time. I hear someone caught a crocodile."
+  },
+  {
+   "id": "SANPO:41bf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "紅葉の季節だ。近々、区役所主催のちびっ子写生大会が有るって話だ。俺も参加しようかな。",
+   "en": "It's the season of autumn leaves. I hear the ward office is holding a kids' sketching contest soon. Maybe I'll enter."
+  },
+  {
+   "id": "SANPO:4279",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "何か、寒々しいな。こんな時、１人で池に来ても、寂しくなるだけだな。今度は、誰かと来よう。",
+   "en": "It looks kind of bleak. Coming to the pond alone at a time like this just makes me lonely. I'll bring someone next time."
+  },
+  {
+   "id": "SANPO:4337",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "１人で何も考えずボートに乗ってみた。ベタな言い方をすれば「ボートにぼーっと乗っている」という感じだ。",
+   "en": "I took a boat out alone, with nothing on my mind. To make the obvious joke, I'm just \"drifting off\" in a boat."
+  },
+  {
+   "id": "SANPO:4401",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池の周りで、屋台が出ている。あ、トレジアの広報部の部長が店を出している。アルバイトかな？",
+   "en": "There are food stalls around the pond. Oh, the head of Treasia's Public Relations is running one. A side job, maybe?"
+  },
+  {
+   "id": "SANPO:44bf",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "池で、さすらいのヒーロー響史郎がワニと戦っている。僕らのヒーローは水中でも戦えるんだ。",
+   "en": "In the pond, Shiro Hibiki, the Wandering Hero, is fighting a crocodile. Our hero can fight underwater too!"
+  },
+  {
+   "id": "SANPO:457b",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "さすらいのヒーロー響史郎が、凍った池の上を調査している。あっ！　落ちた・・・。",
+   "en": "Shiro Hibiki, the Wandering Hero, is investigating the ice on the frozen pond. Ah! He fell in..."
+  },
+  {
+   "id": "SANPO:479f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "フレッシュマンキャンペーンだ。応募券で新入社員グッズがもらえる。早速、ポテトを食べて応募だ。",
+   "en": "It's the New Recruit Campaign. You can get new employee goods with the coupons. I'll eat some fries and enter right away."
+  },
+  {
+   "id": "SANPO:4861",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "サマーキャンペーンだ。応募券で海で遊べるグッズがもらえる。早速、コーヒーを飲んで応募だ。",
+   "en": "It's the Summer Campaign. You can get beach goods with the coupons. I'll drink some coffee and enter right away."
+  },
+  {
+   "id": "SANPO:491f",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "秋の行楽キャンペーンだ。応募券で行楽用品がもらえる。早速、ハンバーガーを食べて応募だ。",
+   "en": "It's the Autumn Outing Campaign. You can get outing goods with the coupons. I'll eat a hamburger and enter right away."
+  },
+  {
+   "id": "SANPO:49db",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "スキーキャンペーンだ。応募券でスキーグッズがもらえる。早速、チキンを食べて応募だ。",
+   "en": "It's the Ski Campaign. You can get ski goods with the coupons. I'll eat some chicken and enter right away."
+  },
+  {
+   "id": "SANPO:4a93",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "新しいバイトの娘が入った。なかなかかわいい。ちょっと通おうかな。",
+   "en": "There's a new part-time girl working here. She's pretty cute. Maybe I'll start coming here regularly."
+  },
+  {
+   "id": "SANPO:4b39",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "この前のバイトの娘はやめたらしい。今度はおばさんに代わった。・・・。ちょっとさびしい。",
+   "en": "It seems that part-time girl from before quit. A middle-aged lady has taken her place. ... I'm a little sad."
+  },
+  {
+   "id": "SANPO:4bf5",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "店内でヒーローショーをやっている。さすらいのヒーロー響史郎が、魔法使いのピエロと戦っている。",
+   "en": "There's a hero show on in the restaurant. Shiro Hibiki, the Wandering Hero, is fighting a wizard clown."
+  },
+  {
+   "id": "SANPO:4cb7",
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "店内でヒーローショーをやっている。さすらいのヒーロ響史郎が、白髪の髭を生やした総統と戦っている",
+   "en": "There's a hero show on in the restaurant. Shiro Hibiki, the Wandering Hero, is fighting a white-bearded supreme leader."
+  }
+ ]
+}
