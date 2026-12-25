@@ -10,10 +10,12 @@ image = archive/name (TIMBG/SUCCESS). Options are `key=value` pairs separated by
          mask=all | light:T | dark:T (brightness 0-255) | color:RRGGBB:DIST | sat:T | pale:T:S (light, and
          max - min channel at most S)      default all
          also=...  a second mask, added;  grow=N  widen the mask by N px (default 1)
+         poly=X,Y;X,Y;..  a filled outline instead of box and mask;  but=X,Y;..  never inside that outline (`/` = next outline)
          by=inpaint (default) | fill:RRGGBB | copy:DX,DY (the pixels at that offset) | from:NAME (same place, other image)
             | tint:NAME (same place, other image with the same pattern in another colour)
+            | band:Y,H (the same column in rows Y to Y+H-1, repeated: vertical wood grain)
             | green:NAME,.. (the first of those pictures that shows bare green background there; the rest inpainted)
-            | median:N (N x N median, N odd: smooths leftover outlines) | unblend:RRGGBB:A (take away a layer of that colour laid over the picture with opacity A) | rows (each row blends its left and right neighbours: plain or gradient paper)
+            | median:N (N x N median, N odd: smooths leftover outlines) | unblend:RRGGBB:A[:N] (take away a layer of that colour laid over the picture with opacity A; N = then inpaint N px along the mask's border, needs but=) | rows (each row blends its left and right neighbours: plain or gradient paper)
   text   set the text in the box. font=NAME (fonts/NAME.ttf)  size=PX  wght=N (variable fonts)
          fill=RRGGBB[-RRGGBB..] (vertical gradient)  edge=RRGGBB:W  edge2=RRGGBB:W (outside edge)
          shadow=RRGGBB:DX,DY[:BLUR]  align=l|c|r  valign=t|m|b  lead=PX (line pitch)  xscale=F  track=PX  rot=DEG
@@ -77,9 +79,7 @@ def masked(img, row, grow):
     """Full-size mask of a row's box."""
     full = np.zeros(img.shape[:2], bool)
     if "poly" in row.opts:
-        canvas = Image.new("1", (img.shape[1], img.shape[0]))
-        ImageDraw.Draw(canvas).polygon([tuple(map(int, p.split(","))) for p in row.opts["poly"].split(";")], fill=1)
-        return np.array(canvas)
+        return outline(img, row.opts["poly"])
     x, y, w, h = row.box
     area = img[y:y + h, x:x + w]
     m = mask_of(area, row.opts.get("mask", "all"))
@@ -88,7 +88,16 @@ def masked(img, row, grow):
     if grow:
         m = cv2.dilate(m.astype(np.uint8), np.ones((2 * grow + 1,) * 2, np.uint8)).astype(bool)
     full[y:y + h, x:x + w] = m
+    if "but" in row.opts:
+        full &= ~outline(img, row.opts["but"])
     return full
+
+
+def outline(img, shapes):
+    canvas = Image.new("1", (img.shape[1], img.shape[0]))
+    for shape in shapes.split("/"):
+        ImageDraw.Draw(canvas).polygon([tuple(map(int, p.split(","))) for p in shape.split(";")], fill=1)
+    return np.array(canvas)
 
 
 def erase(img, row, original):
@@ -105,12 +114,17 @@ def erase(img, row, original):
         img[ys, xs] = img[ys + dy, xs + dx]
     elif how == "from":
         img[m] = original(row.image.split("/")[0] + "/" + arg)[m]
-    elif how == "tint":  # colours fitted on the outer 10 px, which must be bare pattern in both
-        other = np.c_[original(row.image.split("/")[0] + "/" + arg).reshape(-1, 3), np.ones(m.size)].astype(float)
+    elif how == "tint":  # colours looked up on the outer 10 px, which must be bare pattern in both
+        other = original(row.image.split("/")[0] + "/" + arg).astype(int)
         rim = np.ones(m.shape, bool)
         rim[10:-10, 10:-10] = False
-        c = np.linalg.lstsq(other[rim.reshape(-1)], original(row.image)[rim].astype(float), rcond=None)[0]
-        img[m] = (other @ c)[m.reshape(-1)].round().clip(0, 255)
+        seen, here = np.unique(other[rim], axis=0), original(row.image)[rim].astype(float)
+        means = np.array([here[(other[rim] == c).all(-1)].mean(0) for c in seen])
+        img[m] = means[((other[m][:, None] - seen) ** 2).sum(-1).argmin(1)].round()
+    elif how == "band":
+        y0, h = map(int, arg.split(","))
+        ys, xs = np.nonzero(m)
+        img[ys, xs] = img[y0 + (ys - y0) % h, xs]
     elif how == "green":
         for name in arg.split(","):
             other = original(row.image.split("/")[0] + "/" + name).astype(int)
@@ -122,8 +136,14 @@ def erase(img, row, original):
     elif how == "median":
         img[m] = cv2.medianBlur(img, int(arg))[m]
     elif how == "unblend":
-        c, a = arg.split(":")
+        c, a, *rim = arg.split(":")
+        if rim:  # the letters' soft edges have another opacity: inpaint them
+            m = cv2.medianBlur(m.astype(np.uint8), 3)
+            wide, slim = (f(m, np.ones((3, 3), np.uint8), iterations=int(rim[0])) for f in (cv2.dilate, cv2.erode))
+            m, edge = m > 0, (wide > slim) & ~outline(img, row.opts["but"])
         img[m] = ((img[m] - float(a) * colour(c)) / (1 - float(a))).round().clip(0, 255)
+        if rim:
+            img = cv2.inpaint(img, edge.astype(np.uint8), 2, cv2.INPAINT_TELEA)
     elif how == "rows":
         for y in np.flatnonzero(m.any(1)):
             good = np.flatnonzero(~m[y])

@@ -19,7 +19,8 @@ CHAPTERS = ROOT / "work/qa/story/chapters"
 DOCS = ("docs/style-reference.md", "docs/synopsis.md", "glossary.md")
 SCOPE = """Notes for this project: variables such as [name], [nickname] and [mochi] are filled in by the game; [n] is a line
 break; ` / ` in the Japanese marks the original's line ends. The hero has no speaker name. Lines of one scene can be
-alternatives after a choice, so neighbours need not answer each other. Nao Agano's route is left in Japanese on purpose.
+alternatives after a choice, so neighbours need not answer each other. Nao Agano's route and her profile (svar:profaga)
+are left in Japanese on purpose, and lines about Amane at school or in her swimsuit (HI_N1B1:28d7) are neutral on purpose.
 Report real problems only; a line you merely would have put differently is not an issue. Answer with the report itself;
 everything you need stands in this file."""
 

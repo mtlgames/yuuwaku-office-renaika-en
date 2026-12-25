@@ -115,7 +115,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | セクシーデビル | Sexy Devil | | item | |
 | 東京トレジャー | Tokyo Treasure | | item | |
 | ゆうわく特選 | Temptation Select | | item | |
-| クッキリお目目 / くっきりお目目 | Bright Eyes | | item, Karin-chan accessory | Big Bright Eyes |
+| クッキリお目目 / くっきりお目目 | Bright Eyes | | licence, Men's Beauty Salon | Big Bright Eyes |
 | ジムキング | Gym King | | gym licence | |
 | 英会話教室 | English Conversation Class | | | |
 | ビジネススクール | Business School | | also lower case in dialogue | |

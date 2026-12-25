@@ -13,7 +13,7 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Translated and reviewed (9,435 text boxes); in-game check not finished. Nao Agano's route stays in Japanese: she is a high school student in a romance with an adult |
+| Dialogue / story | Translated and reviewed (9,401 text boxes); in-game check not finished. Nao Agano's route stays in Japanese: she is a high school student in a romance with an adult |
 | Menus, system messages, name entry | Translated |
 | Graphics with text | Redrawn in English; the title logo stays Japanese (no official English title) |
 | Opening movie, credits | Name cards and credits in English |
