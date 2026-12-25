@@ -29,7 +29,8 @@ def ensure_unpacked():
 
 @pytest.mark.skipif(not ROM.is_file(), reason="no dump")
 def test_disc_identity(tmp_path):
-    out = build.build(tmp_path / "yuuwaku-office-renaika_en.bin")
+    build.check_rom.check()
+    out = build.pack_disc(tmp_path / "yuuwaku-office-renaika_en.bin")
     assert out.with_suffix(".cue").is_file()
     assert out.stat().st_size == ROM.stat().st_size
     with open(out, "rb") as f:

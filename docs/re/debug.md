@@ -7,12 +7,13 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
 
 - Script VM: `exec` native at 0x800592C0; its `jal strcpy` at 0x800592D4 takes the script name in `a1`.
 - `*0x80183690` = running script context, starting with the loaded script's name (stays absent if the load fails).
-- Boot: `main` (0x80012348) runs `MAIN` -> `fd_start` (`FD_START`: `fd_init1`, `fd_init2`, `fd_init0`, `cardchk`,
-  title) -> back in the day loop `FD_MAIN`, which opens the message window and HUD, then runs `comrun1`/`comrun2`
-  and the events.
-- The warp renames calls (`hook.asm`, placed at 0x8000C000): `fd_start` -> `fd_init1`, `initvar` -> `fd_main`,
-  `FD_MAIN`'s `fd_start` -> `fd_init2`, `comrun1`/`comrun2` -> the scene. It presses circle past the first-day
-  greeting. Without the inits events hang on NOW LOADING; without `FD_MAIN` they draw no message window.
+- Boot: `main` (0x80012348) runs `MAIN` -> `FD_MAIN` -> `fd_start` (`FD_START`: `fd_init1`, `fd_init2`, `fd_init0`,
+  `cardchk`, title), then `FD_MAIN`'s day loop opens the message window and HUD and runs `comrun1`/`comrun2` and the
+  events. `MAIN` restarts, with all variables cleared, when `FD_MAIN` returns.
+- The warp renames calls (`hook.asm`, placed at 0x8000C000): `fd_start` -> `fd_init1`, then `fd_init2` (a temporary jump
+  makes `FD_MAIN` run that call twice), `comrun1`/`comrun2` -> the scene. It presses circle past the first-day
+  greeting. Without the inits events hang on NOW LOADING; without `FD_MAIN` they draw no message window. Until phase 5
+  `fd_init2` never ran, so names, items and lists were empty.
 - A scene runs on new-game variables (`fd_init0`'s date table is skipped): event scripts that branch on affection,
   date or flags take the default branch. Set the variables in warp.lua if a branch must be shown. A scene with no
   background of its own stays on the NOW LOADING picture.
@@ -31,6 +32,13 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
 - The viewer runs `HO_OP_1` (it opens its own window), rewrites its first message block's end to jump back to the block's start, and swaps
   in 3 strings per pass (`msghook.asm` at 0x8000C300). Other boxes (`select`, `monologue`, menus) are not covered:
   reach those through their scenes.
+
+## Lists, heap, own text
+- `tools/debug/list.lua` (needs `--debugger`): any script string array in the game's list window. Usage in its header.
+- `tools/debug/heap.lua`: lowest free heap of a run. Usage in its header.
+- `view.py --text "..."` shows typed text in the message box; it needs a disc with the original `HO_OP_1`
+  (`build.py` with no English yet, or the dump), because it patches that script by offset.
+- Profile and awards windows: warp to `PROFILE` / `WORKS`, switch all flags on, then the first entry.
 
 ## Not built
 - Save editor: the warp reaches every script, so no edited save is needed yet; no `--sav-cases` run.

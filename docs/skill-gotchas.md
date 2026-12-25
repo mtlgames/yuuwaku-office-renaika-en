@@ -5,3 +5,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/setup.md`: `emu.py --selfcheck` at the default 900 frames fails on a PS1 game that ignores Start during its loading screen and logos; take a `--shot-every 300 --sheet` run first and pass a `--frames` that lands in the opening movie.
 - `references/emulator-qa.md`: a warp flag that only proves the hook ran passes for a scene that never loaded; latch it on game state the loader writes (and run one nonexistent scene as a negative control).
 - `references/emulator-qa.md`: `scene_states.py` cannot pass `--debugger` to emu.py, so PS1 `warp.lua` can't use `L.on_exec`; patch a data table or a not-yet-run instruction from `L.on_frame` instead.
+- `references/emulator-qa.md`: a warp whose proof shots look right can still skip half the game's init scripts (names, items and lists were empty for 206 scenes); log the script names that really ran once, and open one list window.
+- `references/emulator-qa.md`: a `--route` keeps the button queue busy even while idle, so presses queued by a warp script wait for it; save a state at the scene and run the route from there.
+- `references/pipeline.md` §Marker: fill each string to exactly the box table's limit and end it in `|` (`build.py --rulers`); one tour then proves every limit and found 4 wrong ones that ids alone had hidden.
+- `references/platform-ps1.md`: armips keeps `.open`'s input file locked, so two builds at once fail; copy the EXE per build.
+- `references/platform-ps1.md`: armips `addiu` with an immediate over 0x7FFF assembles as a negative number, no warning; compare SJIS codes with `li` + `subu`.

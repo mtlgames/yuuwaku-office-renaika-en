@@ -209,6 +209,13 @@ def rebuild_scrp(scr: bytes, replacements: dict[int, bytes] | None = None) -> by
     return b"SCRP" + struct.pack("<I", len(payload)) + payload
 
 
+# Developer menus and tests: run by nothing, or only behind the native debugmode(), which always returns 0 (0x800187E4).
+DEBUG_SCRIPTS = set("""_DEBUG _CHKCHAR _FUNCTST _INITVAR _RUNSCR INITVAR K_TEST T_SHOW NU_TEST T_TUIKA CHA_ANIM ROL_TEST
+SE_TEST TXT_TEST CSRTST PROFILE WORKS SHOWPARA P_DEBUG E_DEBUG E_CHECK E_CHKN SAVE_DAT""".split())
+# Strings stored in a script-local array: what the script does with it
+LOCAL_ARRAYS = {"SANPO": "scene", "SCHOOL": "school"}
+
+
 def classify_script(name: str, scr: bytes) -> list[dict]:
     """Extract and classify every 0x10 instruction in a decompressed SCRP script.
 
@@ -351,6 +358,7 @@ def classify_script(name: str, scr: bytes) -> list[dict]:
             stack.clear()
             last_svar = None
 
+    stem = name.split(".")[0]
     # Finalize box / speaker / status for every entry.
     for ent in entries:
         jp = ent["jp"]
@@ -400,11 +408,15 @@ def classify_script(name: str, scr: bytes) -> list[dict]:
                 ent["status"] = "" if has_jp else "data"
         elif cons[0] == "svar":
             sname = cons[1]
+            if sname == "?":  # element of a script-local string array
+                sname = LOCAL_ARRAYS.get(stem, sname)
             ent["box"] = f"svar:{sname}"
             ent["status"] = "" if has_jp else "data"
 
-        # Safety net: never drop Japanese characters into status=data automatically.
+        # Safety net: never drop Japanese characters into status=data automatically (blanks and rules aren't text).
         if has_jp:
-            ent["status"] = ""
+            ent["status"] = "" if jp.strip("\u3000－") else "data"
+        if stem in DEBUG_SCRIPTS and ent["status"] == "":
+            ent["status"] = "debug"
 
     return entries

@@ -35,16 +35,34 @@ do not. Code is padded with `(-len) % 4` zero bytes (0–3).
 `78 dst src` assigns/appends strings (used to concatenate dialogue fragments with `SVAR nickname`/`name`/`surename`
 before pushing the buffer to `message`).
 
-**Text groups = consumer classified by `tools/scr.py:classify_script`** (translatable counts): `dialogue` 34,285,
-`speaker` 9,178, `select` 1,058, `monologue` 494, `monologue0` 152, `svar:*` (profiles `prof*`, `Item`, `item`,
-`p_title`, `proj`, `datescene`, `FSelItem`, `TestProf`, `shou`, `shop`, `mochi`, `sanposcene`, `sikaku`, etc.),
-`textout` 66, `unclassified` 82 (`PROFILE`, `SHOWPARA`, etc.), and other small display groups. Non-text entries
-(empty, `[cls]`, `%v:`, resource-func args, ASCII-only identifiers) carry `"status": "data"`.
+**Text groups = consumer classified by `tools/scr.py:classify_script`**: 45,852 strings to translate in 32 groups
+(`dialogue` ~34,000, `speaker` ~9,100, `select`, `monologue`, `monologue0`, `svar:*` = script string arrays), each with
+a measured box in `docs/boxes.tsv`. `"status": "data"` = not text (empty, blank or dash-only, `[cls]`, `%v:`, resource
+names, identifiers); `"status": "debug"` = text of `scr.DEBUG_SCRIPTS`, developer screens the retail game can't open
+(native `debugmode()` at 0x800187E4 always returns 0). Neither is translated.
 
-## Font (verified by rendering; the draw path is read statically, not breakpointed)
-The game's own 1bpp 11x11 font in the EXE: 22 bytes per glyph, bank pointers at 0x80070554 (bank 0 at 0x8005D97C),
-SJIS to (bank, index) table at 0x8005B6F8, lookup at 0x800351C4 / 0x80035264. One BIOS `Krom2RawAdd` caller exists
-(0x800352D8), probably a fallback. English needs glyphs for ASCII and a VWF or half-width hook: phase 5.
+## Font (verified in-game)
+The game's own 1bpp 11x11 font in the EXE: 22 bytes per glyph, bank pointers at 0x80070554. Bank 0 (0x8005D97C) = up to
+0x84BE: kana, symbols, then Greek/Cyrillic/box drawing (glyphs 378-523, used by no script string). Bank 1 (0x80060684)
+= level-1 kanji. SJIS to index table at 0x8005B6F8, lookup at 0x800351C4 / 0x80035264; glyph of a code: 0x80014244.
+Text goes to 16x13 4bpp cells in VRAM x 640-895, 19 rows of 64 cells, handed out 8 at a time by 0x800238FC.
+
+## Text windows
+- Message box and full-screen text: one object (parser 0x8001A28C, character draw 0x8001AA14, created by 0x8001AC88);
+  its fields are named at the top of `asm/vwf.asm`. Message box: 3 rows, 16 px apart, at (22, 168).
+- Everything else (ovals, `select`, lists, profile): a string drawn once into cells, shown 12 or 14 px apart.
+- Each `message` argument is one line; `%t` after it gives the newline, or the wait on row 3. Tokens: `\n \r \x0c`,
+  `%c` colour, `%w` wait, `%p` position, `%[ %] %v %i %o %u %d %l %r %m %t`. A literal percent sign must be `％`.
+- `openexselect` lists show row i of a string array only while the number array of the same name has flag i set.
+- EXE strings: birthday entry `月` `日` at 0x800888A8 / 0x800888AC (now `/` and a blank).
+
+## VWF (`asm/vwf.asm`, font `fonts/vwf.txt`, verified with a glyph torture page and `--stress`)
+- Letters are composed into the game's own cells, so sprites, typewriter and scrolling are the original code. ASCII and
+  full-width digits/letters use the 11-row font; every other SJIS character still draws as before, one cell wide.
+- The message box is 19 cells wide (was 18), starts 8 px further left, and wraps at spaces by itself.
+- String code replaces the original glyph routines (0x80014338-0x80014B08, 576 bytes left); font and window code
+  replace glyphs 378-523 (0x8005F9F8-0x80060684, 1,103 bytes left).
+- Developer lists used a routine that turns ASCII into full width (0x800127FC); its script-facing callers now copy.
 
 ## Debug leftovers (for phase 2)
 `_DEBUG._SP` is a full debug menu (run script, background / character / expression select, text test, movie, voice,

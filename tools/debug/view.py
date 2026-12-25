@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'tools'))
+from scr import encode_str  # noqa: E402
 from yk import disasm, read_arch, sections, unlz  # noqa: E402
 
 
@@ -39,6 +40,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('ids', nargs='*')
     ap.add_argument('--script')
+    ap.add_argument('--text', action='append', default=[], help='show this text itself (repeatable, 3 per page)')
     ap.add_argument('--arc', default=str(ROOT / 'work/disc/files/SCRIPT.ARC'))
     ap.add_argument('--disc', default=str(ROOT / 'rom/Yuuwaku Office Renaika (Japan).cue'))
     ap.add_argument('--out', default=str(ROOT / 'work/qa/view'))
@@ -47,6 +49,9 @@ def main():
     ids = a.ids
     if a.script:
         ids += [k for k, v in table.items() if k.startswith(a.script + ':') and any(b > 0x7F for b in v)]
+    for i, text in enumerate(a.text):
+        table[f'text:{i}'] = encode_str(text)
+        ids.append(f'text:{i}')
     if not ids:
         ap.error('no string ids')
     out = Path(a.out)

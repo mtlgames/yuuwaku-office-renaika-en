@@ -79,7 +79,7 @@ def extract_scripts(force: bool = False):
         for ent in classified:
             eid = f"{stem}:{ent['addr']:04x}"
             by_box[ent["box"]] += 1
-            if ent["status"] != "data":
+            if not ent["status"]:
                 translatable += 1
                 by_box_jp[ent["box"]] += 1
                 if ent["box"] == "unclassified" and len(unclassified_jp) < 20:

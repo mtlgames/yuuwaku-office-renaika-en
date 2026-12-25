@@ -62,7 +62,7 @@ def test_script_extraction_covers_all_op10_and_roundtrips():
             enc = scr.encode_str(ent["jp"])
             assert enc == raw, (name, ent["id"], ent["jp"], raw, enc)
             if ent["status"] == "data":
-                assert not scr.JP_RE.search(ent["jp"]), (name, ent["id"], ent["jp"])
+                assert not scr.JP_RE.search(ent["jp"].strip("\u3000－")), (name, ent["id"], ent["jp"])
             repl[pc] = enc
             total_strings += 1
 

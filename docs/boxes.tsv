@@ -1,0 +1,35 @@
+# Every text group's box, measured in-game: group, wrap, line_max (px), shot, note. Checked by tools/widths.py.
+# Shots come from `build.py --rulers`: each string is exactly line_max px wide and ends in "|", so a whole "|" = it fits.
+dialogue	px	260	docs/boxes/dialogue.png	3 rows; wraps at spaces by itself past 266, but the heart covers row 3 from 262; YES/NO covers a question's rows from 210
+monologue	px	260	docs/boxes/monologue.png	message box without a speaker
+monologue0	px	260	docs/boxes/monologue.png	message box without a speaker
+speaker	px	60	docs/boxes/dialogue.png	oval beside the character
+svar:surename	px	60	docs/boxes/dialogue.png	inserted in dialogue and in speaker names
+svar:name	px	60	docs/boxes/dialogue.png	inserted in dialogue
+svar:nickname	px	60	docs/boxes/dialogue.png	inserted in dialogue
+select	px	168	docs/boxes/select.png	3 rows
+svar:scene	px	72	docs/boxes/select.png	place oval at the top right, 2 lines
+svar:gameclr	px	180	docs/boxes/gameclr.png	list, 5 rows, scrolls
+svar:omk2_sel	px	180	docs/boxes/omk2_sel.png	list
+svar:mochi	px	180	docs/boxes/mochi.png	list; also inserted in dialogue
+svar:item	px	180	docs/boxes/item.png	list; also inserted in dialogue
+svar:shop	px	180	docs/boxes/shop.png	list
+svar:market	px	180	docs/boxes/market.png	list
+svar:proj	px	180	docs/boxes/proj.png	list
+svar:p_title	px	180	docs/boxes/monologue.png	project names, inserted in dialogue only: same limit as the project list
+svar:datescene	px	180	docs/boxes/datescene.png	list
+svar:sanposcene	px	180	docs/boxes/sanposcene.png	list; also inserted in dialogue
+svar:suport	px	180	docs/boxes/suport.png	list; also inserted in dialogue
+svar:v_day	px	180	docs/boxes/v_day.png	list; also inserted in dialogue
+svar:school	px	180	docs/boxes/school.png	inserted in dialogue only
+svar:profyah	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profkir	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profaki	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profaga	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profkan	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profyam	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profhim	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:profhou	px	176	docs/boxes/profile.png	profile list, 10 rows
+svar:shou	px	140	docs/boxes/works.png	awards list, 10 rows
+svar:sikaku	px	120	docs/boxes/works.png	licences list, 4 rows
+card_name	px	0	docs/boxes/monologue.png	shown only by the console's memory card screen, never by the game

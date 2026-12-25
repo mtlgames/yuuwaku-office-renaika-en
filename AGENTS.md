@@ -7,7 +7,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> `build/yuuwaku-office-renaika_en.cue` + `.bin` (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/yuuwaku-office-renaika_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (cold boot to the first dialogue box)
-- Warp:     written in phase 2 (`tools/debug/`); never ask the user to play to a scene
+- Widths:   `python -X utf8 tools/widths.py` (every English line fits its box in `docs/boxes.tsv`)
+- Test discs: `tools/build.py --marker | --marker --stress | --rulers | --set ID=TEXT` -> `build/marker.cue` or `--out`; `tools/leftover.py` = Japanese left in the scripts
+- Warp:     `tools/debug/` (`docs/re/debug.md`); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (written in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

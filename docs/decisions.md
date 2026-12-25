@@ -16,3 +16,4 @@ D1-D8 come from the owner's standing answers in the unattended run's prompt.
 | D6 | 2026-12-25 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-25 | Review agent for independent reviews | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` (the harness's setting). |
 | D8 | 2026-12-25 | Publishing | release on GitHub, stop before | Commit and push to main; never run `gh release create` or change the repo's visibility. The run ends at a built, verified release zip. |
+| D9 | 2026-12-26 | Developer screens (`scr.DEBUG_SCRIPTS`, ~1,350 strings) | translate, leave | Agent's default, not ruled by the owner: leave in Japanese; the retail game can't open them. |
