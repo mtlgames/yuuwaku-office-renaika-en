@@ -1,0 +1,20 @@
+# name and birthday entry. The tabs lie under the lit icons 271 and 272 (gfx/icons.tsv), places set in tools/scr.py PATCHES
+TIMBG/ADANA	erase	8,14,304,27	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/ADANA	erase	56,64,212,20	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/ADANA	text	8,14,304,28	font=Fredoka size=24 wght=700 fill=3C96E0-FFFFFF-D89000 edge=2A2A1A:1.5	Enter Your Nickname
+TIMBG/ADANA	text	88,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Letters
+TIMBG/ADANA	text	172,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Done
+TIMBG/MYOUJI	erase	8,14,304,27	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/MYOUJI	erase	56,64,212,20	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/MYOUJI	text	8,14,304,28	font=Fredoka size=24 wght=700 fill=3C96E0-FFFFFF-D89000 edge=2A2A1A:1.5	Enter Your Surname
+TIMBG/MYOUJI	text	88,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Letters
+TIMBG/MYOUJI	text	172,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Done
+TIMBG/NAMAE	erase	8,14,304,27	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/NAMAE	erase	56,64,212,20	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/NAMAE	text	8,14,304,28	font=Fredoka size=24 wght=700 fill=3C96E0-FFFFFF-D89000 edge=2A2A1A:1.5	Enter Your First Name
+TIMBG/NAMAE	text	88,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Letters
+TIMBG/NAMAE	text	172,64,64,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Done
+TIMBG/TANJYO	erase	8,14,304,27	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/TANJYO	erase	234,78,44,22	mask=all grow=0 by=tint:DF_BACK	-
+TIMBG/TANJYO	text	8,14,304,28	font=Fredoka size=24 wght=700 fill=3C96E0-FFFFFF-D89000 edge=2A2A1A:1.5	Enter Your Birthday
+TIMBG/TANJYO	text	232,79,48,20	font=Fredoka size=14 wght=600 fill=707070 edge=FFFFFF:2	Done

@@ -48,6 +48,11 @@ W_CELLS     equ 0x58
 .org 0x80032EA4
     jal     STRCPY
 
+.org 0x8005ACB4 + 3 * 8         ; date on the status panel, records of icon, palette, x, y: "/" for the month sign ...
+    .halfword 27                ; (tools/icons.py NEW)
+.org 0x8005ACB4 + 6 * 8 + 4
+    .halfword 400               ; ... and the day sign, once the Sunday icon, off the screen
+
 .org 0x800888A8                 ; birthday entry: "month" and "day" behind the numbers
     .asciiz "/"
 .org 0x800888AC
@@ -130,6 +135,8 @@ W_CELLS     equ 0x58
     jal     shtext_alloc
 .org 0x80033944
     jal     inpname_alloc
+.org 0x800343D0                 ; name entry: the letter picked, v1, goes to *a1 (the delay slot stores it too)
+    jal     inp_letter
 
 ; ---- characters and strings ----
 .org OLDDRAW
@@ -159,6 +166,8 @@ advance:
     addiu   v1, a0, -0x20
     sltiu   v0, v1, 0x60
     beqz    v0, @@wide
+    li      v0, 15              ; only the name-entry grid has cells this wide: its letters stay in columns
+    beq     a1, v0, @@wide
     nop
     la      v0, font_width
     addu    v0, v0, v1
@@ -551,6 +560,32 @@ inpname_alloc:
     addiu   sp, sp, 0x18
     j       VRAM_ALLOC
     move    a0, s0
+
+; name entry: v1 = letter picked (full width), a1 = where the script reads it, a0 = sound to play
+inp_letter:
+    addiu   sp, sp, -0x18
+    sw      ra, 0x10(sp)
+    sw      a0, 0x14(sp)
+    jal     narrow
+    move    a0, v1
+    la      t0, inp_marks
+@@loop:
+    lhu     v1, 0(t0)
+    nop
+    beqz    v1, @@done
+    addiu   t0, t0, 4
+    bne     v1, v0, @@loop
+    nop
+    lhu     v0, -2(t0)
+@@done:
+    lw      ra, 0x10(sp)
+    lw      a0, 0x14(sp)
+    sw      v0, 0(a1)
+    j       0x8001C408          ; the sound call this replaced
+    addiu   sp, sp, 0x18
+    .align  4
+inp_marks:                      ; full-width code, ASCII
+    .halfword 0x8140, " ", 0x8144, ".", 0x8143, ",", 0x817C, "-", 0x8166, "'", 0x8195, "&", 0x8149, "!", 0x8148, "?", 0, 0
 
 ; message, monologue: "%m" (new line, or wait on row 3) and the string to the text window; nothing for "". a0 = string
 msg_line:

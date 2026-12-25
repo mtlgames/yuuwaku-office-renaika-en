@@ -292,6 +292,26 @@ def left_out(stem):
     return stem in DEBUG_SCRIPTS or stem == "AG" or stem.startswith("AG_")
 
 
+# Constants changed in the code: {script: {code offset of a 33/37/29/21 instruction: (old value, new)}}. Name entry: one
+# page of letters and "Done" instead of 4 pages of kana; names of up to 8 one-byte letters instead of 5 two-byte kana.
+PATCHES = {"INPNAME2": {
+    504: (4, 1), 713: (4, 1), 1008: (4, 1), 1289: (4, 1),  # number of the "Done" tab
+    87: (0x3F, 0x5F), 141: (0x69, 0xBB), 105: (0x40, 0x43), 159: (0x40, 0x43),  # x and y of the lit tab names
+    400: (5, 4), 1205: (5, 4), 1592: (5, 4),  # text cursor while there is room, in pairs of bytes
+    1128: (2, 1), 1463: (2, 1), 1469: (5, 8),  # delete one byte; bytes in a letter; letters in a name
+}}
+
+
+def patched(stem, raw):
+    """The decompressed script with its PATCHES."""
+    raw = bytearray(raw)
+    for pc, (old, new) in PATCHES.get(stem, {}).items():
+        at = 22 + pc + (1 if raw[22 + pc] == 0x29 else 2)
+        assert raw[22 + pc] in (0x21, 0x29, 0x33, 0x37) and struct.unpack_from("<I", raw, at)[0] == old, (stem, pc)
+        struct.pack_into("<I", raw, at, new)
+    return bytes(raw)
+
+
 # Strings stored in a script-local array: what the script does with it
 LOCAL_ARRAYS = {"SANPO": "scene", "SCHOOL": "school"}
 

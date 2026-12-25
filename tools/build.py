@@ -19,6 +19,7 @@ import check_rom
 import font
 import gfx
 import icons
+import movie
 import pages
 import scr
 import tim
@@ -115,6 +116,16 @@ def packed(raw, original):
     return path.read_bytes()
 
 
+def letter_page(table):
+    """INPNAME._TB with the first page as letters, 7 rows of 17 (asm inp_letter stores them as ASCII; the other pages
+    can't be reached any more, scr.PATCHES)."""
+    lines = table.decode("cp932").split("\r\n")
+    rows = ["ABCDEFGHIJKLM  .,", "NOPQRSTUVWXYZ  -’", "", "abcdefghijklm  !?", "nopqrstuvwxyz  &", "", "0123456789"]
+    assert lines[0] == "0" and lines[8] == ""
+    lines[1:8] = ["".join("　" if c == " " else c if c > "~" else chr(ord(c) + 0xFEE0) for c in r.ljust(17)) for r in rows]
+    return "\r\n".join(lines).encode("cp932")
+
+
 def draw_group(group):
     """{(archive, name): packed picture} of one gfx/<group>.tsv, or of the icon sheets."""
     out = {}
@@ -123,6 +134,7 @@ def draw_group(group):
         new = {f"ICON0{n}": icons.packed(tim.entry("TIMSYS", f"ICON0{n}"), px) for n, px in sheets.items()} | {"PARTSTBL": table}
         for name, raw in new.items():
             out["TIMSYS", name] = packed(raw, tim.stored("TIMSYS", name))
+        out["ETC", "INPNAME"] = packed(letter_page(tim.entry("ETC", "INPNAME")), tim.stored("ETC", "INPNAME"))
         return out
     rows = gfx.spec(group)
     pictures = gfx.Pictures(rows)
@@ -153,9 +165,9 @@ def pack_script(job):
     """(packed original, stem, its strings, {offset: bytes} or {unit key: English}, box limits) -> packed script with
     the new strings, cached by content. With limits, the second form: whole boxes (tools/pages.py)."""
     blob, stem, entries, text, limits = job
-    raw = yk.unlz(blob)
+    raw = scr.patched(stem, yk.unlz(blob))
     strings, calls = pages.splices(stem, raw, entries, text, limits) if limits else (text, {})
-    if not strings and not calls:
+    if not strings and not calls and stem not in scr.PATCHES:
         return blob
     return packed(scr.rebuild_scrp(raw, strings, calls), blob)
 
@@ -212,6 +224,7 @@ def build(out_bin=OUT, **kw):
         "SLPS_014.60": build_exe(work / "SLPS_014.60"),
         "SCRIPT.ARC": build_scripts(work / "SCRIPT.ARC", **kw),
         "YUUWAKU.INI": build_ini(work / "YUUWAKU.INI"),
+        "YUOP.STR": movie.movie(),
     } | build_graphics(work))
 
 

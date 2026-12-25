@@ -11,10 +11,11 @@ image = archive/name (TIMBG/SUCCESS). Options are `key=value` pairs separated by
          max - min channel at most S)      default all
          also=...  a second mask, added;  grow=N  widen the mask by N px (default 1)
          by=inpaint (default) | fill:RRGGBB | copy:DX,DY (the pixels at that offset) | from:NAME (same place, other image)
+            | tint:NAME (same place, other image with the same pattern in another colour)
             | green:NAME,.. (the first of those pictures that shows bare green background there; the rest inpainted)
             | median:N (N x N median, N odd: smooths leftover outlines) | unblend:RRGGBB:A (take away a layer of that colour laid over the picture with opacity A) | rows (each row blends its left and right neighbours: plain or gradient paper)
   text   set the text in the box. font=NAME (fonts/NAME.ttf)  size=PX  wght=N (variable fonts)
-         fill=RRGGBB[-RRGGBB] (vertical gradient)  edge=RRGGBB:W  edge2=RRGGBB:W (outside edge)
+         fill=RRGGBB[-RRGGBB..] (vertical gradient)  edge=RRGGBB:W  edge2=RRGGBB:W (outside edge)
          shadow=RRGGBB:DX,DY[:BLUR]  align=l|c|r  valign=t|m|b  lead=PX (line pitch)  xscale=F  track=PX  rot=DEG
          (counter-clockwise, round the box centre)  alpha=0-1  over=X,Y,W,H:A (another opacity inside that rectangle)  ss=N (supersampling, default 4; 1 = crisp small text)
          `|` in the text breaks the line. Fails if the unrotated text is larger than the box.
@@ -104,6 +105,12 @@ def erase(img, row, original):
         img[ys, xs] = img[ys + dy, xs + dx]
     elif how == "from":
         img[m] = original(row.image.split("/")[0] + "/" + arg)[m]
+    elif how == "tint":  # colours fitted on the outer 10 px, which must be bare pattern in both
+        other = np.c_[original(row.image.split("/")[0] + "/" + arg).reshape(-1, 3), np.ones(m.size)].astype(float)
+        rim = np.ones(m.shape, bool)
+        rim[10:-10, 10:-10] = False
+        c = np.linalg.lstsq(other[rim.reshape(-1)], original(row.image)[rim].astype(float), rcond=None)[0]
+        img[m] = (other @ c)[m.reshape(-1)].round().clip(0, 255)
     elif how == "green":
         for name in arg.split(","):
             other = original(row.image.split("/")[0] + "/" + name).astype(int)
@@ -217,9 +224,9 @@ def text(img, row):
         out = paint(out, cv2.GaussianBlur(s, (0, 0), float(blur[0])) if blur else s, colour(c), alpha)
     for c, shape in reversed(shapes):
         out = paint(out, shape, c, alpha)
-    lo, _, hi = o["fill"].partition("-")
-    r = down(ramp)[..., None]
-    out = paint(out, cover(full), colour(lo) * (1 - r) + colour(hi or lo) * r, alpha)
+    stops = np.array([colour(c) for c in o["fill"].split("-")], float)
+    r, at = down(ramp), np.linspace(0, 1, len(stops))
+    out = paint(out, cover(full), np.stack([np.interp(r, at, stops[:, c]) for c in range(3)], -1), alpha)
     return out.round().clip(0, 255).astype(np.uint8)
 
 
