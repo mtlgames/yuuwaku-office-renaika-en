@@ -14,7 +14,7 @@ Nao Agano's route (`AG_*`) is not translated: she is a high school student (`AG_
 The hero says オレ: easygoing, a little cocky, teases, self-deprecating in his thoughts. Polite to seniors (Shizuka,
 Kaori, Osabe), casual with the rest.
 
-## How the script names work
+**How the script names work.**
 `XX_tnLv`: XX = who (below), t = kind of scene, the letter before the last digit = how close they are:
 A in love, B close, C friendly, D acquaintance (surname, polite), E angry with him, F cold and past caring.
 Kinds: A chance events; AM hero's birthday; B lessons at school or gym; C lunch; D dates (D1 meeting up and arriving, D2 a
@@ -40,9 +40,9 @@ Goods Division designer. Shy, earnest, clumsy, speaks politely (desu/masu) even 
 scripts: KI_[DKE]*.json
 
 ## Kyoko Akizuki - events
-scripts: AK_[ABCFGH]*.json AK_[NPRSTW]*.json
+scripts: AK.json AK_[ABCFGH]*.json AK_[NPRSTW]*.json
 Sales. Loud, sporty, everyone's mate; lives with her brother. The hero calls her 杏子 without a suffix when close.
-Shiro Hibiki, a self-styled Wandering Hero fighting an imaginary Organisation on his bike Raijin, crashes some scenes.
+Shiro Hibiki, a self-styled Wandering Hero fighting an imaginary Organization on his bike Raijin, crashes some scenes.
 
 ## Kyoko Akizuki - dates, going home, endings
 scripts: AK_[DKE]*.json
@@ -65,7 +65,7 @@ scripts: YM_[DKE]*.json
 
 ## Amane Himekawa - events
 scripts: HI_[ABCFGH]*.json HI_[NPRSTW]*.json
-Accounting. First met as a job applicant still at school (HI_A1S1, HI_A1S2, HI_B1S1: friendly advice, nothing romantic); after
+Accounting. First met as a job applicant still at school (HI_A1S1, HI_A1S2, HI_B1S1, HI_W1_1 to 3: friendly advice, nothing romantic, worded neutrally on purpose); after
 graduating she joins the company (HI_A1D1). The hero's junior, youngest of the staff and under 20, so she can't drink, a pampered romantic who drags out her words and calls him Senpai.
 Bakes, keeps a mini rabbit, hates cockroaches.
 

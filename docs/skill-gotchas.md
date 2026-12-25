@@ -10,3 +10,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md` §Marker: fill each string to exactly the box table's limit and end it in `|` (`build.py --rulers`); one tour then proves every limit and found 4 wrong ones that ids alone had hidden.
 - `references/platform-ps1.md`: armips keeps `.open`'s input file locked, so two builds at once fail; copy the EXE per build.
 - `references/platform-ps1.md`: armips `addiu` with an immediate over 0x7FFF assembles as a negative number, no warning; compare SJIS codes with `li` + `subu`.
+- `references/translation.md`: check every heroine's age in the script itself before writing "everyone is an adult" into the translator brief; a translator agent caught it here after 10 batches.
+- `references/platform-ps1.md`: STR movie text: jPSXdec 2.0 `-replaceframes` with `<partial-replace rect= tolerance=4>` redraws name cards in place (264 frames in 30 s), no re-mux; a caption that stands still gives its own mask from the median over its frames.
+- `references/graphics.md`: letters laid over a picture at a fixed opacity come off exactly with `(px - a*colour)/(1-a)`, which keeps the art that inpainting smears.
+- `references/graphics.md`: move a label's rectangle in the game's own icon table instead of squeezing the word; check whether the code centres by that size first.
+- `scripts/sheet.py`: file names with `[` or `]` (jPSXdec's frames) match nothing, because names are globbed.

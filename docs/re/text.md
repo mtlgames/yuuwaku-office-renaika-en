@@ -64,6 +64,16 @@ Text goes to 16x13 4bpp cells in VRAM x 640-895, 19 rows of 64 cells, handed out
   replace glyphs 378-523 (0x8005F9F8-0x80060684, 1,103 bytes left).
 - Developer lists used a routine that turns ASCII into full width (0x800127FC); its script-facing callers now copy.
 
+## Whole boxes (`tools/pages.py`, `tests/test_pages.py`)
+The translation unit is a whole text box, not a string: `script/pages/<SCRIPT>.json`, one entry per different (box,
+speaker, Japanese). `pages.splices` replaces the instructions that push a `message` call's arguments, so English word order
+is free. `[name] [surename] [nickname] [v_day] ..` are script variables, `[local_a] [local_b]` the script's own strings 0 and 1
+(op `73`; sums in KYUUYO, the class in SCHOOL).
+
+## Name entry (verified by typing, cold boot)
+`INPNAME` runs `INPNAME2` per name. Natives from 0x80033478; the letter picked is stored at 0x800343D0 and turned into a
+string by `chr` (0x80058D08), which takes one-byte codes too. `ETC/INPNAME._TB` = four pages of 7 rows of 17 cells.
+
 ## Debug leftovers (for phase 2)
 `_DEBUG._SP` is a full debug menu (run script, background / character / expression select, text test, movie, voice,
 save, load, name entry); `_RUNSCR._SP` picks and runs any script from the `ETC.ARC` lists; also `_FUNCTST`,

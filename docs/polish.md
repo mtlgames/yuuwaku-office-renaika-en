@@ -1,0 +1,298 @@
+# Polish (phase 7)
+
+Minor findings of the script review (reviewer: antigravity gemini-4-neon-high), text -> suggested text. Tick each when applied or turned down.
+
+- [ ] `AK_A1C1:0bbb` Huh, was I that polite? Well, we are at work. ...I guess I could talk normally when it's just the two of us. -> Huh, was I that polite? Well, we are at work. ...Is it okay if I talk normally when it's just the two of us?
+- [ ] `AK_A1D1:0330` The head of Sales is away from the desk just now. Oh, but I'm one of the people in charge of that, so I can help you. -> The head of Sales is away from their desk just now. Oh, but I'm one of the people in charge of that, so I can help you.
+- [ ] `AK_A1S1:0242` ...Yes, I'll see to it! Thank you, good-byyye! -> ...Yes, I'll see to it! Thank you, goodbye!
+- [ ] `AK_A1S1:0a3b` Yes! Yes, thank you very much. Good-byyye! -> Yes! Yes, thank you very much. Goodbye!
+- [ ] `AK_A1S1:0d6a` Eek, you'll make me blush, saying stuff like that! -> Whoa, you'll make me blush, saying stuff like that!
+- [ ] `AK_AMC1:038a` Hey, [name]-kun! It's your birthday today, right? Congrats! Here, a present! -> Hey, [name]-kun! It's your birthday today, right? Happy birthday! Here, a present!
+- [ ] `AK_AMC1:0576` Hey, we're friends. It's the least I can do! -> Hey, we're friends—this much is only natural!
+- [ ] `AK_C1A1:1074` Lucky! If it's on you, [nickname], maybe I'll have something fancy for once. Heh heh heh! -> Score! If it's on you, [nickname], maybe I'll have something fancy for once. Heh heh heh!
+- [ ] `AK_C1A1:11db` Thanks for the food! Were you scared I'd order something crazy expensive? Heh heh. -> Thanks for lunch! Were you scared I'd order something crazy expensive? Heh heh.
+- [ ] `AK_C1A2:01e9` Ask me anything! -> Name it!
+- [ ] `AK_C1A2:05b7` So, was it good? I cooked for my family a lot till I finished high school, so I'm pretty sure of my cooking. -> So, was it good? I cooked for my family a lot till I finished high school, so I'm pretty confident in my cooking.
+- [ ] `AK_C1A3:0444` Let me treat you today! I mean, you're always treating me, [nickname]. Just this once, okay? -> Let me treat you today! I mean, you're always treating me, [nickname]. For a change, okay?
+- [ ] `AK_D1A2:0446` Hmm, this place is pretty decent. -> Huh, this place ain't half bad!
+- [ ] `AK_D2C2:17c9` That's nothing like me, huh? ...... -> That's nothing like me, huh? ...
+- [ ] `AK_D2C8:0d12` Hey, are you good with sweet stuff, [nickname]? -> Hey, do you have a sweet tooth, [nickname]?
+- [ ] `AK_D3A1:1b81` Stay and take it easy today! My brother's not here, after all... -> Stay and take it easy tonight! My brother's not here, after all...
+- [ ] `AK_E1A1:026f` Eek, I can't believe it! I'm really wearing a wedding dress... -> Whoa, I can't believe it! I'm really wearing a wedding dress...
+- [ ] `AK_E1C1:026f` Eek, what a surprise! I'm really wearing a wedding dress... -> Whoa, what a surprise! I'm really wearing a wedding dress...
+- [ ] `AK_F1B1:1b70` ...Geez! I hurried and got in, hoping to beat everybody else! -> ...Geez! I hurried and got in before anyone else showed up!
+- [ ] `AK_F1B3:0ca8` Now, let us ride, together with the Raijin, risen once again! The Raijin's side seat is yours! Here we go!! Let's GOOOOOO!!! -> Now, let us ride, together with the Raijin, risen once again! The Raijin's passenger seat is yours! Here we go!! Let's GOOOOOO!!!
+- [ ] `AK_H1B1:0f3a` Kids are children of the wind, they say! Not that I'm a kid. Heh heh. C'mon, let's go say our prayers! -> Kids don't mind the cold, they say! Not that I'm a kid. Heh heh. C'mon, let's go say our prayers!
+- [ ] `AK_K1A1:0f8b` Phew, thanks for the food! Fun talk, great food... I feel so, so happy! -> Phew, thanks for dinner! Fun talk, great food... I feel so, so happy!
+- [ ] `AK_K1C1:0eec` Phew, thanks for the fooood! Okay, I ate, so now I've gotta move. I think I'll walk one station's worth today. See ya! -> Phew, thanks for the fooood! Okay, I ate, so now I've gotta move. I think I'll walk to the next station today. See ya!
+- [ ] `AK_K1F1:0645` After all you did, you say sorry? ...You've got some nerve! If you mean it, show some heart in the first place. Bye. -> After all you did, you say sorry? ...You've got some nerve! If you mean it, show some sincerity from the start. Bye.
+- [ ] `AK_N1B2:192b` ...... (Oh well. Guess I'll be playing with the kids today.) -> ... (Oh well. Guess I'll be playing with the kids today.)
+- [ ] `AK_N1B3:122e` Let's go to the sea and swim again today! -> Let's go to the beach and swim again today!
+- [ ] `AK_N1B3:1329` Yeah, I could go to the sea any number of times! -> Yeah, I could go to the beach as many times as you want!
+- [ ] `AK_N1B3:1603` Eek! Splash me out of nowhere and it's cold, even in summer! Take thaaat! Here's some right back at you! -> Yikes! Splash me out of nowhere and it's cold, even in summer! Take thaaat! Here's some right back at you!
+- [ ] `AK_PCB1:05fc` Whoa, thank you! What a lovely present. I'll take good care of it. I'm so, so happy! -> Whoa, thank you! What an awesome present! I'll take good care of it. I'm so, so happy!
+- [ ] `AK_PSB1:0109` Excuse meee. -> Excuse me!
+- [ ] `AK_PSC1:10b6` (...... Hm? It's getting pretty noisy over at the event space...) -> (... Hm? It's getting pretty noisy over at the event space...)
+- [ ] `AK_R1B1:1298` Kyoko, my heart's racing -> Yeah, I get self-conscious around you, Kyoko.
+- [ ] `AK_R1B1:1451` Eek, now you've got me even more embarrassed, saying that! -> Whoa, now you've got me even more embarrassed, saying that!
+- [ ] `AK_R1D1:03c2` Wow, this hotel's pretty huge. Maybe our company's richer than I thought? Heh heh, shall we go explore? -> Wow, this hotel's pretty huge. Maybe our company's richer than I thought? Heh heh, wanna go explore a bit?
+- [ ] `AK_R1D1:0626` ...Phew, being stuck in a seat and not moving wears me out. I'm going back to my room for today. Good night! -> ...Phew, being stuck in a seat and not moving wears me out. I'm going back to my room for the night. Good night!
+- [ ] `AK_R1E1:113b` What a nag. -> What a nag
+- [ ] `AK_R1E1:1874` Hey! What was that?! Geez, I don't care anymore!! -> Hey! What was that?! Geez, forget you!!
+- [ ] `AK_S1D1:012c` (Oh, I know that back...) Good morning, Akizuki-san! Early again today, huh? -> (Oh, I recognize her from behind...) Good morning, Akizuki-san! Early again today, huh?
+- [ ] `AK_TLDC:01f7` "Yeah! Sounds good! Don't be late tomorrow, okay? ...Oh, then I'd better get to bed early. Okay, good night!" -> "Yeah! Sounds good! We can't be late tomorrow! ...Oh, then I'd better get to bed early. Okay, good night!"
+- [ ] `AK_TLVA:01f5` "Huh, [nickname]! Hiya! This cell's all mine, so you can relax when you talk!" -> "Oh, [nickname]! Hiya! This cell's all mine, so you can relax when you talk!"
+- [ ] `AK_TLVB:03d3` "Yeah, call me lots and lots! So, what's up?" -> "Yeah, call me anytime! So, what's up?"
+- [ ] `AK_TLVD:0303` Oh, really? Then is it okay to just call you up from now on... I wonder? -> Oh, really? Then... is it okay if I just call you up from now on?
+- [ ] `AK_W1S1:1558` (Ugh, Kyoko and Hibiki are glaring daggers at each other... Were these two enemies?!) -> (Whoa, Kyoko and Hibiki are glaring daggers at each other... So these two are enemies?!)
+- [ ] `AL_MG_1:0c17` "A Happyyy New Yeeear! Let's go for it again this year!" -> "Have a Happy New Yeeear! Let's go for it again this year!"
+- [ ] `AL_MG_1:11ec` "Season's greetings. Best wishes for this year too. Well, let's keep getting along." -> "New Year's greetings. Best wishes for this year too. Well, let's keep getting along."
+- [ ] `AL_MG_1:13d3` "Season's greetings. Best wishes for this year too." -> "New Year's greetings. Best wishes for this year too."
+- [ ] `BA_S1_3:06a1` (Phew. The state I'm in now, I'll probably be the one who fails at work and gets yelled at by the Chief...) -> (Sigh... The state I'm in now, I'll probably be the one who fails at work and gets yelled at by the Chief...)
+- [ ] `BA_CS_1:0751` And when they were one answer sheet short for the great Baba at the entrance exam, you sat in front, calmly taking it! -> And when they were one answer sheet short for the great Baba at the entrance exam, you sat in front, calmly taking the test!
+- [ ] `BA_AS_4:0425` (...Hmm, New Year sure is a big event all over the country... but why report every one to me? It's a mystery.) -> (...Hmm, New Year sure is a big event all over the country... but why does he have to report it to me every time? It's a mystery.)
+- [ ] `BA_AS_2:0263` A big event...? You mean the summer vacation? -> A big event...? You mean summer vacation?
+- [ ] `BA_AS_4:0263` A big event...? You mean the winter vacation and New Year? -> A big event...? You mean winter vacation and New Year?
+- [ ] `BUY:05e4` Diamond Ring: Gift[n]Designer brand, expensive. It works[n]500,000 yen -> Diamond Ring: Gift[n]Designer brand, high-priced. High-impact[n]500,000 yen
+- [ ] `BUY:08dc` Murasame Art Book: Gift[n]Landscapes by mystery painter Takao Murasame[n]7,000 yen -> Murasame Art Book: Gift[n]Landscapes by enigmatic painter Takao Murasame[n]7,000 yen
+- [ ] `BUY:10c5` Plush Horse: Gift[n]Goods of Sokai Teio, unbeaten five-crown horse[n]15,000 yen -> Plush Horse: Gift[n]Merch of Sokai Teio, unbeaten five-crown horse[n]15,000 yen
+- [ ] `BUY:3dc0` Ooh, Devil! Deviiil! *pant, pant*... -> Ooh, Devil! Deviiil! Hah, hah...
+- [ ] `COMRUN1:0818` Oh no! I've made myself sick and can't take part in the project![n]And after planning for it all this time...[n]...Boo-hoo... -> Oh no! I've made myself sick and can't take part in the project![n]And after planning for it all this time...[n]...What a bummer...
+- [ ] `COMRUN1:2fef` The one I think of first is... -> The one who comes first to me is...
+- [ ] `COMRUN1:378f` GO by Kart! -> Kart GO!
+- [ ] `COMRUN1:3a78`  -> T-LAN
+- [ ] `COMRUN2:309a` Time to groom! This steady effort will make the dazzling me of tomorrow! -> Time to spruce up! This steady effort will make the dazzling me of tomorrow!
+- [ ] `COMRUN2:3334` I've been doing nothing but playing lately. It's nice to take it easy once in a while. -> I've been doing nothing but goofing off lately. It's nice to take it easy once in a while.
+- [ ] `FD_INIT:497f` GO by Kart! -> Kart GO!
+- [ ] `FD_INIT:4ba2` Annual Accounts -> Stock Count
+- [ ] `FD_INIT:3efe`  -> EN
+- [ ] `FD_INIT:5ad8`  High school, lives with brother -> 〜卒
+- [ ] `FD_INIT:4f7b` Favorite Type: -> Preferred Type:
+- [ ] `FD_INIT:5347` Interested in Lessons: ->  Sports Gym
+- [ ] `FD_MAIN:05a7` Oh no, I've made myself sick! -> Oh no, I've come down sick!
+- [ ] `HI_A1D1:032f` Thank you very much. It's just like you said, [surename]-san. I made it in safe and sound. -> Thank you very much. It's just like you said, [surename]-san. I got in without a hitch.
+- [ ] `HI_A1S1:0c7c` Thank you very much. I'll go and have a look, then. -> Thank you very much. I'll head over there, then.
+- [ ] `HI_A1S1:102a` Takemoto-san, you meanie! He forgot all about our appointment. -> Takemoto-san is so meaaan! He forgot all about our appointment.
+- [ ] `HI_A1S2:0416` That's easy to say, but I'm a total bundle of nerves... -> That's easy to say, but I'm just sooo nervous...
+- [ ] `HI_B1S1:0698` All my friends are going to college, and my teacher even says he'll recommend me, but... -> All my friends are going to college, and my teacher even offered to recommend me, but...
+- [ ] `HI_B1S1:08f5` "Just to have fun" is a bias. Whether you play around or master a subject is up to you. -> Assuming it's "just to have fun" is a stereotype. Whether you play around or master a subject is up to you.
+- [ ] `HI_B1S1:13f8` All right. I'll calm down and talk to my parents one more time. -> All right. I'll calm down and talk to my parents and everyone one more time.
+- [ ] `HI_B1S1:157d` I'm asking you for serious advice. Please don't make fun of me. -> I'm asking you for serious advice. Please don't joke around.
+- [ ] `HI_B1S1:19b7` I'll do the rest of the worrying myself. It's my problem, after all. Well, please excuse me heeere. -> お先に失礼しまぁす
+- [ ] `HI_C1E1:0bde` ...You won't fool me with that. But if it's just to hear you out... There are things I want to say, too... -> ...You can't buy me off with that.
+- [ ] `HI_D1S1:1b7f` You're hopeless, Senpai. You've got to find yourself at least one girlfriend. You're not getting any younger. -> You're hopeless, Senpai. You've got to find yourself a girlfriend already. You're not getting any younger.
+- [ ] `HI_D2C1:1303` You've got quite a mouth on you too, Amane-chan... -> Listen to you talk, Amane-chan...
+- [ ] `HI_D2C1:148d` Why did you choose this place, Amane-chan? -> Why did you choose this company, Amane-chan?
+- [ ] `HI_D2C3:14cd` I'm going home for today. -> I'm heading home now.
+- [ ] `HI_D2C7:088c` I like omusubi. Is it okay if you have the same? -> I prefer omusubi—is the same okay for you?
+- [ ] `HI_D2C7:0b06` I'm not good with fish, but you're okay with it, aren't you, Senpai? -> I'm not a fan of fish, but you're okay with it, aren't you, Senpai?
+- [ ] `HI_D2C7:2b14` Let's stick together, us people who are bad at sports, okay? -> Since we're both bad at sports, let's stick together, okay?
+- [ ] `HI_D3A1:2759` Whaaat~?! No waaay... -> Whaaat?! No waaay...
+- [ ] `HI_D3A1:3526` I'll take you as far as your neighborhood. -> I'll walk you close to home.
+- [ ] `HI_D3A2:04e6` I want to go somewhere, you know, more grown-uppp. -> ...more grown-up~
+- [ ] `HI_D3A2:12d8` Geeez~, you're so stingy. But oh well. Take me all the way home, okay? -> Geeez~, you're so mean. But oh well. Take me all the way home, okay?
+- [ ] `HI_D3A2:1595` It's so prettyyy. But, buuut, it's not all that grown-uppp. -> It's so prettyyy. Buuut, it's not all that grooown-up.
+- [ ] `HI_D3A3:0601` Yeah, probably... But, buuut, I want you to stay with me, Senpai... -> Yeah, probably... Buuut, I want you to stay with me, Senpai...
+- [ ] `HI_E1A1:043b` Your call totally blew me away, Senpai. 'Cause all of a sudden it was, "Please wear a wedding dress!" -> Your call totally blew me away, Senpai. 'Cause all of a sudden it was, "Put on a wedding dress!"
+- [ ] `HI_E1D2:095e` ...But I don't get much of a human feeling from you, [name]-senpai. Good thing we're in different departments. -> ...But I don't get much human warmth from you, [name]-senpai. Good thing we're in different departments.
+- [ ] `HI_F1B1:29fa` What are you so disappointed abouuut? Don't tell me you really thought I'd come in nakeeed? -> ...come in naked~?
+- [ ] `HI_H1B1:0622` "Yay. You know, there's a shrine where I prayed to get a job last year. I was thinking of going there around noon." -> "Yay. You know, there's a shrine where I prayed to get a job last year. I was thinking of going there this afternoon."
+- [ ] `HI_H1B1:2a62` Let's see each other at work again, okay? Well, I'm sorry, but please excuse me for leaving first. -> See you back at work, okay? Well, sorry, but I've got to run.
+- [ ] `HI_K1A1:252e` It's a promise, okay? Well, please excuse meee. -> Well, this is where I leave youuu.
+- [ ] `HI_K1S1:0733` Fine, so I'm complaining. Besides, do you mean to give alcohol to somebody who's underage for drinking? -> Fine, so I'm complaining. Besides, are you really trying to serve alcohol to someone under the drinking age?
+- [ ] `HI_PSB1:0a84` Hmm. I'm underage for drinking, so I caaan't. Oh, I'd better get going. -> Hmm. I'm under the drinking age, so I caaan't. Oh, I'd better get going.
+- [ ] `HI_N1B1:2006` Eeek! The sea's so lovelyyy. Senpaaai, let's go swimming. -> Kyaaa! I'll take really good care of iiit. Thank you so much.
+- [ ] `HI_N1B4:059d` ...This trip with you's turned into a really, really fun memory, Senpai. I'd love for us to travel together again. -> ...This trip with you has made such a fun memory, Senpai. I'd love for us to travel together again.
+- [ ] `HI_K1A1:12f9` It's when you end up with a date when you weren't expecting one aaat all. -> It's when you end up with a date when you weren't expecting one at aaall.
+- [ ] `HI_K1D1:0893` It's a complimeeent. Please don't think about it too much. Well then, please excuse me here. -> It's a complimeeent. Please don't worry about it. Well then, this is where I leave you.
+- [ ] `HI_N1B2:0771` Haaah, I'm so tiiired. The ball just won't go where I want it tooo. I walked all over the place by myself. -> Haaah, I'm so tiiired. The ball just wouldn't go where I wanted it tooo. I walked all over the place by myself.
+- [ ] `HI_N1B4:0414` (Amane-chan's a really cute person... I'm glad I got to learn so much about her on this trip.) -> (Amane-chan's really cute... I'm glad I got to learn so much about her on this trip.)
+- [ ] `HI_PVB1:0831` ...extra speciaaal. I was up almost all night making it yesterday. -> ...extra speciaaal. I was up almost all night making it last night.
+- [ ] `HI_R1B1:1490` If I hadn't run into you, I'd have been all alone. I was so looonely. -> If I hadn't run into you, I'd have been all alone. I was sooo worried.
+- [ ] `HI_R1B1:1cda` But let's keep this a secret between the two of us. Don't you think that's kind of lovelierrr? -> But let's keep this a secret between the two of us. Don't you think that's way more romaaantic?
+- [ ] `HI_S1C1:0416` I never thought I was that much of a klutz, though. It really gets me dowwwn. -> I never thought I was that much of a klutz, though. It reaaally gets me down.
+- [ ] `HI_S1D1:012c` (Oh, I know that back...) Morning, Amane-chan! -> (Oh, I recognize her from behind...) Morning, Amane-chan!
+- [ ] `HI_TLHB:0392` "...Oh, look how late it's gotten. I didn't even noticeee." -> "...Oh, look how late it's gotten. I didn't eeeven notice."
+- [ ] `HI_TLRD:0208` "......... I think I'll pass after all. I'm very sorry." -> "...I think I'll pass after all. I'm very sorry."
+- [ ] `HI_TLSA:0151` "Senpai! It's Amaneee. I can tell it's you by your voice." -> "Senpaaai! It's Amane. I can tell it's you by your voice."
+- [ ] `HI_W1_1:075a` It really dooes. The weather's lovely today. -> It reaaally does. The weather's lovely today.
+- [ ] `HI_W1B1:080f` Wow, what a coincideeence. We really must be connected by fate, you and me. What do you thiiink, Senpai? -> Hmm, what a coincideeence. We really must be connected by fate, you and me. What do you thiiink, Senpai?
+- [ ] `HO_A1D1:0318` Ah! You're the lady from my interview... -> Ah! You're the woman from my interview...
+- [ ] `HO_A1S1:0aa0` I don't mind things being like a movie, but I never imagined being in a situation like this myself. -> That's all well and good in a movie, but I never imagined finding myself in a situation like this.
+- [ ] `HO_A1S1:0bc9` If it ever happened, I'm sure a gorgeous man would come to my rescue... How girlish of me. -> If it ever happened, I'm sure a dashing man would come to my rescue... Listen to me, how girlish.
+- [ ] `HO_AMC1:06ff` Hehe, I'm glad. Now get back to your office before someone comes. See you. -> Hehe, I'm glad. Now get back to the office before someone comes. See you.
+- [ ] `HO_D1S1:0d36` Ah, I can see that. Makes me want to kneel down and have you be mean to me. -> Ah, I can see that. Makes me want to kneel down and have you torment me.
+- [ ] `HO_D2C2:01c4` They might think we're up to something. That aside, to the people around us right now, we must look... -> They might think something's going on between us. That aside, to the people around us right now, we must look...
+- [ ] `HO_D2C3:0b4c` I'm going home for today. -> I'm heading home now.
+- [ ] `HO_D2C7:03d3` Are there any foods you especially like or dislike? -> Are you a picky eater?
+- [ ] `HO_D2C7:270c` You're a boy, so you have to move your body a little. I used to go to a sports club, you know. -> You're a guy, so you have to get a little exercise. I used to go to a sports club, you know.
+- [ ] `HO_D3A3:0b6f` I see, that's a shame... Next time for sure, then... okay? Please see me to near my place. -> I see, that's a shame... Next time for sure, then... okay? Please walk me near my place.
+- [ ] `HO_E1C3:1237` From now on, power up even more and make a success of both work and love. I'm rooting for you. -> From now on, step up your game even more and make a success of both work and love. I'm rooting for you.
+- [ ] `HO_E1D1:09c6` Well, are you keeping busy? People like you are precious to the company. I'm counting on you. -> Well, are you keeping busy? People like you are valuable to the company. I'm counting on you.
+- [ ] `HO_F1B3:06ff` Oh, no way. It's only going well because you're with me, Kaori-san. -> Oh, not at all. It's only going well because you're with me, Kaori-san.
+- [ ] `HO_H1B1:1137` To get on well with you. -> For things to go well between us
+- [ ] `HO_K1B1:06b5` I'd like to stay with you a little longer, but... let's meet again. Well, good night. -> I'd like to stay with you a little longer... Let's see each other again, okay? Well, good night.
+- [ ] `HO_K1C1:05d2` ...And so, as usual, that Baba doesn't seem to be focusing on his work. -> ...And so, as usual, that guy Baba doesn't seem to be focusing on his work.
+- [ ] `HO_N1B1:1728` Sure, Kaori-san. I mean... you're a president, you're beautiful, you're cheerful... That's every man's ideal. -> Of course, Kaori-san. I mean... you're a company president, you're beautiful, you're cheerful... That's every man's ideal.
+- [ ] `HO_N1B2:1500` That it'd be nice if I could end up going out with this lady president... Something like that. -> That it'd be nice if I could end up going out with our president here... Something like that.
+- [ ] `HO_OP_1:01de` Don't let your guard down just because it's the second interview. Let's begin. I'm Hosho, your interviewer. -> Don't let your guard down just because it's the second interview. Let's begin. I'm Hosho, your interviewer. Nice to meet you.
+- [ ] `HO_OP_1:1528` You're well informed. Ahh, maybe because that magazine made a fuss? I'm no good at being in those things. -> You're well informed. Ahh, maybe because a magazine made a fuss about it before? I'm no good at appearing in stuff like that.
+- [ ] `HO_OP_1:16e6` Is that so? -> I see.
+- [ ] `HO_PSB1:13a9` Right. Don't worry about ratings, just keep doing your best like always! Well, excuse me. -> Right. Don't worry about ratings, just keep doing your best like always! I'll get back to work, then.
+- [ ] `HO_PVB1:06da` I'd love to take more time today, but I have a meeting. Well, see you later. -> I'd love to spend more time with you today, but I have a meeting. Well, see you later.
+- [ ] `HO_PWB1:0681` Then let's go have dinner together, too. -> Then let's go grab dinner together.
+- [ ] `HO_PWD1:07ac` Then would you like to go home together? -> Then would you like to head home together?
+- [ ] `HO_S1E1:012c` (Ah, I know that figure from behind...) Good morning, President Hosho! -> (Ah, I recognize her from behind...) Good morning, President Hosho!
+- [ ] `HO_TLDB:0107` "So you're asking me on a date, are you? ...Of course it's OK. Well, where are we going?" -> "So you're asking me on a date, are you? ...Of course I'll go. Well, where are we going?"
+- [ ] `HO_TLSA:0182` "What are you saying? It's too early for bed. So, what is it today?" -> "What are you talking about? It's too early for bed. So, what is it today?"
+- [ ] `HO_W1B2:03f9` I rather like it here, too. I come by on a stroll now and then. Well, won't you walk with me a little? -> I rather like it here, too. I come by on a stroll now and then. Say, want to walk with me for a bit?
+- [ ] `HO_W1B2:05ec` It's much the same for me. Well, won't you walk with me a little? -> It's much the same for me. Say, want to walk with me for a bit?
+- [ ] `HO_W1B2:07f9` I have to be getting home. Well, let's take our time next time. -> I have to be getting home. Well, let's hang out longer next time.
+- [ ] `KA_A1S3:02fc` ...The costume for our next event is finished, so I'm just trying it on. -> ...The mascot costume for our next event is finished, so I'm just trying it on.
+- [ ] `KA_CSD1:057e` Project Promotion lives by its ties to other departments, so you get all sorts. Heh, I'm sort of looking forward to it. -> Project Promotion lives by its ties to other departments, so all sorts of things come up, huh. Heh, I'm sort of looking forward to it.
+- [ ] `KA_D2C3:015d` It really flew by, didn't it -> It really flew by, didn't it?
+- [ ] `KA_D2C5:0571` Hmm. So you quite like events. Which makes you a typical festival-loving Japanese, blood type A, I'd guess? -> Hmm. So you quite like events. Which makes you a typical festival-loving Japanese person—blood type A, I'd guess?
+- [ ] `KA_D2C5:0edd` Then do you believe in star signs? They say Capricorns are serious... or so I hear. Heh. -> Then do you believe in star signs? They say Capricorns are serious, anyway. Heh.
+- [ ] `KA_D2C5:1092` Well, whether it comes true or not, fortune-telling is pretty interesting. -> Well, whether it's accurate or not, fortune-telling is pretty interesting.
+- [ ] `KA_D2C6:06e1` ...It'd be scary if you ended up swarming with frogs, wouldn't it? Quite. -> ...It'd be scary if the place ended up swarming with frogs, wouldn't it? Quite.
+- [ ] `KA_D2C7:195d` Then let's go by what's inside. ...Do you happen to like girls with odd personalities? -> Then let's move on to what's inside. ...Do you happen to like girls with odd personalities?
+- [ ] `KA_D3A1:1950` And that's why. It can't be helped if I come even closer. It's instinct, so I can't stop it. -> So... you can't blame me if I get even closer. It's instinct, so I can't stop myself.
+- [ ] `KA_DMC1:016a` (It's almost time we were meeting up... Is Kanzaki-san not here yet?) -> (It's almost time to meet up... Is Kanzaki-san not here yet?)
+- [ ] `KA_E1A1:03b9` That phone call of yours was a foul, [nickname]-kun. I thought you were really proposing to me. -> That phone call of yours was playing dirty, [nickname]-kun. I thought you were really proposing to me.
+- [ ] `KA_E1A1:19e1` Let's go on being one funny married couple! -> Let's go on being one fun married couple!
+- [ ] `KA_F1B1:0637` ...Still, now that I notice it, I'm pretty tired today after all. -> ...Still, now that I stop to think about it, I really am pretty tired today.
+- [ ] `KA_PSB1:09f4` Okay... I guess I've been a bit busy lately. Oh? This towel... -> I see... I guess I've been a bit busy lately. Oh? This towel...
+- [ ] `KA_R1B1:25bc` I ought to be grateful to you, [nickname]-kun. ...Oh, I think we're leaving soon. Okay, let's go. -> I owe you one, [nickname]-kun. ...Oh, I think we're leaving soon. Okay, let's go.
+- [ ] `KA_R1D1:1ff8` I ought to be grateful to you, [name]-kun. ...Oh, I think we're leaving soon. Okay, let's go. -> I owe you one, [name]-kun. ...Oh, I think we're leaving soon. Okay, let's go.
+- [ ] `KA_KXA1:0496` "Mm, well, wait and see. For now, let's meet in the park. Okay, I'm counting on you." -> "Mm, well, wait and see. For now, let's meet in the park. See you there."
+- [ ] `KA_KXA1:133f` Hadn't you better get to sleep now? -> Shouldn't you get some sleep now?
+- [ ] `KA_PSB1:0109` Excuse meee! I'm here to help out. ...Oh, Mana-san!! -> Coming in! I'm here to help out. ...Oh, Mana-san!!
+- [ ] `KA_N1B3:0588` Then I'll give up on tennis too. Let's do something else today. -> Then I'll pass on tennis too. Let's do something else today.
+- [ ] `KA_R1B1:054d` ...This hotel's more gorgeous than I'd imagined. It surprised me. Um, want to go exploring around here? -> ...This hotel's fancier than I'd imagined. It surprised me. Um, want to go exploring around here?
+- [ ] `KA_KXB1:1083` I'm not a Christian or anything, but it does make me feel kind of solemn. -> I'm not a Christian or anything, but it does make me feel kind of reverent.
+- [ ] `KA_N1B1:2c23` Come on, [nickname]-kun, this is where you're supposed to be happy. ...Okay, let's head back soon. -> Come on, [nickname]-kun, this is where you're supposed to be happy. ...Okay, we should probably head back.
+- [ ] `KA_H1B1:197e` ...Thanks for the meal. It feels like a really full start to the year. I'm so happy. -> ...Thanks for the meal. It feels like a really fulfilling start to the year. I'm so happy.
+- [ ] `KA_R1E1:17f7` (I seem to have made Kanzaki-san really angry. But this is the path I chose. I can only go where I believe!) -> (I seem to have made Kanzaki-san really angry. But this is the path I chose. All I can do is follow the path I believe in!)
+- [ ] `KA_S1B1:034b` Mm~ fair to middlin', pardner, fair to middlin'. ...Just kidding. -> Mm~ just gettin' by, gettin' by. ...Just kidding.
+- [ ] `KA_TLSC:0184` "Ah, [name]-kun. It's fine, I'm still up, and I'm bored. Mm, what did you want?" -> "Ah, [name]-kun. It's fine, I'm still up, and I'm free. Mm, what did you want?"
+- [ ] `KA_TLVA:0134` My name is [surename]. Is this the Kanzaki-san residence? -> My name is [surename]. Is this Kanzaki-san's home?
+- [ ] `KI_C1A1:01f2` I'd really love to, but... -> I really wish I could, but...
+- [ ] `KI_C1C1:09aa` (Lunch, huh... Why is it I never think "Yum!" when I'm eating alone?) -> (Lunch, huh... Why is it I never think "Man, this is good!" when I'm eating alone?)
+- [ ] `KI_D1A3:0573` [name]-san, are you having fun? ...Then I'm glad. -> [surename]-san, are you having fun? ...Then that's fine.
+- [ ] `KI_D1S1:12cd` I'm glad too, if it made you happy, Kasumi-chan. Let's come here together again. -> I'm glad it made you happy, Kasumi-chan. Let's come here together again.
+- [ ] `KI_D2C1:139a` Huh...? Oh, my, you're joking, aren't you? Hehe. ...I would have liked to hear the real reason. -> Huh...? Oh, no, you're joking, aren't you? Hehe. ...I would have liked to hear the real reason.
+- [ ] `KI_D2C4:0482` ...Yes, but I'm all right. Getting tired from having fun like this isn't so bad. But I should be going home soon... -> ...Thank you, though I'm all right. Getting tired from having fun like this isn't so bad. Still, I should be going home soon...
+- [ ] `KI_D2C5:1329` If you're an indoor person, then so am I. Well then, shall we go somewhere quiet and have a nice long chat? -> If you're an indoor person, then I'm the same way. Well then, shall we go somewhere quiet and have a nice long chat?
+- [ ] `KI_D2C7:08a6` In that case, I'll bake you a cake sometime. I'm not that good at cooking, but cake is the one thing I'm sure of. -> In that case, I'll bake you a cake sometime. I'm not that good at cooking, but cake is the one thing I'm confident about.
+- [ ] `KI_D2C8:0b18` Then do you like parks? Hehe, actually, I'm the one who likes parks. -> Then do you like parks? Hehe, actually, I'm quite fond of parks myself.
+- [ ] `KI_E1A3:128b` And then it came true, so I almost want to thank the gods. Our family's going to grow soon, too... Hehe. -> And then it came true, so I almost want to thank heaven. Our family's going to grow soon, too... Hehe.
+- [ ] `KI_E1C1:0608` But I won't just say it's for show. I'll give it everything I have to make the project a success. -> Still, I shouldn't dismiss it as just for show—I'll give it everything I have to make the project a success.
+- [ ] `KI_F1B1:12c4` Huh...? Oh, this little mascot is... for me...? Oh, it's so cute! Thank you, I'll treasure it!! -> Huh...? Oh, this little charm is... for me...? Oh, it's so cute! Thank you, I'll treasure it!!
+- [ ] `KI_F1B3:15a1` Phew... That was a lovely bath. I'm glad the indoor bath is hot spring water, too. I mean... mixed bathing is... -> Phew... That was a lovely bath. I'm glad the indoor bath is hot spring water, too. I mean... mixed bathing...
+- [ ] `KI_F1B4:03fc` ...I'll take a shower first and get ready. Well, I'll be off, then. -> ...I'll take a shower first and get ready. Well, I'll go on ahead, then.
+- [ ] `KI_K1C1:075d` ...I'm sorry, I have some personal shopping to do... Please excuse me here. Good work today. -> ...I'm sorry, I have some personal shopping to do... I'll say goodbye here. Good work today.
+- [ ] `KI_KXB1:0b3b` [name]-san, merry Christmas! Maybe I should have waited until dinner, but I wanted to give you this soon... -> [name]-san, merry Christmas! Maybe I should have waited until dinner, but I wanted to give you this right away...
+- [ ] `KI_N1B1:22be` But... I'm surprised at how much I can be myself with you, [name]-san, even at the beach, which I'm so bad with. -> But... I'm surprised at how much I can be myself with you, [name]-san, even at the beach, where I'm usually out of my element.
+- [ ] `KI_PSB1:012c` Excuse meee. ...Huh? -> Excuse me~. ...Huh?
+- [ ] `KI_PWD1:09bb` It's long been spring on the calendar, but it's still so cold, isn't it? ...Well, please excuse me here. -> It's long been spring on the calendar, but it's still so cold, isn't it? ...Well, I'll say goodbye here.
+- [ ] `KI_PWE3:0656` Thank you. I'll accept it, for what it's worth. -> Thank you. I suppose I'll accept it.
+- [ ] `KI_R1B1:1116` A lake in the mountains really does feel nice. The breeze is so clear, it makes me think about all sorts of things. -> A lake in the mountains really does feel nice. The breeze is so fresh, it makes me think about all sorts of things.
+- [ ] `KI_R1B1:26cd` (...Kasumi-chan's right, I'm pretty worn out. I'll get home early today and go to bed.) -> (...Kasumi-chan's right, I'm pretty worn out. I'll head straight home and go to bed.)
+- [ ] `KI_R1D1:23e1` (...Kirishima-san's right, I'm pretty worn out. I'll get home early today and go to bed.) -> (...Kirishima-san's right, I'm pretty worn out. I'll head straight home and go to bed.)
+- [ ] `KI_R1E1:2035` (Kirishima-san's already gone home, huh. I'm pretty worn out. It's back to work tomorrow, so I'll get home early and sleep.) -> (Kirishima-san's already gone home, huh. I'm pretty worn out. It's back to work tomorrow, so I'll head straight home and sleep.)
+- [ ] `KI_TLRB:0417` "I'm sorry, but I have to say goodbye for today. Good night." -> "I'm sorry, but I should be going for tonight. Good night."
+- [ ] `KI_W1E1:0152` [surename]-san... Oh, hello. Was there something...? -> [surename]-san... Hello. Was there something...?
+- [ ] `LOOK_IT:01ee` Temptation Dress: Gift[n]Sexy and extreme. Bold cut wins men's hearts -> Temptation Dress: Gift[n]Sexy and daring. Bold cut wins men's hearts
+- [ ] `LOOK_IT:0580` Murasame Art Book: Gift[n]Landscapes by mystery painter Takao Murasame -> Murasame Art Book: Gift[n]Landscapes by enigmatic painter Takao Murasame
+- [ ] `LOOK_IT:0a47` Plush Horse: Gift[n]Goods of Sokai Teio, unbeaten five-crown horse -> Plush Horse: Gift[n]Based on Sokai Teio, unbeaten five-crown horse
+- [ ] `OS_C1_1:042d` I'd love to join you, sir! -> I'd love to join you, Chief.
+- [ ] `OS_K1S2:0e21` Sorry, but clean it up for him, would you? I'll help too. Perhaps Baba and this job were a poor match... -> Sorry, but clean it up for him, would you? I'll help too. Perhaps Baba wasn't up to the job...
+- [ ] `PROJ_END:0146` Reopened just for couples as the "Lovey-Dovey Coaster"! Profits soar at the other attractions too!! -> Reopened just for couples as the "Lovey-Dovey Coaster"! Revenue soars at the other attractions too!!
+- [ ] `PROJ_END:26a5` The caravan's car was caught speeding, and it made the papers. The Public Relations chief was called in by the president. -> A promo tour car was caught speeding, and it made the papers. The Public Relations chief was called in by the president.
+- [ ] `PROJ_END:5558` A Secretarial Section blunder got the president mistaken for a new recruit and treated like one. She is furious. -> A Secretarial Section blunder got the president mistaken for a new recruit and talked down to. She is furious.
+- [ ] `PROJ_END:6746` We designed and sold a Karin-chan in a luxury dress. The limited run of 10 dozen at 1,000,000 yen each is still in stock. -> We designed and sold a Karin-chan in a luxury dress. The limited run of 10 dozen at 1,000,000 yen each is sitting unsold in stock.
+- [ ] `SANPO:156e` Shiro Hibiki, the Wandering Hero, is being handed some slip of paper by the owner. ...It must be summer. -> Shiro Hibiki, the Wandering Hero, is being handed some slip of paper by the owner. ...Ah, summer.
+- [ ] `SANPO:236e` Everything's been new since I joined the company. A businessman's body is his capital, so I'll pray for good health. -> Everything's been new since I joined the company. A businessman's health is his greatest asset, so I'll pray for good health.
+- [ ] `SANPO:27e0` Shiro Hibiki, the Wandering Hero, is fighting the evil monster "Icy Wind". At times like this, I pray for good health. -> Shiro Hibiki, the Wandering Hero, is fighting the evil monster "Icy Wind". At times like this, I'll pray for good health.
+- [ ] `SCHOOL:1091` Today I study business manners with "Virtua Host", a customer service simulator that runs on an arcade board. -> Today I'm studying business manners with "Virtua Host", a customer service simulator that runs on an arcade board.
+- [ ] `SCHOOL:12d0` Computer practice! Let's draw a picture in 16 colors! Placing dots is so addictive. Could it help with designing goods? -> Computer practice! Let's draw a picture in 16 colors! Pixel art is so addictive. Could it help with designing goods?
+- [ ] `SCHOOL:13a4` Phone skills practice today! I call everyone on the list! In just one day, I signed up 50 people for the school. Huh...? -> Phone skills practice today! Time to call everyone on the list! In just one day, I signed up 50 people for the school. Huh...?
+- [ ] `SEL_MARK:02b9` Shall I go here? -> Should I go here?
+- [ ] `SEL_PROJ:6ffe` In-House Detective[n]Secretarial Section[n]Project period: January and February[n]Top secret!! Track down the employee who is leaking next year's product plans to our rival, Pirates.[n]This project relies on Office Work, but Planning matters just as much. Difficulty is high.[n]Success will earn the trust of the Secretarial Section, and the project is also extremely important to Treasia. -> This project relies on Office Work, but Planning matters just as much.[n]Difficulty: high[n]Success earns the trust of the Secretarial Section, and the project is also extremely important to Treasia.
+- [ ] `SEL_PROJ:73ea` New Character[n]Goods Division[n]Project period: August and September[n]Design a new character for the year-end sales battle. Rush product.[n]This project relies on Production, though planning skills may also be called for. Difficulty is low.[n]Success will earn the trust of the Goods Division and affect your winter bonus. It also counts toward next year's pay review. -> Design a new character for the year-end sales season and rush it to market.[n]This project relies on Production, though Planning skills may also be called for.
+- [ ] `SEL_PROJ:77c8` Devil[n]Goods Division[n]Project period: November and December[n]Plan and design new products for Karin-chan's friend "Devil".[n]This project relies on Production, though publicity skills may also be called for. Difficulty is fairly low.[n]Success will earn the trust of the Goods Division and affect your next bonus. It also counts toward next year's pay review. -> This project relies on Production, though Publicity skills may also be called for.
+- [ ] `SEL_PROJ:7bae` Karin Exhibition[n]Goods Division[n]Project period: April, May and June[n]Plan and design limited-edition goods for a Karin-chan exhibition held jointly by the Goods Division, Public Relations and Sales.[n]This project relies on Production, but also demands a talent for sales. Difficulty is medium.[n]Success will earn the trust of the Goods Division and affect your next bonus. -> This project relies on Production, but also demands a talent for Sales.
+- [ ] `SEL_PROJ:8728` New Product Prototype[n]Goods Division[n]Project period: January and February[n]Build a display prototype of "Temptation On Line", the new product we will push in a big way at the Japan Toy Fair.[n]This project relies on Production, but Planning matters just as much. Difficulty is extremely high.[n]Success will earn the trust of the Goods Division, and is extremely important to Treasia. -> Success will earn the trust of the Goods Division, and the project is also extremely important to Treasia.
+- [ ] `SEL_SCHO:0257` I'll train my body and turn into a macho man. Each lesson costs 5,000 yen. -> I'll train my body and turn into a macho man. Each session costs 5,000 yen.
+- [ ] `YA_C1C1:0cf9` Sure, being treated now and then doesn't sound bad. I can't wait to see what you'll feed me! -> Sure, being treated now and then doesn't sound bad. I can't wait to see what you'll treat me to!
+- [ ] `YA_C1C1:114c` Sorry! I already promised to go to lunch with a friend today. Ask me again, okay? -> Sorry! I already have plans to go to lunch with a friend today. Ask me again, okay?
+- [ ] `YA_C1D1:0952` Oh, sorry. I already promised to have lunch with a friend... Ask me again sometime. -> Oh, sorry. I already have plans to have lunch with a friend... Ask me again sometime.
+- [ ] `YA_C1D1:124d` Oh, sorry. I already promised to have lunch with a friend... Well, I'm off. -> Oh, sorry. I already have plans to have lunch with a friend... Well, I'm off.
+- [ ] `YA_C1E1:0e58` Anyway, I'm going back to work for today. Bye. Thanks for the meal. -> Anyway, I'm going back to work now. Thanks for the meal. Bye.
+- [ ] `YA_C1F1:03a6` ...... I'm busy right now. Goodbye. -> ... I'm busy right now. Goodbye.
+- [ ] `YA_C1F1:06f4` ...... If you have something to say, I can listen, but only for a little while. Let's go. -> ... If you have something to say, I can listen, but only for a little while. Let's go.
+- [ ] `YA_C1F1:082e` ...... I really don't know what you're trying to say, [surename]-kun. I have work to do. Goodbye. -> ... I really don't know what you're trying to say, [surename]-kun. I have work to do. Goodbye.
+- [ ] `YA_C1F1:0b6c` ...... I'm in a hurry today. Goodbye. -> ... I'm in a hurry today. Goodbye.
+- [ ] `YA_CSE1:048b` ...... [surename]-kun, you didn't have to pick our department to tag along with on the company trip, you know. -> ...[surename]-kun, you didn't have to pick our department to tag along with on the company trip, you know.
+- [ ] `YA_D1B1:03af` Just kidding! We did set a time, so it's not that strange to arrive together. Well then, let's get going! -> Just kidding! We did set a time, so it's not that strange to arrive at the same time. Well then, let's get going!
+- [ ] `YA_D1S2:0b23` Do you love someone now? -> ...used to have feelings for someone...
+- [ ] `YA_D1S3:0b0a` Sorry to keep you waiting! His mom had just got to the lost children's desk when we came. I'm so glad. -> Sorry to keep you waiting! His mom had just got to the lost children's desk right when we got there. I'm so glad.
+- [ ] `YA_D2C2:0480` We do, don't we?! Hehe. Hey, [nickname]-kun, how do you feel about me? -> Right?! Hehe. Hey, [nickname]-kun, how do you feel about me?
+- [ ] `YA_D2C2:0df8` What's that supposed to mean? I feel like going, "Hey, hey!" And here I was asking seriously... -> What's that supposed to mean? Makes me want to go, "Come on!" And here I was asking seriously...
+- [ ] `YA_D3A3:0890` You don't have to panic and try to snatch it away... -> You don't have to panic and try to snatch them away...
+- [ ] `YA_E1A1:026f` This feels like a dream. If only the man beside me were my wonderful husband, it'd be perfect. -> This feels like a dream. If only the man beside me were a wonderful husband, it'd be perfect.
+- [ ] `YA_E1A4:1221` I went to the hospital earlier. I can't support this household all by myself forever, so do your best, Daddy! -> I went to the doctor earlier. I can't support this household all by myself forever, so do your best, Daddy!
+- [ ] `YA_F1B2:07e1` You cut quite a figure from behind. ...Let's come skiing together again sometime, okay? -> You looked pretty sharp from behind. ...Let's come skiing together again sometime, okay?
+- [ ] `YA_F1B4:0887` I wonder when we'll get to be alone together again... You're not going to make me wait until work starts, are you? -> I wonder when we'll get to be alone together again... Don't tell me we won't see each other until we're back at work, right?
+- [ ] `YA_KXA1:104c` Whew, the wine's gone to my head. I'll take a little break. You can drink more, [nickname]-kun. There's other alcohol too. -> Whew, the wine's gone to my head. I'll take a little break. You can keep drinking, [nickname]-kun. We've got other drinks too.
+- [ ] `YA_S1B1:055a` (Somehow I think I'm feeling good now too. I'm going to work with a will today!) -> (Somehow I think I'm feeling good now too. I'm gonna give work my all today!)
+- [ ] `YA_S1C1:04cc` (Yahagi-san was strangely bubbly... I won't let that cheerfulness beat me. I'm going to work with a will too!) -> (Yahagi-san was strangely bubbly... I won't let that cheerfulness beat me. I'll give work my all today too!)
+- [ ] `YA_R1B1:21e2` (Woken up by Megumi-chan... How happy can a guy get?! All right, I'd better hurry and get ready to go home!) -> (Woken up by Megumi-chan... How lucky can a guy get?! All right, I'd better hurry and get ready to go home!)
+- [ ] `YA_R1D1:1dc4` (Woken up by Yahagi-san... How happy can a guy get?! All right, I'd better hurry and get ready to go home!) -> (Woken up by Yahagi-san... How lucky can a guy get?! All right, I'd better hurry and get ready to go home!)
+- [ ] `YA_S1D1:012c` (Ah, I know that back...) Good morning, Yahagi-san! You're early again today. -> (Oh, isn't that...?) Good morning, Yahagi-san! You're early again today.
+- [ ] `YA_S1E1:0109` (Ah, I know that back...) Good morning, Yahagi-san! -> (Oh, isn't that...?) Good morning, Yahagi-san!
+- [ ] `YA_R1E1:0f4e` I don't know if you've noticed, [surename]-kun, but the way you act has made me feel pretty bad up to now. -> I don't know if you've noticed, [surename]-kun, but the way you act has really rubbed me the wrong way up to now.
+- [ ] `YA_R1E1:1482` I always want to get along with you, [surename]-kun. Let's build a good relationship from here, even if it's bit by bit. -> I've always wanted to get along with you, [surename]-kun. Let's build a good relationship from here, even if it's bit by bit.
+- [ ] `YA_R1E1:1ca2` I can't believe it! To think I've been acquainted with a person like this all along! -> I can't believe it! To think I even knew someone like you!
+- [ ] `YA_TLDB:0107` "Are you asking me on a date? I'm so happy! Of course it's okay. So, where are we going?" -> "Are you asking me on a date? I'm so happy! Of course I'll go! So, where are we going?"
+- [ ] `YM_D1S1:08f3` I think I will. ...I can't believe the gym pool's this empty. Members' appreciation day really is something else. -> I think I will. ...I can't believe the gym pool's this empty. Special members' day really is something else.
+- [ ] `YM_D1S2:1761` Wow, that's bold. ...By the way, what do you do with the money you win on the races? Put it in the bank? -> Wow, that's bold. ...By the way, are you going to put the money you won in the bank or something?
+- [ ] `YM_D2C1:00bc` Still, it feels a bit strange to be with you on a day off, [surename]-kun. Why did you ask me out on a holiday? -> Still, it feels a bit strange to be with you on a day off, [surename]-kun. Why did you ask me out on your day off?
+- [ ] `YM_D2C2:06d5` W-well, yes. I'm not all that... conscious of you either, [name]-kun. But when it matters, I do... rely on you, though. -> W-well, yes. I don't really... think of you that way either, [name]-kun. When it matters, though, I do... rely on you.
+- [ ] `YM_D2C2:0f07` Y-you mean that? ...That makes me a little self-conscious. But, shouldn't that be more properly... -> Y-you mean that? ...That makes me a little self-conscious. But, shouldn't you say that more properly...
+- [ ] `YM_D2C3:0a27` ...Though that's exactly why we're able to understand each other so well. -> ...And that's how we're able to understand each other so well, though.
+- [ ] `YM_D2C5:0d97` My, telling a beautiful older lady like me that she's venomous. How very rude. -> My, telling a gorgeous older woman like me that she's venomous. How very rude.
+- [ ] `YM_D2C8:0ef9` Well done! I got my bookkeeping and secretarial licences as a student, but computers are the one thing I can't manage. -> Well done! I got my bookkeeping and secretarial certifications as a student, but computers are the one thing I can't manage.
+- [ ] `YM_D2C8:1050` I see. At our company, having various licences gives you an advantage later on. For promotions, too. -> I see. At our company, having various certifications gives you an advantage later on. For promotions, too.
+- [ ] `YM_D3A1:108f` What...? H-hey, you! ...Honestly. ...Don't. Be. Silly. -> What...? H-hey, you! ...Honestly. ...Don't. Joke. Around.
+- [ ] `YM_D3A1:1156` You ought to say that sort of thing with a more serious face, mister. If you did... I'd be thinking about it seriously, too... -> You ought to say that sort of thing with a more serious face, mister. If you did... I'd take it seriously, too...
+- [ ] `YM_D3A2:03a6` Ahaha, I'm sorry. It's as messy as ever, isn't it? Here's your coffee. Please. -> Ahaha, I'm sorry. It's as messy as ever, isn't it? Here's your coffee. Go ahead.
+- [ ] `YM_D3A2:0851` I know, you're good with computers, aren't you, [name]-kun? Actually, there's something I'd like you to show me. -> Oh, that's right—you're good with computers, aren't you, [name]-kun? Actually, there's something I'd like you to show me.
+- [ ] `YM_D3A2:13ee` ! Wh-what are you saying?! You shouldn't tease your elders! M-more importantly, your coffee's getting cold. -> Wh-what are you saying?! You shouldn't tease your elders! M-more importantly, your coffee's getting cold.
+- [ ] `YM_D3A3:1245` Well, I'll be going home now. Would you see me off, even if it's just part of the way? -> Well, I'll be going home now. Would you walk me home, even if it's just part of the way?
+- [ ] `YM_E1C1:1384` But I won't be beaten, either... I'll do my best to catch up with you, [name]-kun, even one day sooner. -> But I won't be beaten, either... I'll do my best to catch up with you as soon as I possibly can, [name]-kun.
+- [ ] `YM_F1B1:2268` D-don't be, wh-what are you saying?! I d-didn't look! I made sure to keep... that... out of my sight! -> D-don't be rid— wh-what are you saying?! I d-didn't look! I made sure to keep... that... out of my sight!
+- [ ] `YM_F1B3:19fc` ...There, that's better. I don't usually wear a yukata, so it's a bit confusing... It rather suits you, [name]-kun. -> ...There, that's better. I don't usually wear a yukata, so I feel a bit awkward in it... It rather suits you, [name]-kun.
+- [ ] `YM_GCE1:07b6` ...... I'm in a hurry, so if you'll excuse me. -> ... I suppose I should thank you.
+- [ ] `YM_H1B1:04b5` A shrine visit? Sounds good!  -> A shrine visit? Sounds good!
+- [ ] `YM_K1B1:134e` I'm heading home today. Good work today. -> I'm heading home for the day. Good work today.
+- [ ] `YM_N1B1:198f` You're right. Come to think of it, we haven't had a chance to take a leisurely walk lately. -> You're right. Come to think of it, I haven't had a chance to take a leisurely walk lately.
+- [ ] `YM_N1B2:0f5a` It's a short holiday, but that makes it all the fuller and more fun. I hope... I hope I can travel with you again. -> It's a short break, but that makes it all the richer and more fun. I hope... I hope I can travel with you again.
+- [ ] `YM_PWD1:094b` It's still quite cold, but you mustn't go catching a chill. Hm-hm. Well then, I'll leave you here. Good work today. -> It's still quite cold, so you mustn't go catching a cold. Hm-hm. Well then, I'll leave you here. Good work today.
+- [ ] `YM_R1B1:06e0` Tomorrow I've already promised to play tennis with people from my section. But I should be free by noon, so let's have fun together. -> Tomorrow I've already promised to play tennis with people from my department. But I should be free by noon, so let's have fun together.
+- [ ] `YM_R1D1:04f9` Tomorrow I'll be with people from my section, but I should be free by noon. If we can meet up, let's have some fun together. -> Tomorrow I'll be with people from my department, but I should be free by noon. If we can meet up, let's have some fun together.
+- [ ] `YM_R1B1:07d5` Phew, I'm sorry. I'm rather tired today, somehow, so I'll go back to my room. Well then, see you tomorrow. Good night. -> Whew, I'm sorry. I'm rather tired today, somehow, so I'll go back to my room. Well then, see you tomorrow. Good night.
+- [ ] `YM_R1B1:2d4e` ...Why don't you say anything? Say something... Please, anything... ...Zzz... zzz... -> ...Why aren't you saying anything? Say something... Please, anything... ...Zzz... zzz...
+- [ ] `YM_S1C1:0400` Is that so? Well, I'll let you have it your way. Hm-hm-hm. -> Is that so? Well, I'll take your word for it. Hm-hm-hm.
+- [ ] `YM_S1E1:023c` ...... Good morning. -> ...Good morning.
+- [ ] `YM_TLDD:00e0` "I'm sorry. I have plans tomorrow. It's kind of you to ask, but would you make it another time? ...Well then, good night." -> "I'm sorry. I have plans tomorrow. It's kind of you to ask, but could we make it another time? ...Well then, good night."
+- [ ] `YM_TLVA:02c5` I see. Then maybe I'll start calling you whenever I feel like it. -> You're right. Then maybe I'll feel free to call you a lot from now on.
+- [ ] `YM_TLVB:0151` "Oh, [name]-kun. Good evening. I live alone, so feel free to call. So, what can I do for you?" -> "Oh, [name]-kun. Good evening. I live alone, so feel free to call. Now, what can I do for you?"
+- [ ] `YM_TLVC:0335` "It's all right. I live alone, so you may feel free to call. So, what can I do for you?" -> "It's all right. I live alone, so you may feel free to call. Now, what can I do for you?"
+- [ ] `YM_W1B1:0893` I'd really like to go somewhere with you now, but it's a pity, I have other things to do today... Well then, please excuse me. -> I'd really like to go somewhere with you now, but it's a pity—I have other things to do today... Well then, please excuse me.
+- [ ] `AK_E1A1:00dc` These past two years, you have given your all to love and to work. One fruit of that effort is about to take shape. -> These past two years, you have given your all to love and to work. One result of that effort is about to take shape.
+- [ ] `AK_F1B1:0aa2` I'm going to the hot spring! -> Definitely the hot spring!
+- [ ] `AK_K1B1:01c9` Let's walk part of the way! -> Walk part of the way home!
+- [ ] `YA_D1B1:0119` (...Almost at our meeting place. Huh? That person coming from over there, all smiles, is...) -> (...Almost at our meeting place. Huh? Coming this way, all smiles—is that...)
+- [ ] `YM_E1A1:1772` Well, it's so the job succeeds, of course. -> Well, to make the job a success, of course.
+- [ ] `YM_TLSA:0075` Good evening, it's [surename]. Were you still up? -> Good evening, it's [surename]. Are you still up?

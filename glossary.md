@@ -138,6 +138,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Decisions from earlier batches
 - 初詣 -> first shrine visit of the year ("shrine visit" where narrow). Said on New Year's Day よいお年を -> "see you next year!"
 - Masked phone numbers keep the Japanese symbols: ●▲●-◆▲●-■▲●■.
+- 宝賞 "... Gem", 新人賞 "... Rookie Award", 部長賞 "... Chief's Award" (as drawn in the award pictures), 義理チョコ obligation chocolate, 組織 (Hibiki) the Organization, 電子メール e-mail, ファンシーグッズ cute goods (the shop: Novelty Shop), birthday おめでとう "Happy birthday!".
 - お弁当 bento, 浴衣 yukata, おみこし mikoshi, おむすび omusubi, 振り袖 long-sleeved kimono, 白無垢 white wedding kimono, 成人式 Coming-of-Age ceremony.
 - グッドテイスト (lunch joke) -> had what you'd call "good taste".
 - 姫 / ヒメちゃん (Amane's nickname) -> Hime / Hime-chan. Kasumi's cat ネコ -> Neko, no he/she.

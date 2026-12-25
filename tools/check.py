@@ -6,6 +6,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CHECKS = ["-m pytest -q tests", "tools/batches.py lint", "tools/widths.py", "tools/gfx.py --selftest", "tools/tim.py --selftest",
           "tools/icons.py draw"]
+if "--story" in sys.argv:  # phase 6: every chapter has a story-pass verdict (work/ only, so not in the pre-commit run)
+    CHECKS.append("tools/sk.py qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts")
 running = [(c, subprocess.Popen([sys.executable, "-X", "utf8", *c.split()], cwd=ROOT, text=True, encoding="utf-8",
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT)) for c in CHECKS]
 bad = 0

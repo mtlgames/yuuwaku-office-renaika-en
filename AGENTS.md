@@ -18,7 +18,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (release `qa-3`, `python -X utf8 tools/sk.py fetch_emu.py pcsx --version qa-3`; `sk.py` runs any skill script; gitignored; emu.py writes its settings each run). Real BIOS: `tools/sk.py fetch_emu.py psx-bios` -> `tools/bios/scph5500.bin`.
 - Tools, same script: `armips` (v0.11.0), `mkpsxiso` (v2.30, also `dumpsxiso`), `xdelta3` (v3.1.0), each in `tools/<name>/`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (from phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/pages/*.json`, one entry per text box (`tools/pages.py`); change English only with `tools/batches.py fix FILE --since none` (id TAB English). `tools/show.py OUT.txt GLOB..` = readable copy; `tools/review.py pairs|story ..` = the review agent.
+- Pictures: `gfx/*.tsv` drawn by `tools/gfx.py GROUP`, labels by `tools/icons.py draw`, movie cards by `tools/movie.py` (once per clone: `tools/movie.py fetch`, needs Java 8+). The build runs all three.
+- Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
