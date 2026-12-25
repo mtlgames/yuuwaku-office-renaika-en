@@ -18,4 +18,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/translation.md` story pass: `qa_gate.py` keys a verdict file by its content, so writing the same "fixed" rows again after a chapter changed does not count; write a new file with a new note.
 - `references/translation.md` story pass: `fixed` rows written by hand after the fixes failed the phase review; run the story reviewer again over every changed chapter and use `qa_gate.py verdict`.
 - `assets/batches.py`: `fix` refuses empty English, so a line that goes back to Japanese needs `batches.merge()` from a small script plus a `keep_jp.txt` row.
+- `references/translation.md` story pass: each re-review of an edited chapter finds new Minor lines, so it never converges; fix until no Critical/Important, then turn down that round's Minors.
 - `references/graphics.md`: measure the opacity of overlaid letters (bare and lettered pixel of one column) before taking them off; 0.48 instead of 0.355 left dark blotches.
