@@ -20,3 +20,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `assets/batches.py`: `fix` refuses empty English, so a line that goes back to Japanese needs `batches.merge()` from a small script plus a `keep_jp.txt` row.
 - `references/translation.md` story pass: each re-review of an edited chapter finds new Minor lines, so it never converges; fix until no Critical/Important, then turn down that round's Minors.
 - `references/graphics.md`: measure the opacity of overlaid letters (bare and lettered pixel of one column) before taking them off; 0.48 instead of 0.355 left dark blotches.
+- `references/emulator-qa.md` §Hooks: PCSX-Redux keeps compiled code, so a Lua write to a routine that already ran has no effect; patch when the EXE has just loaded and switch behaviour through a data flag.
+- `references/emulator-qa.md` §Visual QA: names centred by whole cells look fine alone; put JP and EN crops of the same oval side by side before the first full review round, a late engine fix redraws every text sheet.
+- `scripts/emu.py`, `play.py`: a run wrapped in `timeout` dies in the slot queue and leaves its emulator behind; use the tools' own `--timeout`.
+- `scripts/play.py`: a first press like `"-*150"` is parsed as an option; use a separate call with `--wait`.
+- `scripts/vqa.py`: start the reviewer on a small sample (one chunk) and rule its systematic findings before sending 500 sheets.

@@ -71,6 +71,7 @@ TIMBG/NENG_YM	keep	-	poly=41,37;-133,-100;199,-192;124,14	-
 TIMBG/NENG_YM	keep	-	poly=124,14;199,-192;331,264;157,128	-
 TIMBG/NENG_YM	keep	-	poly=157,128;331,264;-1,356;74,151	-
 TIMBG/NENG_YM	keep	-	poly=74,151;-1,356;-133,-100;41,37	-
+TIMBG/NENG_YM	erase	108,84,30,20	mask=dark:232 grow=1	-
 TIMBG/NENG_YM	text	57,26,86,56	font=Kalam-Bold fill=141414 size=10 lead=13 rot=15	Happy New Year|I look forward|to another year|with you
 TIMBG/OM_AG	erase	12,146,172,38	mask=color:E01810:110 grow=4 by=from:OM_HI	-
 TIMBG/OM_AG	erase	12,146,172,38	mask=color:F810E0:110 grow=4 by=from:OM_KI	-
@@ -91,6 +92,7 @@ TIMBG/OM_BB	erase	16,166,144,38	mask=color:38E858:110 grow=4 by=from:OM_YA	-
 TIMBG/OM_BB	erase	16,166,144,38	mask=color:5818D8:110 grow=4 by=from:OM_AK	-
 TIMBG/OM_BB	erase	16,166,144,38	mask=color:20E818:110 grow=4	-
 TIMBG/OM_BB	erase	146,163,12,6	mask=color:38E858:150	-
+TIMBG/OM_BB	erase	88,190,6,9	mask=all	-
 TIMBG/OM_BB	text	0,144,140,52	font=Fredoka size=22 wght=700 lead=23 fill=1808A0 edge=FFFFFF:2	Haruo|Baba
 TIMBG/OM_HI	erase	24,162,142,40	mask=color:F810E0:110 grow=4 by=from:OM_KI	-
 TIMBG/OM_HI	erase	24,162,142,40	mask=color:38E858:110 grow=4 by=from:OM_YA	-

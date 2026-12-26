@@ -14,6 +14,10 @@ if "--disc" in sys.argv:  # phase 7: build, nothing written outside the patch's 
     polish = (ROOT / "docs/polish.md").read_text(encoding="utf-8")
     if open_findings := sum(line.startswith("- [ ]") for line in polish.splitlines()):
         sys.exit(f"docs/polish.md: {open_findings} findings not ticked")
+if "--qa" in sys.argv:  # phase 8: the build boots, every tour sheet has a verdict, every string was on screen
+    CHECKS += ["tools/sk.py emu.py build/yuuwaku-office-renaika_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke",
+               "tools/sk.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts --polish docs/polish.md",
+               "tools/sk.py textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv"]
 # stdin=DEVNULL: the harness runs this with no valid stdin handle, which Popen cannot inherit (WinError 6)
 running = [(c, subprocess.Popen([sys.executable, "-X", "utf8", *c.split()], cwd=ROOT, text=True, encoding="utf-8",
                                 stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)) for c in CHECKS]

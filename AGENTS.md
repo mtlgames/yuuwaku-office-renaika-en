@@ -10,6 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Widths:   `python -X utf8 tools/widths.py` (every English line fits its box in `docs/boxes.tsv`)
 - Test discs: `tools/build.py --marker | --marker --stress | --rulers | --set ID=TEXT` -> `build/marker.cue` or `--out`; `tools/leftover.py` = Japanese left in the scripts
 - Warp:     `tools/debug/` (`docs/re/debug.md`); never ask the user to play to a scene
+- QA:       `tools/debug/cover.py`, `cover.py --names`, `lists.py`, `pics.py`, `tools/tour.py` (sheets for every text, list, picture, scene; `docs/re/debug.md`), then `tools/check.py --qa` (boot, verdicts, coverage)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

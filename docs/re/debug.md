@@ -21,6 +21,8 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
   menus. Regen: `status.json` phase 2 `check`; delete `work/states/` first after changing warp.lua (`--resume`
   keeps states newer than the disc). States are ~22 MB each.
 - Hang when warped to (excluded): `INPNAME2` (step of `INPNAME`), `YM_B1D1` (cause unknown).
+- `HI_TLDA`, `HO_TLDB` reset the console about 5 s after the warp, on the original disc too (same frame): phone calls
+  that want a date set up first. Left out of `tools/tour.py`; their text is in `cover.py`.
 
 ## String viewer
 `python -X utf8 tools/debug/view.py SCRIPT:OFFSET...` (or `--script NAME`; `--arc`, `--disc` for a built disc)
@@ -30,8 +32,17 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
 - **Scripts get native addresses from that table when they load** (operand of `80` is overwritten), so a hook must
   be in the table before the script loads.
 - The viewer runs `HO_OP_1` (it opens its own window), rewrites its first message block's end to jump back to the block's start, and swaps
-  in 3 strings per pass (`msghook.asm` at 0x8000C300). Other boxes (`select`, `monologue`, menus) are not covered:
-  reach those through their scenes.
+  in 3 strings per pass (`msghook.asm` at 0x8000C300). Other boxes: `cover.py`, `lists.py` below.
+
+## QA viewers (phase 8; all write what `qa_gate.py` and `textcover.py` read)
+- `tools/debug/cover.py`: every text call of the built disc through the game's own message, monologue, choice and
+  YES/NO natives, 600 per boot -> sheets `work/qa/tour/text/`, logs `work/qa/cover/`. `--names` = the calls that hold
+  a player name, at `WWWWWWWW`. A block fails when a text takes more screens than it has waits. Finished blocks are
+  skipped until their text, the EXE or the viewer changes; `--redraw` only makes the sheets again from old shots.
+- `tools/debug/lists.py`: all lists, profiles, awards and place names, unlocked, in one boot -> `tour/lists/`.
+- `tools/debug/pics.py [--jp] [NAME..]`: every redrawn picture on screen -> `tour/pics/`, original `tour_jp/pics/`.
+- `tools/tour.py [--en] [NAME..]`: every scene from a warp, original beside it -> `tour/scenes/`, `tour_jp/scenes/`.
+- The emulator keeps compiled code: patch a routine before the game first runs it, or the write has no effect.
 
 ## Lists, heap, own text
 - `tools/debug/list.lua` (needs `--debugger`): any script string array in the game's list window. Usage in its header.

@@ -78,7 +78,7 @@ def put(data, img, n=0, row=0):
     px = indices(data, t).copy()
     if t.bits == 16:
         new = u16(img)[changed] | px[changed] & 0x8000
-        px[changed] = np.where(new == 0, 0x0421, new)  # 0 is transparent
+        px[changed] = np.where(new == 0, 0x8000, new)  # 0 is transparent; the game's own black is 0x8000
         raw = px.astype("<u2").tobytes()
     else:
         pal = rgb(np.array(t.cluts[row], dtype=np.uint16)).astype(int)

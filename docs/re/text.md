@@ -51,6 +51,7 @@ Text goes to 16x13 4bpp cells in VRAM x 640-895, 19 rows of 64 cells, handed out
 - Message box and full-screen text: one object (parser 0x8001A28C, character draw 0x8001AA14, created by 0x8001AC88);
   its fields are named at the top of `asm/vwf.asm`. Message box: 3 rows, 16 px apart, at (22, 168).
 - Everything else (ovals, `select`, lists, profile): a string drawn once into cells, shown 12 or 14 px apart.
+  The name and place ovals centred by whole cells (up to 6 px left); they now use the string's width, `last_px`.
 - Each `message` argument is one line; `%t` after it gives the newline, or the wait on row 3. Tokens: `\n \r \x0c`,
   `%c` colour, `%w` wait, `%p` position, `%[ %] %v %i %o %u %d %l %r %m %t`. A literal percent sign must be `％`.
 - `openexselect` lists show row i of a string array only while the number array of the same name has flag i set.

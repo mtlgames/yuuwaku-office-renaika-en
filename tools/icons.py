@@ -5,7 +5,8 @@
     python -X utf8 tools/icons.py draw            -> gfx/out/icons/ICON0n.png: the English sheets; fails on text too wide
 
 gfx/icons.tsv: `number<TAB>size<TAB>style<TAB>text`. size: `-` = the icon's own rectangle, `fit` = as large as
-the text, on free ground of sheet 2 or 6 (the game reads size and place from PARTSTBL and centres labels itself). style:
+the text, on free ground of sheet 2 or 6 (the game reads size and place from PARTSTBL and centres labels itself); `fit:N` =
+the same with N clear columns on the right, which moves the letters N/2 px left on the screen. style:
 `-` = the 11-row message font in bold, `thin` = not bold, `NAME:PX[:WGHT]` = fonts/NAME.ttf. `|` breaks the line. Ink takes colours 1-10 from top
 to bottom and the outline 15, as in every Japanese label, so all palettes work.
 """
@@ -119,22 +120,23 @@ def english():
     free[6][160:] = 1
     for number, size, _, _ in rows:  # the old rectangles of moved labels are free, unless they overlap another icon
         i = icons[int(number)]
-        if size == "fit":
+        if size[:3] == "fit":
             sheets.setdefault(i.sheet, sheet(i.sheet).copy())[i.y:i.y + i.h, i.x:i.x + i.w] = 0
             if i.sheet == 2:
                 free[2][i.y:i.y + i.h, i.x:i.x + i.w] = 1
-    moved = {int(r[0]) for r in rows if r[1] == "fit"}
+    moved = {int(r[0]) for r in rows if r[1][:3] == "fit"}
     for i in icons.values():
         if i.sheet == 2 and i.n not in moved:
             free[2][i.y:i.y + i.h, i.x:i.x + i.w] = 0
-    for number, size, style, text in sorted(rows, key=lambda r: (r[1] != "fit", -r[3].count("|"), -len(r[3]))):
+    for number, size, style, text in sorted(rows, key=lambda r: (r[1][:3] != "fit", -r[3].count("|"), -len(r[3]))):
         i = icons[int(number)]
         if int(number) in NEW:
             at = next(k for k, s in enumerate(lines) if s.split(",")[0] == number)
             lines[at] = f"{number},new,0,0,0,0,0,{NEW[int(number)]},,"
-        if size == "fit":
+        right = int(size[4:] or 0)
+        if size[:3] == "fit":
             wide = max((pixels(s, style != "thin") if ":" not in style else typeset(s, style)).shape[1] for s in text.split("|"))
-            w, h = wide + 2 + wide % 2, 24 if "|" in text else 14
+            w, h = wide + 2 + wide % 2 + right, 24 if "|" in text else 14
             spots = ((n, cv2.erode(np.pad(f, ((0, 1), (0, 1))), np.ones((h, w), np.uint8), anchor=(0, 0),
                                    borderType=cv2.BORDER_CONSTANT, borderValue=0)) for n, f in free.items())
             spot = next(((n, *np.argwhere(ok)[0]) for n, ok in spots if ok.any()), None)
@@ -147,7 +149,8 @@ def english():
             cells[2:7] = map(str, (i.sheet, i.x, i.y, i.w, i.h))
             lines[at] = ",".join(cells)
         px = sheets.setdefault(i.sheet, sheet(i.sheet).copy())
-        px[i.y:i.y + i.h, i.x:i.x + i.w] = label(text, style, i.w, i.h)
+        px[i.y:i.y + i.h, i.x:i.x + i.w] = 0
+        px[i.y:i.y + i.h, i.x:i.x + i.w - right] = label(text, style, i.w - right, i.h)
     return sheets, "\r\n".join(lines).encode("cp932")
 
 

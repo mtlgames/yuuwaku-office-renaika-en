@@ -125,6 +125,14 @@ W_CELLS     equ 0x58
     slti    v0, v0, 0x7F
 .org 0x80025BD0
     jal     len_12
+.org 0x80024C34                 ; speaker name: centred by its px, not by whole 12 px cells ...
+    lui     v0, hi(last_px)
+    lhu     v0, lo(last_px)(v0)
+    nop
+.org 0x80025BF4                 ; ... and the place name
+    lui     v0, hi(last_px)
+    lhu     v0, lo(last_px)(v0)
+    nop
 .org 0x800222A0                 ; openexselect: widest line in px, not bytes
     jal     exselect_copy
 .org 0x800222E0                 ; ... up to 15 cells (was 14)
@@ -422,6 +430,8 @@ cells:
     b       @@loop
     addu    s2, s2, v0
 @@end:
+    lui     v0, hi(last_px)
+    sw      s2, lo(last_px)(v0) ; the ovals centre by this
     addu    v0, s2, s1
     addiu   v0, v0, -1
     divu    v0, s1
@@ -432,6 +442,9 @@ cells:
     lw      s2, 0x18(sp)
     jr      ra
     addiu   sp, sp, 0x20
+
+last_px:                        ; width of the last string measured by cells
+    .word 0
 
 ; Draw a string into a row of VRAM cells. a0 = x, a1 = y, a2 = string, a3 = cell advance -> v0 = cells
 S_STRIP     equ 0x10
