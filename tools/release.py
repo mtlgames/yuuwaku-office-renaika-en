@@ -28,7 +28,7 @@ STEPS = {
     "build": PY + ["tools/build.py"],
     "tests": PY + ["tools/check.py", "--disc"],  # tests, lint, widths, romcheck.py, polish list
     "smoke": PY + ["{scripts}/emu.py", BUILT.replace(".bin", ".cue"), "--out", "work/qa/release-smoke", "--route",
-                   "tools/routes/boot.txt", "--smoke"],
+                   "tools/routes/boot.txt", "--smoke", "--script", "tools/debug/uploads.lua", "--debugger"],
     "jp_left": PY + ["tools/leftover.py", "yuuwaku-office-renaika_en", "--known", "docs/jp_kept.txt"],
     "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
     "boxes": PY + ["tools/widths.py"],

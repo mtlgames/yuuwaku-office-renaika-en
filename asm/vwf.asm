@@ -14,6 +14,7 @@ font_rows   equ (GREEK)         ; 96 glyphs from 0x20, 11 bytes each, bit 7 = le
 font_width  equ (GREEK + 96*11)
 GLYPH_PTR   equ 0x80014244      ; a0 = SJIS code -> v0 = 11 rows of u16 (low byte = columns 0-7, bits 15-13 = 8-10)
 LOADIMAGE   equ 0x8003837C      ; a0 = rect, a1 = data
+DRAWSYNC    equ 0x800380D0      ; a0 = 0: wait until the GPU queue is empty
 MALLOC      equ 0x800549A4      ; a0 = heap (0), a1 = size
 STRCPY      equ 0x800355F4
 VRAM_ALLOC  equ 0x800238FC      ; a0 = cells -> v0 = x | y << 16
@@ -304,6 +305,10 @@ upload:
     sltiu   v1, v0, 50
     bnez    v1, @@slot
     nop
+    sw      a2, 0x18(sp)        ; LoadImage only queues the slot's address: let the GPU read all 50 before reusing them
+    jal     DRAWSYNC            ; (a box is up to ~150 uploads in one frame; tools/debug/uploads.lua)
+    move    a0, zero
+    lw      a2, 0x18(sp)
     move    v0, zero
 @@slot:
     sw      v0, 0xAB8(gp)

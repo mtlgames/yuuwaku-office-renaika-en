@@ -30,3 +30,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §Debug tool: poke only a game's master variable, not the panel's heap copy; the heap copy is reused and the poke garbles the next screen.
 - references/platform-ps1.md: Yuuwaku's monologue0 box waits only when its 3 rows are full; shorter English than a 3-line original ran the next question into it (tools/pages.py pads it).
 - references/pipeline.md: a viewer that skips unchanged blocks leaves their sheets stamped with an old build, so qa_gate.py reports them stale after a rebuild (no snapshot); re-shoot them.
+- references/platform-ps1.md: PCSX-Redux finishes `LoadImage` at once, so a VWF that reuses upload buffers before the GPU read them passes every tour and garbles in DuckStation and on hardware; count uploads per `DrawSync(0)`, and boot DuckStation once before release.

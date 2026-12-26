@@ -61,8 +61,12 @@ Text goes to 16x13 4bpp cells in VRAM x 640-895, 19 rows of 64 cells, handed out
 - Letters are composed into the game's own cells, so sprites, typewriter and scrolling are the original code. ASCII and
   full-width digits/letters use the 11-row font; every other SJIS character still draws as before, one cell wide.
 - The message box is 19 cells wide (was 18), starts 8 px further left, and wraps at spaces by itself.
-- String code replaces the original glyph routines (0x80014338-0x80014B08, 576 bytes left); font and window code
+- String code replaces the original glyph routines (0x80014338-0x80014B08, 344 bytes left); font and window code
   replace glyphs 378-523 (0x8005F9F8-0x80060684, 1,103 bytes left).
+- Uploads go through the game's ring of 50 buffers (0x800AF5C0). `LoadImage` (0x8003837C) only queues the address; the GPU
+  reads it later. The VWF uploads a cell again for each letter, up to ~150 a box in one frame, so `upload` calls
+  `DrawSync(0)` (0x800380D0) each time the ring wraps. Without it the first cells showed later letters in DuckStation, not
+  in PCSX-Redux, which copies at once. Guard: `tools/debug/uploads.lua`, run by `check.py --qa` and `release.py`.
 - Developer lists used a routine that turns ASCII into full width (0x800127FC); its script-facing callers now copy.
 
 ## Whole boxes (`tools/pages.py`, `tests/test_pages.py`)

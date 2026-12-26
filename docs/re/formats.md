@@ -39,4 +39,4 @@ F = 18, threshold = 2), inverted flag byte (LSB first, 1 = match, unused trailin
 - RAM: scripts and archive entries load into malloc'd buffers (allocator 0x800549A4, free 0x80054A6C, heap pointer at
   0x80088C78). Lowest free heap 62,292 bytes, during boot; the same on the dump and on a `--marker --stress` build in 3
   scenes (`tools/debug/heap.lua`). That build's largest script growth is 12,552 bytes (`SEL_PROJ`).
-- EXE: 576 bytes at 0x800148C8 and 1,103 at 0x80060235 behind the VWF code.
+- EXE: 344 bytes at 0x800149B0 and 1,103 at 0x80060235 behind the VWF code.
