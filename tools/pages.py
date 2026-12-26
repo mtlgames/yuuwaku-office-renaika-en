@@ -200,6 +200,9 @@ def splices(stem, script, entries, en, limits):
             args[option] = pieces(text)
         else:
             # a joined argument stays one (the script frees it), and only a joined one can hold a variable
+            # monologue0 has no wait of its own: a full box makes one, so keep full what the Japanese filled
+            if u["box"] == "monologue0" and u["jp"].count(" / ") == ROWS - 1:
+                text += "[n]" * (ROWS - len(rows(text, limits[u["box"]])))
             body, at = pieces(fit(text, limits[u["box"]])), c.temp.index(True) if any(c.temp) else 0
             # a clear in the middle goes: the whole text now stands in one place
             args[:] = [body if i == at else None if is_clear(arg) and i == len(c.args) - 1 else []

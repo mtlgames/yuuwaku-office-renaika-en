@@ -28,3 +28,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md`: on the PS1 write pure black as the game's own 0x8000, not a near-black such as 0x0421; the near-black shows as a ghost of the old letters on black backgrounds.
 - `scripts/textcover.py`: open the sheet a waiver points at before trusting it; "shown on sheet X" was false for a bonus list that opens only after an ending.
 - `references/emulator-qa.md` §Debug tool: poke only a game's master variable, not the panel's heap copy; the heap copy is reused and the poke garbles the next screen.
+- references/platform-ps1.md: Yuuwaku's monologue0 box waits only when its 3 rows are full; shorter English than a 3-line original ran the next question into it (tools/pages.py pads it).
+- references/pipeline.md: a viewer that skips unchanged blocks leaves their sheets stamped with an old build, so qa_gate.py reports them stale after a rebuild (no snapshot); re-shoot them.

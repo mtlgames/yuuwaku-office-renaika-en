@@ -24,3 +24,5 @@ D1-D8 come from the owner's standing answers in the unattended run's prompt.
 | D14 | 2026-12-26 | `HI_W1_*`, lines to Amane while she is still at school | literal, neutral | Worded neutrally by the agent ("Had a hunch about today"). The script review asked for the flirtier reading; turned down. |
 | D15 | 2026-12-26 | Award names | "Project Promotion ... Award" / "Treasure of ... Award", short | `Department Rookie Award`, `Department Chief's Award`, `AM Gem` etc., as drawn in the award pictures. |
 | D16 | 2026-12-26 | Nao Agano's profile (`svar:profaga`, 36 lines in `FD_INIT`) | English like the other profiles, two lines in Japanese (as before), all in Japanese | All in Japanese: it is a dating profile and belongs to her route (D10), and a half-English page looks broken. Her name in lists stays in English. |
+| D17 | 2026-12-26 | Review agent | `antigravity` (D7), `codex` | Replaces D7: `codex`, the harness's setting for the release run. |
+| D18 | 2026-12-26 | Release version | | Agent's default, not ruled by the owner: 1.0, built into `release/`, not published. |
