@@ -26,3 +26,4 @@ D1-D8 come from the owner's standing answers in the unattended run's prompt.
 | D16 | 2026-12-26 | Nao Agano's profile (`svar:profaga`, 36 lines in `FD_INIT`) | English like the other profiles, two lines in Japanese (as before), all in Japanese | All in Japanese: it is a dating profile and belongs to her route (D10), and a half-English page looks broken. Her name in lists stays in English. |
 | D17 | 2026-12-26 | Review agent | `antigravity` (D7), `codex` | Replaces D7: `codex`, the harness's setting for the release run. |
 | D18 | 2026-12-26 | Release version | | Agent's default, not ruled by the owner: 1.0, built into `release/`, not published. |
+| D19 | 2026-12-27 | Publish v1.0 | | Replaces D8 for this release: the owner said to publish, then clean up. Repo made public, v1.0 on GitHub Releases. Later releases still need the owner's word. |
