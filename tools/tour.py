@@ -31,8 +31,10 @@ SPECIAL = {
     "SAVELOAD": (12, 100, "60 -;6 down;60 -;6 circle;200 -;6 circle;300 -;6 cross;200 -"),
     "INPNAME": (12, 60, "60 -;6 circle;30 -;6 right;30 -;6 circle;30 -;6 down;30 -;6 circle;60 -;6 r1;60 -;6 l1;60 -"),
     "BIRTH": (12, 60, "60 -;6 up;30 -;6 circle;30 -;6 up;30 -;6 circle;60 -"),
-    "OMAKE1": (12, 120, "120 -;6 down;60 -;6 down;60 -;6 down;60 -;6 down;60 -;6 down;60 -;6 circle;400 -"),
+    "OMAKE1": (9, 80, "120 -;6 circle;200 -" + ";6 down;40 -" * 9),
+    "OMAKE2": (9, 80, "120 -;6 circle;200 -" + ";6 down;40 -" * 5 + ";200 -"),
 }
+CLEAR = {"OMAKE1"}  # with clear.lua: a new game has no ending seen, so only the exit row
 
 
 CRASH = {"HI_TLDA", "HO_TLDB"}  # reset the console when warped to, the original disc too, at the same frame
@@ -40,7 +42,8 @@ CRASH = {"HI_TLDA", "HO_TLDB"}  # reset the console when warped to, the original
 
 def scenes():
     rows = (ROOT / "tools/debug/scenes.tsv").read_text(encoding="utf-8").splitlines()
-    return [n for n in (r.split("\t")[0] for r in rows if r[0] != "#") if not scr.left_out(n) and n not in CRASH]
+    names = [r.split("\t")[0] for r in rows if r[0] != "#"] + ["OMAKE2"]
+    return [n for n in names if not scr.left_out(n) and n not in CRASH]
 
 
 def sheet(shots, out):
@@ -83,8 +86,9 @@ def main():
         count, every, route = SPECIAL.get(name, (SHOTS, EVERY, None))
         frames = [BOOT + every * k for k in range(1, count + 1)]
         keys = ["--route-str", f"{BOOT} -;{route.strip(';')}"] if route else MASH
+        clear = ["--script", str(ROOT / "tools/debug/clear.lua")] if name in CLEAR else []
         rc = cover.run_cmd([sys.executable, "-X", "utf8", str(ROOT / "tools/sk.py"), "emu.py", str(discs[lang]), "--out", str(out),
-                            "--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{name}'", *keys,
+                            "--script", str(ROOT / "tools/debug/warp.lua"), *clear, "--var", f"SCENE='{name}'", *keys,
                             "--frames", str(frames[-1] + 5), "--shots", ",".join(map(str, frames)), "--timeout", "300"],
                            out / "run.log", 900)
         shots = sorted(out.glob("f[0-9]*.png"))

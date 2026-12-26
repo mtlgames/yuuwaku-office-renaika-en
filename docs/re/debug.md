@@ -42,6 +42,13 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
 - `tools/debug/lists.py`: all lists, profiles, awards and place names, unlocked, in one boot -> `tour/lists/`.
 - `tools/debug/pics.py [--jp] [NAME..]`: every redrawn picture on screen -> `tour/pics/`, original `tour_jp/pics/`.
 - `tools/tour.py [--en] [NAME..]`: every scene from a warp, original beside it -> `tour/scenes/`, `tour_jp/scenes/`.
+  `OMAKE1` runs with `clear.lua` (every row of the bonus list open).
+- `tools/debug/menus.py`: menus with the widest names -> `tour/menus/`: name entry, title and load, a work week, home
+  menus, 9,999,999 yen (`rich.lua`), saving over a used card. Starts from `work/saves/stress_wide.mcd`, a real save
+  made with the names `WWWWWWWW`; routes in `tools/routes/names.txt` and `week.txt`. Not in git. To make it again: play
+  on from `names.txt` with `play.py` to a home evening (circle; "Rest" at the home menu), then `save.lua` from that
+  savestate, YES to "Create save data?", slot 1, YES. `week.txt` fits the save of 4/21; another date needs new presses.
+- `tools/debug/save.lua` with warp.lua and `SCENE='SAVELOAD'` from a savestate in play: the save screen next morning.
 - The emulator keeps compiled code: patch a routine before the game first runs it, or the write has no effect.
 
 ## Lists, heap, own text
@@ -52,4 +59,4 @@ All verified by running it (proof shots in `work/states/`, viewer shots in `work
 - Profile and awards windows: warp to `PROFILE` / `WORKS`, switch all flags on, then the first entry.
 
 ## Not built
-- Save editor: the warp reaches every script, so no edited save is needed yet; no `--sav-cases` run.
+- Save editor: the warp reaches every script and `work/saves/stress_wide.mcd` holds the widest names; no `--sav-cases` run.

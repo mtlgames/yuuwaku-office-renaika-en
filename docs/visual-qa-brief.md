@@ -10,7 +10,8 @@ The game is a 1999 office romance game for the PlayStation, 320x240. What the id
 - `text/namesNNN_NN`: the same boxes with the player's names at their widest, `WWWWWWWW`. Only layout counts here.
 - `lists/lists_NN`: lists, profile pages, awards window and place names, all unlocked, opened over a random scene.
 - `pics/NAME`: one full-screen picture. `scenes/NAME`: a scene played from its start, in reading order, about 3 s
-  apart. `menus/NAME`: one menu or flow, in reading order.
+  apart. `menus/NAME`: menus in play, in reading order, by a player named `WWWWWWWW`; `rich` with 9999999 yen. Black
+  silhouettes are women not met yet; a frame may catch a fade, a wipe or a text still typing.
 A sheet given as a pair has the original Japanese game beside it. In `scenes` the two drift apart, because the texts
 have different lengths: compare panels, icons, pictures and window places, not the moment.
 
@@ -38,6 +39,8 @@ Standing non-bugs, `ok`:
 - in `scenes`, the status panel, the place and time ovals or an empty message box lying over the name entry, options,
   title, credits or a New Year card: the jump into the scene leaves them open, the game closes them first (`menus/` and
   `pics/` show those screens clean);
+- in `lists`, a project name (`President's Summer Retreat` ..) lying over the "Dawn" oval: `COMRUN1` closes the place
+  and time ovals before `sel_proj` opens that list, the viewer does not;
 - in `text`, an empty box with a heart right after a text of the same id: that text clears itself, and the viewer (not
   the game) waits once more;
 - "Promotion Department" in the ending scenes `YA_E1*`: the original says the short `推進部` there too;

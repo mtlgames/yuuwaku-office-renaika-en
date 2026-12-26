@@ -25,3 +25,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `scripts/emu.py`, `play.py`: a run wrapped in `timeout` dies in the slot queue and leaves its emulator behind; use the tools' own `--timeout`.
 - `scripts/play.py`: a first press like `"-*150"` is parsed as an option; use a separate call with `--wait`.
 - `scripts/vqa.py`: start the reviewer on a small sample (one chunk) and rule its systematic findings before sending 500 sheets.
+- `references/graphics.md`: on the PS1 write pure black as the game's own 0x8000, not a near-black such as 0x0421; the near-black shows as a ghost of the old letters on black backgrounds.
+- `scripts/textcover.py`: open the sheet a waiver points at before trusting it; "shown on sheet X" was false for a bonus list that opens only after an ending.
+- `references/emulator-qa.md` §Debug tool: poke only a game's master variable, not the panel's heap copy; the heap copy is reused and the poke garbles the next screen.
