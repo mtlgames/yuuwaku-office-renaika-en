@@ -12,7 +12,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `tools/debug/` (`docs/re/debug.md`); never ask the user to play to a scene
 - QA:       `tools/debug/cover.py`, `cover.py --names`, `lists.py`, `pics.py`, `menus.py`, `tools/tour.py` (sheets for every text, list, picture, scene; `docs/re/debug.md`), then `tools/check.py --qa` (boot, verdicts, coverage)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9: patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original dump: `rom/Yuuwaku Office Renaika (Japan).bin` + `.cue` (SLPS-01460, one data track; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
